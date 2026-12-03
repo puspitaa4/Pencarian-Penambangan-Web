@@ -1,0 +1,2012 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Web Crawling dan Analisis PageRank &#8212; My sample book</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'tugas_5';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="prev" title="Analisis Graf Berarah dan Tidak Berarah Menggunakan NetworkX" href="tugas_4.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/pp.jpeg" class="logo__image only-light" alt="My sample book - Home"/>
+    <img src="_static/pp.jpeg" class="logo__image only-dark pst-js-only" alt="My sample book - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    PPW (Pencarian & penambangan Web)
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="tugas_1.html">Tugas 1 — Scraping Berita Detik.com Kategori Sport dan Finance</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tugas_2.html">Tugas 2 - Text Preprocessing, TF-IDF, ICSDF, dan PCA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tugas_3.html">Tugas 3 — Penerapan Word2Vec pada Data Teks Bahasa Indonesia</a></li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="toctree-l1"><a class="reference internal" href="tugas_4.html">Analisis Graf Berarah dan Tidak Berarah Menggunakan NetworkX</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Web Crawling dan Analisis PageRank</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2Ftugas_5.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/tugas_5.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Web Crawling dan Analisis PageRank</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#deskripsi">Deskripsi</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tujuan">Tujuan</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#konfigurasi-web-crawling">2. Konfigurasi Web Crawling</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemeriksaan-aturan-crawling-robots-txt">3. Pemeriksaan Aturan Crawling (robots.txt)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pengujian-koneksi-website">4. Pengujian Koneksi Website</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#normalisasi-dan-validasi-url">5. Normalisasi dan Validasi URL</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ekstraksi-hyperlink-dari-halaman-website">6. Ekstraksi Hyperlink dari Halaman Website</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#implementasi-web-crawler-menggunakan-bfs">7. Implementasi Web Crawler Menggunakan BFS</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pengolahan-dan-penyimpanan-hasil-crawling">8. Pengolahan dan Penyimpanan Hasil Crawling</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pembangunan-directed-graph">9. Pembangunan Directed Graph</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-struktur-graph">10. Analisis Struktur Graph</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#perhitungan-pagerank">11. Perhitungan PageRank</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#peringkat-halaman-berdasarkan-pagerank">12. Peringkat Halaman Berdasarkan PageRank</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualisasi-directed-graph">13. Visualisasi Directed Graph</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualisasi-graph-interaktif-menggunakan-pyvis">14. Visualisasi Graph Interaktif Menggunakan PyVis</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ekspor-hasil-crawling-dan-pagerank-ke-csv">15. Ekspor Hasil Crawling dan PageRank ke CSV</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ringkasan-hasil-web-crawling-dan-pagerank">16. Ringkasan Hasil Web Crawling dan PageRank</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kesimpulan">17. Kesimpulan</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="web-crawling-dan-analisis-pagerank">
+<h1>Web Crawling dan Analisis PageRank<a class="headerlink" href="#web-crawling-dan-analisis-pagerank" title="Link to this heading">#</a></h1>
+<section id="deskripsi">
+<h2>Deskripsi<a class="headerlink" href="#deskripsi" title="Link to this heading">#</a></h2>
+<p>Proyek ini bertujuan untuk melakukan web crawling dengan
+mengekstraksi hyperlink dari suatu website, membangun
+directed graph berdasarkan hubungan antarhalaman,
+serta menghitung tingkat kepentingan setiap halaman
+menggunakan algoritma PageRank.</p>
+</section>
+<section id="tujuan">
+<h2>Tujuan<a class="headerlink" href="#tujuan" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p>Melakukan web crawling menggunakan BFS.</p></li>
+<li><p>Mengekstraksi hyperlink dari halaman website.</p></li>
+<li><p>Membentuk directed graph.</p></li>
+<li><p>Menghitung nilai PageRank.</p></li>
+<li><p>Memvisualisasikan graph dan hasil ranking.</p></li>
+</ol>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">pip</span> install requests beautifulsoup4 pandas networkx matplotlib pyvis
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Requirement already satisfied: requests in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (2.34.2)
+Requirement already satisfied: beautifulsoup4 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (4.15.0)
+Requirement already satisfied: pandas in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (3.0.6)
+Requirement already satisfied: networkx in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (3.7)
+Requirement already satisfied: matplotlib in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (3.11.2)
+Requirement already satisfied: pyvis in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (0.3.2)
+Requirement already satisfied: charset_normalizer&lt;4,&gt;=2 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from requests) (3.5.2)
+Requirement already satisfied: idna&lt;4,&gt;=2.5 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from requests) (3.20)
+Requirement already satisfied: urllib3&lt;3,&gt;=1.26 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from requests) (2.8.0)
+Requirement already satisfied: certifi&gt;=2023.5.7 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from requests) (2026.7.22)
+Requirement already satisfied: soupsieve&gt;=1.6.1 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from beautifulsoup4) (2.10)
+Requirement already satisfied: typing-extensions&gt;=4.0.0 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from beautifulsoup4) (4.16.0)
+Requirement already satisfied: numpy&gt;=1.26.0 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from pandas) (2.5.3)
+Requirement already satisfied: python-dateutil&gt;=2.8.2 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from pandas) (2.9.0.post0)
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Requirement already satisfied: contourpy&gt;=1.0.1 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from matplotlib) (1.4.0)
+Requirement already satisfied: cycler&gt;=0.10 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from matplotlib) (0.12.1)
+Requirement already satisfied: fonttools&gt;=4.28.2 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from matplotlib) (4.66.1)
+Requirement already satisfied: kiwisolver&gt;=1.3.1 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from matplotlib) (1.5.1)
+Requirement already satisfied: packaging&gt;=20.0 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from matplotlib) (26.3)
+Requirement already satisfied: pillow&gt;=9 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from matplotlib) (12.3.0)
+Requirement already satisfied: pyparsing&gt;=3 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from matplotlib) (3.3.3)
+Requirement already satisfied: ipython&gt;=5.3.0 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from pyvis) (9.17.1)
+Requirement already satisfied: jinja2&gt;=2.9.6 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from pyvis) (3.1.6)
+Requirement already satisfied: jsonpickle&gt;=1.4.1 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from pyvis) (4.1.4)
+Requirement already satisfied: ipython-pygments-lexers&gt;=1.0.0 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from ipython&gt;=5.3.0-&gt;pyvis) (1.1.1)
+Requirement already satisfied: jedi&gt;=0.18.2 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from ipython&gt;=5.3.0-&gt;pyvis) (0.20.0)
+Requirement already satisfied: matplotlib-inline&gt;=0.1.6 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from ipython&gt;=5.3.0-&gt;pyvis) (0.2.2)
+Requirement already satisfied: pexpect&gt;4.6 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from ipython&gt;=5.3.0-&gt;pyvis) (4.9.0)
+Requirement already satisfied: prompt_toolkit&lt;3.1.0,&gt;=3.0.41 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from ipython&gt;=5.3.0-&gt;pyvis) (3.0.53)
+Requirement already satisfied: psutil&gt;=7 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from ipython&gt;=5.3.0-&gt;pyvis) (7.2.2)
+Requirement already satisfied: pygments&gt;=2.14.0 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from ipython&gt;=5.3.0-&gt;pyvis) (2.21.0)
+Requirement already satisfied: stack_data&gt;=0.6.0 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from ipython&gt;=5.3.0-&gt;pyvis) (0.6.3)
+Requirement already satisfied: traitlets&gt;=5.13.0 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from ipython&gt;=5.3.0-&gt;pyvis) (5.16.1)
+Requirement already satisfied: wcwidth&gt;=0.1.4 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from prompt_toolkit&lt;3.1.0,&gt;=3.0.41-&gt;ipython&gt;=5.3.0-&gt;pyvis) (0.9.2)
+Requirement already satisfied: parso&lt;0.9.0,&gt;=0.8.6 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from jedi&gt;=0.18.2-&gt;ipython&gt;=5.3.0-&gt;pyvis) (0.8.7)
+Requirement already satisfied: MarkupSafe&gt;=2.0 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from jinja2&gt;=2.9.6-&gt;pyvis) (3.0.4)
+Requirement already satisfied: ptyprocess&gt;=0.5 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from pexpect&gt;4.6-&gt;ipython&gt;=5.3.0-&gt;pyvis) (0.7.0)
+Requirement already satisfied: six&gt;=1.5 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from python-dateutil&gt;=2.8.2-&gt;pandas) (1.17.0)
+Requirement already satisfied: executing&gt;=1.2.0 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from stack_data&gt;=0.6.0-&gt;ipython&gt;=5.3.0-&gt;pyvis) (2.2.1)
+Requirement already satisfied: asttokens&gt;=2.1.0 in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from stack_data&gt;=0.6.0-&gt;ipython&gt;=5.3.0-&gt;pyvis) (3.0.2)
+Requirement already satisfied: pure-eval in /workspaces/Pencarian-Penambangan-Web/envwebmining312/lib/python3.12/site-packages (from stack_data&gt;=0.6.0-&gt;ipython&gt;=5.3.0-&gt;pyvis) (0.2.4)
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Note: you may need to restart the kernel to use updated packages.
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">requests</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">networkx</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">nx</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">bs4</span><span class="w"> </span><span class="kn">import</span> <span class="n">BeautifulSoup</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">urllib.parse</span><span class="w"> </span><span class="kn">import</span> <span class="n">urljoin</span><span class="p">,</span> <span class="n">urlparse</span><span class="p">,</span> <span class="n">urldefrag</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections</span><span class="w"> </span><span class="kn">import</span> <span class="n">deque</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">display</span><span class="p">,</span> <span class="n">HTML</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"Requests      :"</span><span class="p">,</span> <span class="n">requests</span><span class="o">.</span><span class="n">__version__</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Pandas        :"</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">__version__</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"NetworkX      :"</span><span class="p">,</span> <span class="n">nx</span><span class="o">.</span><span class="n">__version__</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Semua library berhasil di-import!"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Requests      : 2.34.2
+Pandas        : 3.0.6
+NetworkX      : 3.7
+
+Semua library berhasil di-import!
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="konfigurasi-web-crawling">
+<h2>2. Konfigurasi Web Crawling<a class="headerlink" href="#konfigurasi-web-crawling" title="Link to this heading">#</a></h2>
+<p>Pada tahap ini dilakukan konfigurasi awal proses web crawling.</p>
+<p>Parameter yang digunakan meliputi URL awal (seed URL),
+jumlah maksimum halaman, kedalaman crawling, dan jeda
+antarpermintaan.</p>
+<p>Proses crawling menggunakan algoritma Breadth-First Search
+(BFS) untuk menelusuri halaman secara bertahap.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Konfigurasi Web Crawling</span>
+
+<span class="n">SEED_URL</span> <span class="o">=</span> <span class="s2">"https://www.cnnindonesia.com/"</span>
+
+<span class="n">MAX_PAGES</span> <span class="o">=</span> <span class="mi">30</span>
+<span class="n">MAX_DEPTH</span> <span class="o">=</span> <span class="mi">3</span>
+
+<span class="n">REQUEST_DELAY</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="n">REQUEST_TIMEOUT</span> <span class="o">=</span> <span class="mi">15</span>
+
+<span class="n">DAMPING_FACTOR</span> <span class="o">=</span> <span class="mf">0.85</span>
+
+<span class="c1"># Mengambil hostname dari URL awal</span>
+<span class="n">BASE_DOMAIN</span> <span class="o">=</span> <span class="s2">"cnnindonesia.com"</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"URL Awal       :"</span><span class="p">,</span> <span class="n">SEED_URL</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Domain         :"</span><span class="p">,</span> <span class="n">BASE_DOMAIN</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Maksimum Halaman:"</span><span class="p">,</span> <span class="n">MAX_PAGES</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Kedalaman      :"</span><span class="p">,</span> <span class="n">MAX_DEPTH</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Request Delay  :"</span><span class="p">,</span> <span class="n">REQUEST_DELAY</span><span class="p">,</span> <span class="s2">"detik"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Damping Factor :"</span><span class="p">,</span> <span class="n">DAMPING_FACTOR</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>URL Awal       : https://www.cnnindonesia.com/
+Domain         : cnnindonesia.com
+Maksimum Halaman: 30
+Kedalaman      : 3
+Request Delay  : 1 detik
+Damping Factor : 0.85
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="pemeriksaan-aturan-crawling-robots-txt">
+<h2>3. Pemeriksaan Aturan Crawling (robots.txt)<a class="headerlink" href="#pemeriksaan-aturan-crawling-robots-txt" title="Link to this heading">#</a></h2>
+<p>Sebelum melakukan proses web crawling, sistem perlu memeriksa
+file <code class="docutils literal notranslate"><span class="pre">robots.txt</span></code> yang disediakan oleh website CNN Indonesia.</p>
+<p>File <code class="docutils literal notranslate"><span class="pre">robots.txt</span></code> merupakan standar yang digunakan oleh pemilik
+website untuk memberikan aturan kepada web crawler mengenai
+halaman atau direktori yang boleh dan tidak boleh diakses.</p>
+<p>Pada tahap ini, sistem akan melakukan beberapa proses:</p>
+<ol class="arabic simple">
+<li><p>Mengakses file <code class="docutils literal notranslate"><span class="pre">robots.txt</span></code> dari CNN Indonesia.</p></li>
+<li><p>Membaca aturan crawling yang tersedia.</p></li>
+<li><p>Memeriksa apakah URL awal diizinkan untuk diakses.</p></li>
+<li><p>Menghentikan proses apabila URL awal tidak diizinkan.</p></li>
+</ol>
+<p>Pemeriksaan ini dilakukan agar proses crawling mengikuti
+aturan akses yang ditetapkan oleh pemilik website.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">urllib.robotparser</span><span class="w"> </span><span class="kn">import</span> <span class="n">RobotFileParser</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">requests</span>
+
+<span class="c1"># Membuat HTTP session</span>
+<span class="n">session</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">Session</span><span class="p">()</span>
+
+<span class="n">session</span><span class="o">.</span><span class="n">headers</span><span class="o">.</span><span class="n">update</span><span class="p">({</span>
+    <span class="s2">"User-Agent"</span><span class="p">:</span> <span class="s2">"AcademicWebCrawler/1.0 (Educational Project)"</span>
+<span class="p">})</span>
+
+<span class="c1"># URL robots.txt CNN Indonesia</span>
+<span class="n">ROBOTS_URL</span> <span class="o">=</span> <span class="s2">"https://www.cnnindonesia.com/robots.txt"</span>
+
+<span class="c1"># Membuat parser robots.txt</span>
+<span class="n">robots</span> <span class="o">=</span> <span class="n">RobotFileParser</span><span class="p">()</span>
+<span class="n">robots</span><span class="o">.</span><span class="n">set_url</span><span class="p">(</span><span class="n">ROBOTS_URL</span><span class="p">)</span>
+
+<span class="k">try</span><span class="p">:</span>
+    <span class="c1"># Mengambil file robots.txt</span>
+    <span class="n">response</span> <span class="o">=</span> <span class="n">session</span><span class="o">.</span><span class="n">get</span><span class="p">(</span>
+        <span class="n">ROBOTS_URL</span><span class="p">,</span>
+        <span class="n">timeout</span><span class="o">=</span><span class="n">REQUEST_TIMEOUT</span>
+    <span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Status HTTP robots.txt:"</span><span class="p">,</span> <span class="n">response</span><span class="o">.</span><span class="n">status_code</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">response</span><span class="o">.</span><span class="n">status_code</span> <span class="o">==</span> <span class="mi">200</span><span class="p">:</span>
+        <span class="n">robots</span><span class="o">.</span><span class="n">parse</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="o">.</span><span class="n">splitlines</span><span class="p">())</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"robots.txt berhasil dibaca."</span><span class="p">)</span>
+
+    <span class="k">elif</span> <span class="n">response</span><span class="o">.</span><span class="n">status_code</span> <span class="o">==</span> <span class="mi">404</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span>
+            <span class="s2">"robots.txt tidak ditemukan. "</span>
+            <span class="s2">"Pemeriksaan izin crawling tidak dapat dilakukan."</span>
+        <span class="p">)</span>
+
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">"Gagal membaca robots.txt. "</span>
+            <span class="sa">f</span><span class="s2">"Status HTTP: </span><span class="si">{</span><span class="n">response</span><span class="o">.</span><span class="n">status_code</span><span class="si">}</span><span class="s2">"</span>
+        <span class="p">)</span>
+
+    <span class="c1"># Memeriksa izin akses URL awal</span>
+    <span class="n">is_allowed</span> <span class="o">=</span> <span class="n">robots</span><span class="o">.</span><span class="n">can_fetch</span><span class="p">(</span>
+        <span class="n">session</span><span class="o">.</span><span class="n">headers</span><span class="p">[</span><span class="s2">"User-Agent"</span><span class="p">],</span>
+        <span class="n">SEED_URL</span>
+    <span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">is_allowed</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"URL awal diizinkan untuk crawling."</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span>
+            <span class="s2">"URL awal tidak diizinkan oleh robots.txt."</span>
+        <span class="p">)</span>
+
+<span class="k">except</span> <span class="n">requests</span><span class="o">.</span><span class="n">RequestException</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span>
+        <span class="sa">f</span><span class="s2">"Terjadi kesalahan saat mengakses robots.txt: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span>
+    <span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Status HTTP robots.txt: 200
+robots.txt berhasil dibaca.
+URL awal diizinkan untuk crawling.
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="pengujian-koneksi-website">
+<h2>4. Pengujian Koneksi Website<a class="headerlink" href="#pengujian-koneksi-website" title="Link to this heading">#</a></h2>
+<p>Tahap ini bertujuan untuk memastikan bahwa sistem dapat
+mengakses website CNN Indonesia melalui HTTP Request.</p>
+<p>Sistem akan mengirimkan permintaan ke URL awal dan memeriksa
+respons yang diberikan oleh server website.</p>
+<p>Informasi yang diperiksa meliputi:</p>
+<ol class="arabic simple">
+<li><p>Status HTTP.</p></li>
+<li><p>URL yang diakses.</p></li>
+<li><p>Content-Type halaman.</p></li>
+<li><p>Ukuran dokumen HTML.</p></li>
+</ol>
+<p>Pengujian ini dilakukan sebelum proses ekstraksi hyperlink
+dan web crawling dimulai.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">try</span><span class="p">:</span>
+    <span class="n">response</span> <span class="o">=</span> <span class="n">session</span><span class="o">.</span><span class="n">get</span><span class="p">(</span>
+        <span class="n">SEED_URL</span><span class="p">,</span>
+        <span class="n">timeout</span><span class="o">=</span><span class="n">REQUEST_TIMEOUT</span>
+    <span class="p">)</span>
+
+    <span class="n">response</span><span class="o">.</span><span class="n">raise_for_status</span><span class="p">()</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Koneksi website berhasil!"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Status HTTP :"</span><span class="p">,</span> <span class="n">response</span><span class="o">.</span><span class="n">status_code</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"URL         :"</span><span class="p">,</span> <span class="n">response</span><span class="o">.</span><span class="n">url</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Content-Type:"</span><span class="p">,</span> <span class="n">response</span><span class="o">.</span><span class="n">headers</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"Content-Type"</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Ukuran HTML :"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">),</span> <span class="s2">"karakter"</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="s2">"text/html"</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">response</span><span class="o">.</span><span class="n">headers</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"Content-Type"</span><span class="p">,</span> <span class="s2">""</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="s2">"URL awal bukan halaman HTML."</span><span class="p">)</span>
+
+<span class="k">except</span> <span class="n">requests</span><span class="o">.</span><span class="n">RequestException</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Koneksi website gagal: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Koneksi website berhasil!
+Status HTTP : 200
+URL         : https://www.cnnindonesia.com/
+Content-Type: text/html; charset=UTF-8
+Ukuran HTML : 218405 karakter
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="normalisasi-dan-validasi-url">
+<h2>5. Normalisasi dan Validasi URL<a class="headerlink" href="#normalisasi-dan-validasi-url" title="Link to this heading">#</a></h2>
+<p>Pada proses web crawling, satu halaman dapat ditemukan
+melalui berbagai bentuk URL. Hal ini dapat menyebabkan
+duplikasi data apabila tidak dilakukan normalisasi.</p>
+<p>Normalisasi URL dilakukan untuk:</p>
+<ol class="arabic simple">
+<li><p>Menghilangkan fragment URL.</p></li>
+<li><p>Menyeragamkan format protokol dan hostname.</p></li>
+<li><p>Menghilangkan garis miring berlebih pada akhir URL.</p></li>
+<li><p>Memastikan URL menggunakan HTTP atau HTTPS.</p></li>
+<li><p>Membatasi URL hanya pada domain CNN Indonesia.</p></li>
+</ol>
+<p>Tahap ini membantu menjaga konsistensi data dan mencegah
+crawler mengunjungi halaman yang sama berulang kali.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">normalize_url</span><span class="p">(</span><span class="n">url</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Menormalisasi URL dan memeriksa domain yang diizinkan.</span>
+<span class="sd">    """</span>
+
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">url</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">None</span>
+
+    <span class="c1"># Menghilangkan fragment</span>
+    <span class="n">url</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">urldefrag</span><span class="p">(</span><span class="n">url</span><span class="p">)</span>
+
+    <span class="n">parsed</span> <span class="o">=</span> <span class="n">urlparse</span><span class="p">(</span><span class="n">url</span><span class="p">)</span>
+
+    <span class="c1"># Memastikan protokol HTTP atau HTTPS</span>
+    <span class="k">if</span> <span class="n">parsed</span><span class="o">.</span><span class="n">scheme</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"http"</span><span class="p">,</span> <span class="s2">"https"</span><span class="p">]:</span>
+        <span class="k">return</span> <span class="kc">None</span>
+
+    <span class="c1"># Memastikan hostname sesuai domain awal</span>
+    <span class="k">if</span> <span class="n">parsed</span><span class="o">.</span><span class="n">hostname</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">None</span>
+
+    <span class="k">if</span> <span class="n">parsed</span><span class="o">.</span><span class="n">hostname</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="o">!=</span> <span class="n">BASE_DOMAIN</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">None</span>
+
+    <span class="c1"># Menghilangkan fragment dan parameter kosong</span>
+    <span class="n">normalized</span> <span class="o">=</span> <span class="n">parsed</span><span class="o">.</span><span class="n">_replace</span><span class="p">(</span>
+        <span class="n">scheme</span><span class="o">=</span><span class="n">parsed</span><span class="o">.</span><span class="n">scheme</span><span class="o">.</span><span class="n">lower</span><span class="p">(),</span>
+        <span class="n">netloc</span><span class="o">=</span><span class="n">parsed</span><span class="o">.</span><span class="n">netloc</span><span class="o">.</span><span class="n">lower</span><span class="p">(),</span>
+        <span class="n">path</span><span class="o">=</span><span class="n">parsed</span><span class="o">.</span><span class="n">path</span> <span class="ow">or</span> <span class="s2">"/"</span>
+    <span class="p">)</span>
+
+    <span class="n">result</span> <span class="o">=</span> <span class="n">normalized</span><span class="o">.</span><span class="n">geturl</span><span class="p">()</span>
+
+    <span class="c1"># Menghilangkan trailing slash kecuali halaman utama</span>
+    <span class="k">if</span> <span class="n">result</span><span class="o">.</span><span class="n">endswith</span><span class="p">(</span><span class="s2">"/"</span><span class="p">)</span> <span class="ow">and</span> <span class="n">normalized</span><span class="o">.</span><span class="n">path</span> <span class="o">!=</span> <span class="s2">"/"</span><span class="p">:</span>
+        <span class="n">result</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">rstrip</span><span class="p">(</span><span class="s2">"/"</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">result</span>
+
+
+<span class="c1"># Pengujian normalisasi URL</span>
+<span class="n">test_url</span> <span class="o">=</span> <span class="s2">"https://www.cnnindonesia.com/"</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"URL sebelum :"</span><span class="p">,</span> <span class="n">test_url</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"URL sesudah :"</span><span class="p">,</span> <span class="n">normalize_url</span><span class="p">(</span><span class="n">test_url</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>URL sebelum : https://www.cnnindonesia.com/
+URL sesudah : None
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="ekstraksi-hyperlink-dari-halaman-website">
+<h2>6. Ekstraksi Hyperlink dari Halaman Website<a class="headerlink" href="#ekstraksi-hyperlink-dari-halaman-website" title="Link to this heading">#</a></h2>
+<p>Tahap ini bertujuan untuk mengambil seluruh tautan yang
+terdapat pada halaman HTML CNN Indonesia.</p>
+<p>Ekstraksi dilakukan menggunakan library BeautifulSoup
+dengan mencari elemen HTML <a> yang memiliki atribut href.</p>
+<p>Setiap tautan yang ditemukan akan:</p>
+<ol class="arabic simple">
+<li><p>Diambil dari atribut href.</p></li>
+<li><p>Diubah menjadi URL absolut menggunakan urljoin.</p></li>
+<li><p>Dinormalisasi menggunakan fungsi normalize_url.</p></li>
+<li><p>Diperiksa agar hanya berasal dari domain CNN Indonesia.</p></li>
+<li><p>Disimpan sebagai daftar hyperlink unik.</p></li>
+</ol>
+<p>Hasil ekstraksi ini akan menjadi dasar pembentukan hubungan
+antarhalaman pada directed graph.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">extract_links</span><span class="p">(</span><span class="n">html</span><span class="p">,</span> <span class="n">current_url</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Mengekstraksi hyperlink internal dari halaman HTML.</span>
+<span class="sd">    """</span>
+
+    <span class="n">soup</span> <span class="o">=</span> <span class="n">BeautifulSoup</span><span class="p">(</span><span class="n">html</span><span class="p">,</span> <span class="s2">"html.parser"</span><span class="p">)</span>
+
+    <span class="n">links</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
+
+    <span class="k">for</span> <span class="n">tag</span> <span class="ow">in</span> <span class="n">soup</span><span class="o">.</span><span class="n">find_all</span><span class="p">(</span><span class="s2">"a"</span><span class="p">,</span> <span class="n">href</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+
+        <span class="n">href</span> <span class="o">=</span> <span class="n">tag</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"href"</span><span class="p">)</span>
+
+        <span class="c1"># Mengubah URL relatif menjadi URL absolut</span>
+        <span class="n">absolute_url</span> <span class="o">=</span> <span class="n">urljoin</span><span class="p">(</span><span class="n">current_url</span><span class="p">,</span> <span class="n">href</span><span class="p">)</span>
+
+        <span class="c1"># Normalisasi dan validasi URL</span>
+        <span class="n">normalized</span> <span class="o">=</span> <span class="n">normalize_url</span><span class="p">(</span><span class="n">absolute_url</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="n">normalized</span><span class="p">:</span>
+            <span class="n">links</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">normalized</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">links</span>
+
+
+<span class="c1"># Menguji ekstraksi hyperlink dari halaman awal</span>
+<span class="n">initial_links</span> <span class="o">=</span> <span class="n">extract_links</span><span class="p">(</span>
+    <span class="n">response</span><span class="o">.</span><span class="n">text</span><span class="p">,</span>
+    <span class="n">response</span><span class="o">.</span><span class="n">url</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Jumlah hyperlink internal:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">initial_links</span><span class="p">))</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Contoh hyperlink yang ditemukan:"</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">link</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">initial_links</span><span class="p">)[:</span><span class="mi">10</span><span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">link</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Jumlah hyperlink internal: 0
+
+Contoh hyperlink yang ditemukan:
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="implementasi-web-crawler-menggunakan-bfs">
+<h2>7. Implementasi Web Crawler Menggunakan BFS<a class="headerlink" href="#implementasi-web-crawler-menggunakan-bfs" title="Link to this heading">#</a></h2>
+<p>Pada tahap ini dilakukan proses web crawling secara otomatis
+menggunakan algoritma Breadth-First Search (BFS).</p>
+<p>BFS merupakan algoritma penelusuran graf yang mengunjungi
+simpul berdasarkan tingkat kedalaman secara berurutan.</p>
+<p>Proses crawling dimulai dari URL awal (seed URL), kemudian
+sistem mengekstraksi tautan dari halaman tersebut dan
+memasukkannya ke dalam antrean (queue).</p>
+<p>Setiap URL dalam antrean akan dikunjungi secara bergantian
+hingga memenuhi batas maksimum halaman atau kedalaman.</p>
+<p>Tahapan proses crawling:</p>
+<ol class="arabic simple">
+<li><p>Memasukkan URL awal ke dalam queue.</p></li>
+<li><p>Mengambil URL pertama dari queue.</p></li>
+<li><p>Memeriksa apakah URL sudah pernah dikunjungi.</p></li>
+<li><p>Memeriksa izin akses melalui robots.txt.</p></li>
+<li><p>Mengambil konten HTML halaman.</p></li>
+<li><p>Mengekstraksi hyperlink internal.</p></li>
+<li><p>Menyimpan hubungan antara halaman asal dan tujuan.</p></li>
+<li><p>Memasukkan URL baru ke dalam queue.</p></li>
+<li><p>Mengulangi proses hingga batas crawling tercapai.</p></li>
+</ol>
+<p>Sistem menggunakan batas maksimum 30 halaman dan kedalaman
+maksimum 3 untuk membatasi proses penelusuran.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Import tambahan</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections</span><span class="w"> </span><span class="kn">import</span> <span class="n">deque</span>
+
+<span class="c1"># Struktur penyimpanan hasil crawling</span>
+<span class="n">pages_data</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="n">edges_data</span> <span class="o">=</span> <span class="p">[]</span>
+
+<span class="c1"># Queue BFS: (URL, depth)</span>
+<span class="n">queue</span> <span class="o">=</span> <span class="n">deque</span><span class="p">([(</span><span class="n">SEED_URL</span><span class="p">,</span> <span class="mi">0</span><span class="p">)])</span>
+
+<span class="c1"># Menyimpan URL yang sudah diproses</span>
+<span class="n">visited_urls</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
+
+<span class="c1"># Statistik crawling</span>
+<span class="n">total_requests</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="n">failed_requests</span> <span class="o">=</span> <span class="mi">0</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Memulai proses web crawling CNN Indonesia...</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="k">while</span> <span class="n">queue</span> <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">pages_data</span><span class="p">)</span> <span class="o">&lt;</span> <span class="n">MAX_PAGES</span><span class="p">:</span>
+
+    <span class="n">current_url</span><span class="p">,</span> <span class="n">current_depth</span> <span class="o">=</span> <span class="n">queue</span><span class="o">.</span><span class="n">popleft</span><span class="p">()</span>
+
+    <span class="c1"># Normalisasi URL</span>
+    <span class="n">current_url</span> <span class="o">=</span> <span class="n">normalize_url</span><span class="p">(</span><span class="n">current_url</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">current_url</span><span class="p">:</span>
+        <span class="k">continue</span>
+
+    <span class="c1"># Menghindari kunjungan berulang</span>
+    <span class="k">if</span> <span class="n">current_url</span> <span class="ow">in</span> <span class="n">visited_urls</span><span class="p">:</span>
+        <span class="k">continue</span>
+
+    <span class="n">visited_urls</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">current_url</span><span class="p">)</span>
+
+    <span class="c1"># Memeriksa batas kedalaman</span>
+    <span class="k">if</span> <span class="n">current_depth</span> <span class="o">&gt;</span> <span class="n">MAX_DEPTH</span><span class="p">:</span>
+        <span class="k">continue</span>
+
+    <span class="c1"># Memeriksa aturan robots.txt</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">robots</span><span class="o">.</span><span class="n">can_fetch</span><span class="p">(</span>
+        <span class="n">session</span><span class="o">.</span><span class="n">headers</span><span class="p">[</span><span class="s2">"User-Agent"</span><span class="p">],</span>
+        <span class="n">current_url</span>
+    <span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Diblokir robots.txt:"</span><span class="p">,</span> <span class="n">current_url</span><span class="p">)</span>
+        <span class="k">continue</span>
+
+    <span class="k">try</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">"[Depth </span><span class="si">{</span><span class="n">current_depth</span><span class="si">}</span><span class="s2">] "</span>
+            <span class="sa">f</span><span class="s2">"Mengunjungi: </span><span class="si">{</span><span class="n">current_url</span><span class="si">}</span><span class="s2">"</span>
+        <span class="p">)</span>
+
+        <span class="c1"># Mengirim HTTP request</span>
+        <span class="n">page_response</span> <span class="o">=</span> <span class="n">session</span><span class="o">.</span><span class="n">get</span><span class="p">(</span>
+            <span class="n">current_url</span><span class="p">,</span>
+            <span class="n">timeout</span><span class="o">=</span><span class="n">REQUEST_TIMEOUT</span><span class="p">,</span>
+            <span class="n">allow_redirects</span><span class="o">=</span><span class="kc">False</span>
+        <span class="p">)</span>
+
+        <span class="n">total_requests</span> <span class="o">+=</span> <span class="mi">1</span>
+
+        <span class="c1"># Memeriksa status HTTP</span>
+        <span class="k">if</span> <span class="n">page_response</span><span class="o">.</span><span class="n">status_code</span> <span class="o">!=</span> <span class="mi">200</span><span class="p">:</span>
+            <span class="nb">print</span><span class="p">(</span><span class="s2">"  Gagal, status:"</span><span class="p">,</span> <span class="n">page_response</span><span class="o">.</span><span class="n">status_code</span><span class="p">)</span>
+            <span class="n">failed_requests</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="n">REQUEST_DELAY</span><span class="p">)</span>
+            <span class="k">continue</span>
+
+        <span class="c1"># Memastikan halaman berupa HTML</span>
+        <span class="n">content_type</span> <span class="o">=</span> <span class="n">page_response</span><span class="o">.</span><span class="n">headers</span><span class="o">.</span><span class="n">get</span><span class="p">(</span>
+            <span class="s2">"Content-Type"</span><span class="p">,</span> <span class="s2">""</span>
+        <span class="p">)</span>
+
+        <span class="k">if</span> <span class="s2">"text/html"</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">content_type</span><span class="p">:</span>
+            <span class="nb">print</span><span class="p">(</span><span class="s2">"  Dilewati: bukan halaman HTML"</span><span class="p">)</span>
+            <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="n">REQUEST_DELAY</span><span class="p">)</span>
+            <span class="k">continue</span>
+
+        <span class="c1"># Menggunakan URL final sebagai sumber edge</span>
+        <span class="n">page_url</span> <span class="o">=</span> <span class="n">normalize_url</span><span class="p">(</span><span class="n">page_response</span><span class="o">.</span><span class="n">url</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">page_url</span><span class="p">:</span>
+            <span class="n">failed_requests</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="n">REQUEST_DELAY</span><span class="p">)</span>
+            <span class="k">continue</span>
+
+        <span class="c1"># Menghindari halaman duplikat akibat URL berbeda</span>
+        <span class="k">if</span> <span class="n">page_url</span> <span class="ow">in</span> <span class="n">pages_data</span><span class="p">:</span>
+            <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="n">REQUEST_DELAY</span><span class="p">)</span>
+            <span class="k">continue</span>
+
+        <span class="c1"># Menyimpan informasi halaman</span>
+        <span class="n">soup</span> <span class="o">=</span> <span class="n">BeautifulSoup</span><span class="p">(</span>
+            <span class="n">page_response</span><span class="o">.</span><span class="n">text</span><span class="p">,</span>
+            <span class="s2">"html.parser"</span>
+        <span class="p">)</span>
+
+        <span class="n">title_tag</span> <span class="o">=</span> <span class="n">soup</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s2">"title"</span><span class="p">)</span>
+
+        <span class="n">title</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="n">title_tag</span><span class="o">.</span><span class="n">get_text</span><span class="p">(</span><span class="n">strip</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">title_tag</span>
+            <span class="k">else</span> <span class="s2">"Tanpa Judul"</span>
+        <span class="p">)</span>
+
+        <span class="n">pages_data</span><span class="p">[</span><span class="n">page_url</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+            <span class="s2">"url"</span><span class="p">:</span> <span class="n">page_url</span><span class="p">,</span>
+            <span class="s2">"title"</span><span class="p">:</span> <span class="n">title</span><span class="p">,</span>
+            <span class="s2">"depth"</span><span class="p">:</span> <span class="n">current_depth</span><span class="p">,</span>
+            <span class="s2">"status_code"</span><span class="p">:</span> <span class="n">page_response</span><span class="o">.</span><span class="n">status_code</span>
+        <span class="p">}</span>
+
+        <span class="c1"># Mengekstraksi hyperlink</span>
+        <span class="n">extracted_links</span> <span class="o">=</span> <span class="n">extract_links</span><span class="p">(</span>
+            <span class="n">page_response</span><span class="o">.</span><span class="n">text</span><span class="p">,</span>
+            <span class="n">page_url</span>
+        <span class="p">)</span>
+
+        <span class="c1"># Menyimpan hubungan halaman asal dan tujuan</span>
+        <span class="k">for</span> <span class="n">link</span> <span class="ow">in</span> <span class="n">extracted_links</span><span class="p">:</span>
+
+            <span class="n">edges_data</span><span class="o">.</span><span class="n">append</span><span class="p">({</span>
+                <span class="s2">"source"</span><span class="p">:</span> <span class="n">page_url</span><span class="p">,</span>
+                <span class="s2">"target"</span><span class="p">:</span> <span class="n">link</span>
+            <span class="p">})</span>
+
+            <span class="c1"># Memasukkan URL baru ke queue</span>
+            <span class="k">if</span> <span class="p">(</span>
+                <span class="n">link</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">visited_urls</span>
+                <span class="ow">and</span> <span class="n">current_depth</span> <span class="o">&lt;</span> <span class="n">MAX_DEPTH</span>
+                <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">pages_data</span><span class="p">)</span> <span class="o">+</span> <span class="nb">len</span><span class="p">(</span><span class="n">queue</span><span class="p">)</span> <span class="o">&lt;</span> <span class="n">MAX_PAGES</span> <span class="o">*</span> <span class="mi">2</span>
+            <span class="p">):</span>
+                <span class="n">queue</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">link</span><span class="p">,</span> <span class="n">current_depth</span> <span class="o">+</span> <span class="mi">1</span><span class="p">))</span>
+
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"  Judul:"</span><span class="p">,</span> <span class="n">title</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"  Tautan ditemukan:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">extracted_links</span><span class="p">))</span>
+
+    <span class="k">except</span> <span class="n">requests</span><span class="o">.</span><span class="n">RequestException</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"  Terjadi kesalahan:"</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span>
+        <span class="n">failed_requests</span> <span class="o">+=</span> <span class="mi">1</span>
+
+    <span class="c1"># Memberikan jeda antarpermintaan</span>
+    <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="n">REQUEST_DELAY</span><span class="p">)</span>
+
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">=== CRAWLING SELESAI ==="</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Halaman berhasil :"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">pages_data</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Total request    :"</span><span class="p">,</span> <span class="n">total_requests</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Request gagal    :"</span><span class="p">,</span> <span class="n">failed_requests</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Relasi ditemukan :"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">edges_data</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Sisa antrean     :"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">queue</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Memulai proses web crawling CNN Indonesia...
+
+
+=== CRAWLING SELESAI ===
+Halaman berhasil : 0
+Total request    : 0
+Request gagal    : 0
+Relasi ditemukan : 0
+Sisa antrean     : 0
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="pengolahan-dan-penyimpanan-hasil-crawling">
+<h2>8. Pengolahan dan Penyimpanan Hasil Crawling<a class="headerlink" href="#pengolahan-dan-penyimpanan-hasil-crawling" title="Link to this heading">#</a></h2>
+<p>Data hasil crawling yang sebelumnya disimpan dalam struktur
+dictionary dan list akan diubah menjadi DataFrame menggunakan
+library Pandas.</p>
+<p>Pada tahap ini dilakukan:</p>
+<ol class="arabic simple">
+<li><p>Menampilkan daftar halaman yang berhasil diakses.</p></li>
+<li><p>Menampilkan judul dan URL setiap halaman.</p></li>
+<li><p>Menampilkan kedalaman masing-masing halaman.</p></li>
+<li><p>Menampilkan hubungan hyperlink antara halaman asal
+dan halaman tujuan.</p></li>
+<li><p>Memeriksa jumlah data dan duplikasi relasi.</p></li>
+</ol>
+<p>Data tersebut akan digunakan pada tahap pembangunan graph
+dan perhitungan PageRank.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Mengubah hasil crawling menjadi DataFrame</span>
+<span class="n">df_pages</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">pages_data</span><span class="o">.</span><span class="n">values</span><span class="p">()))</span>
+
+<span class="n">df_edges_raw</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span>
+    <span class="n">edges_data</span><span class="p">,</span>
+    <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"source"</span><span class="p">,</span> <span class="s2">"target"</span><span class="p">]</span>
+<span class="p">)</span>
+
+<span class="c1"># Menghilangkan duplikasi relasi</span>
+<span class="n">df_edges</span> <span class="o">=</span> <span class="n">df_edges_raw</span><span class="o">.</span><span class="n">drop_duplicates</span><span class="p">()</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"=== DATA HALAMAN ==="</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Jumlah halaman:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">df_pages</span><span class="p">))</span>
+<span class="n">display</span><span class="p">(</span><span class="n">df_pages</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">))</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">=== DATA RELASI ==="</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Jumlah relasi unik:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">df_edges</span><span class="p">))</span>
+<span class="n">display</span><span class="p">(</span><span class="n">df_edges</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>=== DATA HALAMAN ===
+Jumlah halaman: 0
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+  </tbody>
+</table>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>=== DATA RELASI ===
+Jumlah relasi unik: 0
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>source</th>
+      <th>target</th>
+    </tr>
+  </thead>
+  <tbody>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="pembangunan-directed-graph">
+<h2>9. Pembangunan Directed Graph<a class="headerlink" href="#pembangunan-directed-graph" title="Link to this heading">#</a></h2>
+<p>Directed Graph merupakan graf yang setiap sisinya memiliki
+arah tertentu.</p>
+<p>Dalam proyek ini:</p>
+<ul class="simple">
+<li><p>Vertex (Node) merepresentasikan halaman website.</p></li>
+<li><p>Edge merepresentasikan hubungan hyperlink.</p></li>
+<li><p>Arah edge menunjukkan halaman asal menuju halaman tujuan.</p></li>
+</ul>
+<p>Graph dibangun menggunakan library NetworkX dengan tipe
+Directed Graph (DiGraph).</p>
+<p>Setiap halaman yang berhasil di-crawl akan menjadi node.
+Hubungan antarhalaman akan menjadi edge apabila halaman
+asal dan halaman tujuan termasuk dalam data hasil crawling.</p>
+<p>Dengan demikian, graph menggambarkan struktur keterhubungan
+halaman CNN Indonesia berdasarkan hasil ekstraksi hyperlink.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Membuat Directed Graph</span>
+<span class="n">G</span> <span class="o">=</span> <span class="n">nx</span><span class="o">.</span><span class="n">DiGraph</span><span class="p">()</span>
+
+<span class="c1"># Menambahkan seluruh halaman hasil crawling sebagai node</span>
+<span class="k">for</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span> <span class="ow">in</span> <span class="n">pages_data</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+    <span class="n">G</span><span class="o">.</span><span class="n">add_node</span><span class="p">(</span>
+        <span class="n">url</span><span class="p">,</span>
+        <span class="n">title</span><span class="o">=</span><span class="n">data</span><span class="p">[</span><span class="s2">"title"</span><span class="p">],</span>
+        <span class="n">depth</span><span class="o">=</span><span class="n">data</span><span class="p">[</span><span class="s2">"depth"</span><span class="p">]</span>
+    <span class="p">)</span>
+
+<span class="c1"># Menambahkan edge hanya jika kedua halaman berhasil di-crawl</span>
+<span class="n">crawled_urls</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">pages_data</span><span class="o">.</span><span class="n">keys</span><span class="p">())</span>
+
+<span class="n">valid_edges</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">"source"</span><span class="p">],</span> <span class="n">row</span><span class="p">[</span><span class="s2">"target"</span><span class="p">])</span>
+    <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">df_edges</span><span class="o">.</span><span class="n">iterrows</span><span class="p">()</span>
+    <span class="k">if</span> <span class="p">(</span>
+        <span class="n">row</span><span class="p">[</span><span class="s2">"source"</span><span class="p">]</span> <span class="ow">in</span> <span class="n">crawled_urls</span>
+        <span class="ow">and</span> <span class="n">row</span><span class="p">[</span><span class="s2">"target"</span><span class="p">]</span> <span class="ow">in</span> <span class="n">crawled_urls</span>
+    <span class="p">)</span>
+<span class="p">]</span>
+
+<span class="n">G</span><span class="o">.</span><span class="n">add_edges_from</span><span class="p">(</span><span class="n">valid_edges</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"=== INFORMASI GRAPH ==="</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Jumlah Vertex :"</span><span class="p">,</span> <span class="n">G</span><span class="o">.</span><span class="n">number_of_nodes</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Jumlah Edge   :"</span><span class="p">,</span> <span class="n">G</span><span class="o">.</span><span class="n">number_of_edges</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Directed Graph:"</span><span class="p">,</span> <span class="n">G</span><span class="o">.</span><span class="n">is_directed</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Graph Density :"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">nx</span><span class="o">.</span><span class="n">density</span><span class="p">(</span><span class="n">G</span><span class="p">),</span> <span class="mi">4</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>=== INFORMASI GRAPH ===
+Jumlah Vertex : 0
+Jumlah Edge   : 0
+Directed Graph: True
+Graph Density : 0
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="analisis-struktur-graph">
+<h2>10. Analisis Struktur Graph<a class="headerlink" href="#analisis-struktur-graph" title="Link to this heading">#</a></h2>
+<p>Analisis struktur graph dilakukan untuk mengetahui karakteristik
+hubungan antarhalaman website.</p>
+<p>Beberapa metrik yang dihitung meliputi:</p>
+<ol class="arabic simple">
+<li><p>Jumlah node, yaitu jumlah halaman yang berhasil di-crawl.</p></li>
+<li><p>Jumlah edge, yaitu jumlah hubungan hyperlink antarhalaman.</p></li>
+<li><p>In-Degree, yaitu jumlah tautan masuk yang diterima suatu halaman.</p></li>
+<li><p>Out-Degree, yaitu jumlah tautan keluar dari suatu halaman.</p></li>
+<li><p>Graph Density, yaitu tingkat kepadatan hubungan antar-node.</p></li>
+</ol>
+<p>Analisis ini digunakan untuk memahami pola keterhubungan
+halaman sebelum dilakukan perhitungan PageRank.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Menghitung In-Degree dan Out-Degree</span>
+
+<span class="n">degree_data</span> <span class="o">=</span> <span class="p">[]</span>
+
+<span class="k">for</span> <span class="n">node</span> <span class="ow">in</span> <span class="n">G</span><span class="o">.</span><span class="n">nodes</span><span class="p">():</span>
+
+    <span class="n">degree_data</span><span class="o">.</span><span class="n">append</span><span class="p">({</span>
+        <span class="s2">"URL"</span><span class="p">:</span> <span class="n">node</span><span class="p">,</span>
+        <span class="s2">"In-Degree"</span><span class="p">:</span> <span class="n">G</span><span class="o">.</span><span class="n">in_degree</span><span class="p">(</span><span class="n">node</span><span class="p">),</span>
+        <span class="s2">"Out-Degree"</span><span class="p">:</span> <span class="n">G</span><span class="o">.</span><span class="n">out_degree</span><span class="p">(</span><span class="n">node</span><span class="p">),</span>
+        <span class="s2">"Total Degree"</span><span class="p">:</span> <span class="n">G</span><span class="o">.</span><span class="n">degree</span><span class="p">(</span><span class="n">node</span><span class="p">)</span>
+    <span class="p">})</span>
+
+<span class="c1"># Membuat DataFrame dengan kolom yang ditentukan</span>
+<span class="n">df_degree</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span>
+    <span class="n">degree_data</span><span class="p">,</span>
+    <span class="n">columns</span><span class="o">=</span><span class="p">[</span>
+        <span class="s2">"URL"</span><span class="p">,</span>
+        <span class="s2">"In-Degree"</span><span class="p">,</span>
+        <span class="s2">"Out-Degree"</span><span class="p">,</span>
+        <span class="s2">"Total Degree"</span>
+    <span class="p">]</span>
+<span class="p">)</span>
+
+<span class="c1"># Mengurutkan berdasarkan Total Degree</span>
+<span class="k">if</span> <span class="ow">not</span> <span class="n">df_degree</span><span class="o">.</span><span class="n">empty</span><span class="p">:</span>
+
+    <span class="n">df_degree</span> <span class="o">=</span> <span class="n">df_degree</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span>
+        <span class="n">by</span><span class="o">=</span><span class="s2">"Total Degree"</span><span class="p">,</span>
+        <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span>
+    <span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"=== ANALISIS DEGREE ==="</span><span class="p">)</span>
+    <span class="n">display</span><span class="p">(</span><span class="n">df_degree</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">))</span>
+
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Belum ada node dalam graph."</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Periksa kembali hasil crawling dan pembangunan graph."</span><span class="p">)</span>
+
+<span class="c1"># Statistik Graph</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">=== STATISTIK GRAPH ==="</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Jumlah Node   :"</span><span class="p">,</span> <span class="n">G</span><span class="o">.</span><span class="n">number_of_nodes</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Jumlah Edge   :"</span><span class="p">,</span> <span class="n">G</span><span class="o">.</span><span class="n">number_of_edges</span><span class="p">())</span>
+
+<span class="k">if</span> <span class="n">G</span><span class="o">.</span><span class="n">number_of_nodes</span><span class="p">()</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Graph Density :"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">nx</span><span class="o">.</span><span class="n">density</span><span class="p">(</span><span class="n">G</span><span class="p">),</span> <span class="mi">4</span><span class="p">))</span>
+
+    <span class="nb">print</span><span class="p">(</span>
+        <span class="s2">"Rata-rata In-Degree:"</span><span class="p">,</span>
+        <span class="nb">round</span><span class="p">(</span>
+            <span class="nb">sum</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">G</span><span class="o">.</span><span class="n">in_degree</span><span class="p">())</span><span class="o">.</span><span class="n">values</span><span class="p">())</span>
+            <span class="o">/</span> <span class="n">G</span><span class="o">.</span><span class="n">number_of_nodes</span><span class="p">(),</span> <span class="mi">2</span>
+        <span class="p">)</span>
+    <span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span>
+        <span class="s2">"Rata-rata Out-Degree:"</span><span class="p">,</span>
+        <span class="nb">round</span><span class="p">(</span>
+            <span class="nb">sum</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">G</span><span class="o">.</span><span class="n">out_degree</span><span class="p">())</span><span class="o">.</span><span class="n">values</span><span class="p">())</span>
+            <span class="o">/</span> <span class="n">G</span><span class="o">.</span><span class="n">number_of_nodes</span><span class="p">(),</span> <span class="mi">2</span>
+        <span class="p">)</span>
+    <span class="p">)</span>
+
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Graph Density : 0"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Graph belum memiliki node."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Belum ada node dalam graph.
+Periksa kembali hasil crawling dan pembangunan graph.
+
+=== STATISTIK GRAPH ===
+Jumlah Node   : 0
+Jumlah Edge   : 0
+Graph Density : 0
+Graph belum memiliki node.
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="perhitungan-pagerank">
+<h2>11. Perhitungan PageRank<a class="headerlink" href="#perhitungan-pagerank" title="Link to this heading">#</a></h2>
+<p>PageRank merupakan algoritma yang digunakan untuk menentukan tingkat kepentingan suatu halaman berdasarkan struktur hyperlink yang menghubungkannya dengan halaman lain.</p>
+<p>Algoritma ini menggunakan konsep bahwa halaman yang menerima tautan dari halaman lain yang memiliki tingkat kepentingan tinggi cenderung memiliki nilai PageRank yang lebih tinggi.</p>
+<p>Perhitungan PageRank menggunakan rumus:</p>
+<p>PR(A) = (1-d)/N + d × Σ(PR(Ti)/C(Ti))</p>
+<p>Keterangan:</p>
+<ul class="simple">
+<li><p>PR(A) = Nilai PageRank halaman A.</p></li>
+<li><p>d = Damping factor sebesar 0,85.</p></li>
+<li><p>N = Jumlah seluruh halaman dalam graph.</p></li>
+<li><p>Ti = Halaman yang memberikan tautan menuju halaman A.</p></li>
+<li><p>C(Ti) = Jumlah tautan keluar dari halaman Ti.</p></li>
+</ul>
+<p>Perhitungan dilakukan secara iteratif hingga mencapai kondisi konvergen atau batas iterasi yang ditentukan.</p>
+<p>Pada penelitian ini, perhitungan PageRank dilakukan menggunakan fungsi pagerank() dari library NetworkX.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Parameter PageRank</span>
+
+<span class="n">DAMPING_FACTOR</span> <span class="o">=</span> <span class="mf">0.85</span>
+<span class="n">MAX_ITERATIONS</span> <span class="o">=</span> <span class="mi">100</span>
+<span class="n">TOLERANCE</span> <span class="o">=</span> <span class="mf">1e-6</span>
+
+<span class="c1"># Memeriksa graph sebelum menghitung PageRank</span>
+<span class="k">if</span> <span class="n">G</span><span class="o">.</span><span class="n">number_of_nodes</span><span class="p">()</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+
+    <span class="c1"># Menghitung PageRank</span>
+    <span class="n">pagerank_scores</span> <span class="o">=</span> <span class="n">nx</span><span class="o">.</span><span class="n">pagerank</span><span class="p">(</span>
+        <span class="n">G</span><span class="p">,</span>
+        <span class="n">alpha</span><span class="o">=</span><span class="n">DAMPING_FACTOR</span><span class="p">,</span>
+        <span class="n">max_iter</span><span class="o">=</span><span class="n">MAX_ITERATIONS</span><span class="p">,</span>
+        <span class="n">tol</span><span class="o">=</span><span class="n">TOLERANCE</span>
+    <span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Perhitungan PageRank berhasil!"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Jumlah halaman:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">pagerank_scores</span><span class="p">))</span>
+
+    <span class="nb">print</span><span class="p">(</span>
+        <span class="s2">"Total skor PageRank:"</span><span class="p">,</span>
+        <span class="nb">round</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">pagerank_scores</span><span class="o">.</span><span class="n">values</span><span class="p">()),</span> <span class="mi">6</span><span class="p">)</span>
+    <span class="p">)</span>
+
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">pagerank_scores</span> <span class="o">=</span> <span class="p">{}</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Graph masih kosong."</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Periksa kembali proses crawling."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Graph masih kosong.
+Periksa kembali proses crawling.
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="peringkat-halaman-berdasarkan-pagerank">
+<h2>12. Peringkat Halaman Berdasarkan PageRank<a class="headerlink" href="#peringkat-halaman-berdasarkan-pagerank" title="Link to this heading">#</a></h2>
+<p>Setelah mendapatkan nilai PageRank, setiap halaman akan diurutkan berdasarkan skor tertinggi hingga terendah.</p>
+<p>Halaman dengan nilai PageRank tertinggi menunjukkan tingkat kepentingan yang lebih besar berdasarkan struktur hubungan hyperlink dalam graph.</p>
+<p>Hasil peringkat disajikan dalam bentuk tabel yang berisi:</p>
+<ol class="arabic simple">
+<li><p>Nomor peringkat.</p></li>
+<li><p>URL halaman.</p></li>
+<li><p>Judul halaman.</p></li>
+<li><p>Nilai PageRank.</p></li>
+</ol>
+<p>Tabel ini digunakan untuk mengetahui halaman yang memiliki tingkat kepentingan tertinggi dalam jaringan halaman CNN Indonesia yang berhasil di-crawl.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Mengubah skor PageRank menjadi DataFrame</span>
+
+<span class="n">df_pagerank</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span>
+    <span class="nb">list</span><span class="p">(</span><span class="n">pagerank_scores</span><span class="o">.</span><span class="n">items</span><span class="p">()),</span>
+    <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"URL"</span><span class="p">,</span> <span class="s2">"PageRank"</span><span class="p">]</span>
+<span class="p">)</span>
+
+<span class="k">if</span> <span class="ow">not</span> <span class="n">df_pagerank</span><span class="o">.</span><span class="n">empty</span><span class="p">:</span>
+
+    <span class="c1"># Menambahkan judul halaman</span>
+    <span class="n">df_pagerank</span> <span class="o">=</span> <span class="n">df_pagerank</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span>
+        <span class="n">df_pages</span><span class="p">[[</span><span class="s2">"url"</span><span class="p">,</span> <span class="s2">"title"</span><span class="p">]],</span>
+        <span class="n">left_on</span><span class="o">=</span><span class="s2">"URL"</span><span class="p">,</span>
+        <span class="n">right_on</span><span class="o">=</span><span class="s2">"url"</span><span class="p">,</span>
+        <span class="n">how</span><span class="o">=</span><span class="s2">"left"</span>
+    <span class="p">)</span>
+
+    <span class="c1"># Mengurutkan berdasarkan PageRank tertinggi</span>
+    <span class="n">df_pagerank</span> <span class="o">=</span> <span class="n">df_pagerank</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span>
+        <span class="n">by</span><span class="o">=</span><span class="s2">"PageRank"</span><span class="p">,</span>
+        <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span>
+    <span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+    <span class="c1"># Menambahkan nomor peringkat</span>
+    <span class="n">df_pagerank</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span>
+        <span class="mi">0</span><span class="p">,</span>
+        <span class="s2">"Peringkat"</span><span class="p">,</span>
+        <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">df_pagerank</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+    <span class="p">)</span>
+
+    <span class="n">df_pagerank</span> <span class="o">=</span> <span class="n">df_pagerank</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span>
+        <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"url"</span><span class="p">]</span>
+    <span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"=== PERINGKAT PAGERANK ==="</span><span class="p">)</span>
+
+    <span class="n">display</span><span class="p">(</span>
+        <span class="n">df_pagerank</span><span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">format</span><span class="p">({</span>
+            <span class="s2">"PageRank"</span><span class="p">:</span> <span class="s2">"</span><span class="si">{:.6f}</span><span class="s2">"</span>
+        <span class="p">})</span>
+    <span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Halaman dengan PageRank tertinggi:"</span><span class="p">)</span>
+    <span class="n">display</span><span class="p">(</span><span class="n">df_pagerank</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
+
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Belum ada hasil PageRank."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Belum ada hasil PageRank.
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="visualisasi-directed-graph">
+<h2>13. Visualisasi Directed Graph<a class="headerlink" href="#visualisasi-directed-graph" title="Link to this heading">#</a></h2>
+<p>Visualisasi graph digunakan untuk menggambarkan hubungan
+antarhalaman website secara grafis.</p>
+<p>Setiap node merepresentasikan satu halaman website,
+sedangkan edge menunjukkan arah hubungan hyperlink.</p>
+<p>Visualisasi dilakukan menggunakan library NetworkX
+dan Matplotlib.</p>
+<p>Ketentuan visualisasi:</p>
+<ol class="arabic simple">
+<li><p>Node merepresentasikan halaman website.</p></li>
+<li><p>Edge menunjukkan arah tautan antarhalaman.</p></li>
+<li><p>Ukuran node disesuaikan dengan nilai PageRank.</p></li>
+<li><p>Warna node menunjukkan perbedaan nilai PageRank.</p></li>
+<li><p>Label node menampilkan alamat halaman secara ringkas.</p></li>
+</ol>
+<p>Visualisasi ini bertujuan untuk membantu memahami struktur
+jaringan dan mengidentifikasi halaman yang memiliki
+tingkat kepentingan lebih tinggi berdasarkan PageRank.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Memastikan graph memiliki node</span>
+<span class="k">if</span> <span class="n">G</span><span class="o">.</span><span class="n">number_of_nodes</span><span class="p">()</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+
+    <span class="c1"># Menentukan posisi setiap node</span>
+    <span class="n">pos</span> <span class="o">=</span> <span class="n">nx</span><span class="o">.</span><span class="n">spring_layout</span><span class="p">(</span>
+        <span class="n">G</span><span class="p">,</span>
+        <span class="n">seed</span><span class="o">=</span><span class="mi">42</span><span class="p">,</span>
+        <span class="n">k</span><span class="o">=</span><span class="mf">1.5</span>
+    <span class="p">)</span>
+
+    <span class="c1"># Mengambil nilai PageRank setiap node</span>
+    <span class="n">node_values</span> <span class="o">=</span> <span class="p">[</span>
+        <span class="n">pagerank_scores</span><span class="p">[</span><span class="n">node</span><span class="p">]</span>
+        <span class="k">for</span> <span class="n">node</span> <span class="ow">in</span> <span class="n">G</span><span class="o">.</span><span class="n">nodes</span><span class="p">()</span>
+    <span class="p">]</span>
+
+    <span class="c1"># Mengatur ukuran node berdasarkan PageRank</span>
+    <span class="n">node_sizes</span> <span class="o">=</span> <span class="p">[</span>
+        <span class="mi">800</span> <span class="o">+</span> <span class="n">pagerank_scores</span><span class="p">[</span><span class="n">node</span><span class="p">]</span> <span class="o">*</span> <span class="mi">15000</span>
+        <span class="k">for</span> <span class="n">node</span> <span class="ow">in</span> <span class="n">G</span><span class="o">.</span><span class="n">nodes</span><span class="p">()</span>
+    <span class="p">]</span>
+
+    <span class="c1"># Membuat label URL lebih ringkas</span>
+    <span class="n">labels</span> <span class="o">=</span> <span class="p">{</span>
+        <span class="n">node</span><span class="p">:</span> <span class="n">urlparse</span><span class="p">(</span><span class="n">node</span><span class="p">)</span><span class="o">.</span><span class="n">path</span><span class="p">[:</span><span class="mi">20</span><span class="p">]</span> <span class="ow">or</span> <span class="s2">"/"</span>
+        <span class="k">for</span> <span class="n">node</span> <span class="ow">in</span> <span class="n">G</span><span class="o">.</span><span class="n">nodes</span><span class="p">()</span>
+    <span class="p">}</span>
+
+    <span class="c1"># Membuat visualisasi</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">16</span><span class="p">,</span> <span class="mi">12</span><span class="p">))</span>
+
+    <span class="n">nx</span><span class="o">.</span><span class="n">draw_networkx_nodes</span><span class="p">(</span>
+        <span class="n">G</span><span class="p">,</span>
+        <span class="n">pos</span><span class="p">,</span>
+        <span class="n">node_size</span><span class="o">=</span><span class="n">node_sizes</span><span class="p">,</span>
+        <span class="n">node_color</span><span class="o">=</span><span class="n">node_values</span><span class="p">,</span>
+        <span class="n">cmap</span><span class="o">=</span><span class="n">plt</span><span class="o">.</span><span class="n">cm</span><span class="o">.</span><span class="n">viridis</span><span class="p">,</span>
+        <span class="n">alpha</span><span class="o">=</span><span class="mf">0.9</span>
+    <span class="p">)</span>
+
+    <span class="n">nx</span><span class="o">.</span><span class="n">draw_networkx_edges</span><span class="p">(</span>
+        <span class="n">G</span><span class="p">,</span>
+        <span class="n">pos</span><span class="p">,</span>
+        <span class="n">arrows</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+        <span class="n">arrowsize</span><span class="o">=</span><span class="mi">12</span><span class="p">,</span>
+        <span class="n">edge_color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">,</span>
+        <span class="n">alpha</span><span class="o">=</span><span class="mf">0.35</span>
+    <span class="p">)</span>
+
+    <span class="n">nx</span><span class="o">.</span><span class="n">draw_networkx_labels</span><span class="p">(</span>
+        <span class="n">G</span><span class="p">,</span>
+        <span class="n">pos</span><span class="p">,</span>
+        <span class="n">labels</span><span class="o">=</span><span class="n">labels</span><span class="p">,</span>
+        <span class="n">font_size</span><span class="o">=</span><span class="mi">7</span>
+    <span class="p">)</span>
+
+    <span class="c1"># Menambahkan colorbar PageRank</span>
+    <span class="n">nodes</span> <span class="o">=</span> <span class="n">nx</span><span class="o">.</span><span class="n">draw_networkx_nodes</span><span class="p">(</span>
+        <span class="n">G</span><span class="p">,</span>
+        <span class="n">pos</span><span class="p">,</span>
+        <span class="n">node_size</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+        <span class="n">node_color</span><span class="o">=</span><span class="n">node_values</span><span class="p">,</span>
+        <span class="n">cmap</span><span class="o">=</span><span class="n">plt</span><span class="o">.</span><span class="n">cm</span><span class="o">.</span><span class="n">viridis</span>
+    <span class="p">)</span>
+
+    <span class="n">plt</span><span class="o">.</span><span class="n">colorbar</span><span class="p">(</span>
+        <span class="n">nodes</span><span class="p">,</span>
+        <span class="n">label</span><span class="o">=</span><span class="s2">"Nilai PageRank"</span>
+    <span class="p">)</span>
+
+    <span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span>
+        <span class="s2">"Directed Graph Web Crawling CNN Indonesia"</span><span class="p">,</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span>
+    <span class="p">)</span>
+
+    <span class="n">plt</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s2">"off"</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Graph kosong, visualisasi tidak dapat dibuat."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Graph kosong, visualisasi tidak dapat dibuat.
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="visualisasi-graph-interaktif-menggunakan-pyvis">
+<h2>14. Visualisasi Graph Interaktif Menggunakan PyVis<a class="headerlink" href="#visualisasi-graph-interaktif-menggunakan-pyvis" title="Link to this heading">#</a></h2>
+<p>Pada tahap ini dilakukan visualisasi directed graph secara
+interaktif menggunakan library PyVis.</p>
+<p>Berbeda dengan Matplotlib yang menghasilkan visualisasi
+statis, PyVis memungkinkan pengguna berinteraksi langsung
+dengan graph.</p>
+<p>Fitur visualisasi meliputi:</p>
+<ol class="arabic simple">
+<li><p>Menggeser posisi node.</p></li>
+<li><p>Memperbesar dan memperkecil tampilan graph.</p></li>
+<li><p>Melihat hubungan antarhalaman.</p></li>
+<li><p>Melihat informasi URL dan nilai PageRank.</p></li>
+<li><p>Mengamati ukuran node berdasarkan nilai PageRank.</p></li>
+</ol>
+<p>Setiap node merepresentasikan halaman website dan setiap
+edge menunjukkan arah hubungan hyperlink.</p>
+<p>Visualisasi ini membantu pengguna memahami struktur
+keterhubungan halaman website secara lebih interaktif.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pyvis.network</span><span class="w"> </span><span class="kn">import</span> <span class="n">Network</span>
+
+<span class="k">if</span> <span class="n">G</span><span class="o">.</span><span class="n">number_of_nodes</span><span class="p">()</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+
+    <span class="n">net</span> <span class="o">=</span> <span class="n">Network</span><span class="p">(</span>
+        <span class="n">height</span><span class="o">=</span><span class="s2">"750px"</span><span class="p">,</span>
+        <span class="n">width</span><span class="o">=</span><span class="s2">"100%"</span><span class="p">,</span>
+        <span class="n">directed</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+        <span class="n">bgcolor</span><span class="o">=</span><span class="s2">"#ffffff"</span><span class="p">,</span>
+        <span class="n">font_color</span><span class="o">=</span><span class="s2">"#222222"</span><span class="p">,</span>
+        <span class="n">notebook</span><span class="o">=</span><span class="kc">True</span>
+    <span class="p">)</span>
+
+    <span class="c1"># Menambahkan node</span>
+    <span class="k">for</span> <span class="n">node</span> <span class="ow">in</span> <span class="n">G</span><span class="o">.</span><span class="n">nodes</span><span class="p">():</span>
+
+        <span class="n">score</span> <span class="o">=</span> <span class="n">pagerank_scores</span><span class="p">[</span><span class="n">node</span><span class="p">]</span>
+
+        <span class="n">net</span><span class="o">.</span><span class="n">add_node</span><span class="p">(</span>
+            <span class="n">node</span><span class="p">,</span>
+            <span class="n">label</span><span class="o">=</span><span class="n">urlparse</span><span class="p">(</span><span class="n">node</span><span class="p">)</span><span class="o">.</span><span class="n">path</span><span class="p">[:</span><span class="mi">25</span><span class="p">]</span> <span class="ow">or</span> <span class="s2">"/"</span><span class="p">,</span>
+            <span class="n">title</span><span class="o">=</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">"URL: </span><span class="si">{</span><span class="n">node</span><span class="si">}</span><span class="s2">&lt;br&gt;"</span>
+                <span class="sa">f</span><span class="s2">"PageRank: </span><span class="si">{</span><span class="n">score</span><span class="si">:</span><span class="s2">.6f</span><span class="si">}</span><span class="s2">"</span>
+            <span class="p">),</span>
+            <span class="n">size</span><span class="o">=</span><span class="mi">15</span> <span class="o">+</span> <span class="n">score</span> <span class="o">*</span> <span class="mi">500</span>
+        <span class="p">)</span>
+
+    <span class="c1"># Menambahkan edge</span>
+    <span class="k">for</span> <span class="n">source</span><span class="p">,</span> <span class="n">target</span> <span class="ow">in</span> <span class="n">G</span><span class="o">.</span><span class="n">edges</span><span class="p">():</span>
+
+        <span class="n">net</span><span class="o">.</span><span class="n">add_edge</span><span class="p">(</span>
+            <span class="n">source</span><span class="p">,</span>
+            <span class="n">target</span><span class="p">,</span>
+            <span class="n">arrows</span><span class="o">=</span><span class="s2">"to"</span>
+        <span class="p">)</span>
+
+    <span class="c1"># Pengaturan tata letak graph</span>
+    <span class="n">net</span><span class="o">.</span><span class="n">force_atlas_2based</span><span class="p">(</span>
+        <span class="n">gravity</span><span class="o">=-</span><span class="mi">50</span><span class="p">,</span>
+        <span class="n">central_gravity</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span>
+        <span class="n">spring_length</span><span class="o">=</span><span class="mi">150</span><span class="p">,</span>
+        <span class="n">spring_strength</span><span class="o">=</span><span class="mf">0.08</span>
+    <span class="p">)</span>
+
+    <span class="c1"># Menyimpan dan menampilkan graph</span>
+    <span class="n">net</span><span class="o">.</span><span class="n">write_html</span><span class="p">(</span>
+        <span class="s2">"graph_pagerank.html"</span><span class="p">,</span>
+        <span class="n">notebook</span><span class="o">=</span><span class="kc">False</span>
+    <span class="p">)</span>
+
+    <span class="n">display</span><span class="p">(</span>
+        <span class="n">HTML</span><span class="p">(</span><span class="s2">"graph_pagerank.html"</span><span class="p">)</span>
+    <span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Graph interaktif berhasil dibuat."</span><span class="p">)</span>
+
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Graph kosong, visualisasi tidak dapat dibuat."</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Graph kosong, visualisasi tidak dapat dibuat.
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="ekspor-hasil-crawling-dan-pagerank-ke-csv">
+<h2>15. Ekspor Hasil Crawling dan PageRank ke CSV<a class="headerlink" href="#ekspor-hasil-crawling-dan-pagerank-ke-csv" title="Link to this heading">#</a></h2>
+<p>Tahap ini bertujuan untuk menyimpan seluruh hasil crawling
+dan analisis PageRank ke dalam file CSV.</p>
+<p>File yang dihasilkan meliputi:</p>
+<ol class="arabic simple">
+<li><p>hasil_crawling.csv
+Berisi daftar halaman yang berhasil di-crawl.</p></li>
+<li><p>relasi_graph.csv
+Berisi hubungan hyperlink antara halaman asal
+dan halaman tujuan.</p></li>
+<li><p>hasil_pagerank.csv
+Berisi peringkat dan nilai PageRank setiap halaman.</p></li>
+<li><p>analisis_degree.csv
+Berisi nilai In-Degree, Out-Degree, dan Total Degree.</p></li>
+</ol>
+<p>Penyimpanan ini memungkinkan data digunakan kembali
+untuk analisis dan dokumentasi hasil penelitian.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Menyimpan hasil crawling</span>
+<span class="n">df_pages</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span>
+    <span class="s2">"hasil_crawling.csv"</span><span class="p">,</span>
+    <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+    <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8-sig"</span>
+<span class="p">)</span>
+
+<span class="c1"># Menyimpan relasi graph</span>
+<span class="n">df_edges</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span>
+    <span class="s2">"relasi_graph.csv"</span><span class="p">,</span>
+    <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+    <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8-sig"</span>
+<span class="p">)</span>
+
+<span class="c1"># Menyimpan hasil PageRank</span>
+<span class="n">df_pagerank</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span>
+    <span class="s2">"hasil_pagerank.csv"</span><span class="p">,</span>
+    <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+    <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8-sig"</span>
+<span class="p">)</span>
+
+<span class="c1"># Menyimpan analisis degree</span>
+<span class="n">df_degree</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span>
+    <span class="s2">"analisis_degree.csv"</span><span class="p">,</span>
+    <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+    <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8-sig"</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Seluruh file berhasil disimpan!"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Daftar file:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"1. hasil_crawling.csv"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"2. relasi_graph.csv"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"3. hasil_pagerank.csv"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"4. analisis_degree.csv"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"5. graph_pagerank.html"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Seluruh file berhasil disimpan!
+
+Daftar file:
+1. hasil_crawling.csv
+2. relasi_graph.csv
+3. hasil_pagerank.csv
+4. analisis_degree.csv
+5. graph_pagerank.html
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="ringkasan-hasil-web-crawling-dan-pagerank">
+<h2>16. Ringkasan Hasil Web Crawling dan PageRank<a class="headerlink" href="#ringkasan-hasil-web-crawling-dan-pagerank" title="Link to this heading">#</a></h2>
+<p>Tahap ini menyajikan ringkasan dari seluruh proses
+web crawling dan analisis PageRank.</p>
+<p>Informasi yang ditampilkan meliputi:</p>
+<ol class="arabic simple">
+<li><p>Jumlah halaman yang berhasil di-crawl.</p></li>
+<li><p>Jumlah vertex dalam graph.</p></li>
+<li><p>Jumlah edge dalam graph.</p></li>
+<li><p>Jumlah request yang berhasil dan gagal.</p></li>
+<li><p>Halaman dengan nilai PageRank tertinggi.</p></li>
+<li><p>Nilai PageRank tertinggi yang diperoleh.</p></li>
+</ol>
+<p>Ringkasan ini digunakan untuk mengetahui hasil akhir
+proses crawling serta mengidentifikasi halaman yang
+memiliki tingkat kepentingan tertinggi berdasarkan
+algoritma PageRank.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"="</span> <span class="o">*</span> <span class="mi">55</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"RINGKASAN WEB CRAWLING DAN ANALISIS PAGERANK"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span> <span class="o">*</span> <span class="mi">55</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">WEBSITE"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Sumber website:"</span><span class="p">,</span> <span class="n">SEED_URL</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">HASIL CRAWLING"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Halaman berhasil:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">pages_data</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Total request:"</span><span class="p">,</span> <span class="n">total_requests</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Request gagal:"</span><span class="p">,</span> <span class="n">failed_requests</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">HASIL GRAPH"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Jumlah vertex:"</span><span class="p">,</span> <span class="n">G</span><span class="o">.</span><span class="n">number_of_nodes</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Jumlah edge:"</span><span class="p">,</span> <span class="n">G</span><span class="o">.</span><span class="n">number_of_edges</span><span class="p">())</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">HASIL PAGERANK"</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="ow">not</span> <span class="n">df_pagerank</span><span class="o">.</span><span class="n">empty</span><span class="p">:</span>
+
+    <span class="n">top_page</span> <span class="o">=</span> <span class="n">df_pagerank</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Peringkat tertinggi:"</span><span class="p">,</span> <span class="n">top_page</span><span class="p">[</span><span class="s2">"Peringkat"</span><span class="p">])</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"URL:"</span><span class="p">,</span> <span class="n">top_page</span><span class="p">[</span><span class="s2">"URL"</span><span class="p">])</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Judul:"</span><span class="p">,</span> <span class="n">top_page</span><span class="p">[</span><span class="s2">"title"</span><span class="p">])</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Nilai PageRank:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">top_page</span><span class="p">[</span><span class="s2">"PageRank"</span><span class="p">],</span> <span class="mi">6</span><span class="p">))</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">TOP 5 HALAMAN"</span><span class="p">)</span>
+
+    <span class="n">display</span><span class="p">(</span>
+        <span class="n">df_pagerank</span><span class="p">[</span>
+            <span class="p">[</span><span class="s2">"Peringkat"</span><span class="p">,</span> <span class="s2">"title"</span><span class="p">,</span> <span class="s2">"URL"</span><span class="p">,</span> <span class="s2">"PageRank"</span><span class="p">]</span>
+        <span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
+    <span class="p">)</span>
+
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Belum ada hasil PageRank."</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span> <span class="o">+</span> <span class="s2">"="</span> <span class="o">*</span> <span class="mi">55</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"ANALISIS SELESAI"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span> <span class="o">*</span> <span class="mi">55</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>=======================================================
+RINGKASAN WEB CRAWLING DAN ANALISIS PAGERANK
+=======================================================
+
+WEBSITE
+Sumber website: https://www.cnnindonesia.com/
+
+HASIL CRAWLING
+Halaman berhasil: 0
+Total request: 0
+Request gagal: 0
+
+HASIL GRAPH
+Jumlah vertex: 0
+Jumlah edge: 0
+
+HASIL PAGERANK
+Belum ada hasil PageRank.
+
+=======================================================
+ANALISIS SELESAI
+=======================================================
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="kesimpulan">
+<h2>17. Kesimpulan<a class="headerlink" href="#kesimpulan" title="Link to this heading">#</a></h2>
+<p>Proyek ini telah mengimplementasikan proses web crawling
+untuk mengumpulkan halaman dan hyperlink dari website
+CNN Indonesia.</p>
+<p>Proses crawling menggunakan algoritma Breadth-First Search
+(BFS) dengan batas maksimum halaman dan kedalaman tertentu.</p>
+<p>Data hasil crawling kemudian diolah menjadi directed graph
+yang merepresentasikan hubungan antarhalaman berdasarkan
+hyperlink yang ditemukan.</p>
+<p>Selanjutnya, algoritma PageRank diterapkan untuk menghitung
+tingkat kepentingan setiap halaman berdasarkan struktur
+hubungan dalam graph.</p>
+<p>Hasil perhitungan diurutkan untuk memperoleh halaman dengan
+nilai PageRank tertinggi.</p>
+<p>Melalui proyek ini, dapat dipahami bagaimana web crawling,
+pembentukan graph, dan algoritma PageRank digunakan untuk
+menganalisis keterhubungan serta tingkat kepentingan halaman
+dalam suatu website.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "webmining312"
+        },
+        kernelOptions: {
+            name: "webmining312",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'webmining312'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="tugas_4.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Analisis Graf Berarah dan Tidak Berarah Menggunakan NetworkX</p>
+      </div>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#deskripsi">Deskripsi</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tujuan">Tujuan</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#konfigurasi-web-crawling">2. Konfigurasi Web Crawling</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemeriksaan-aturan-crawling-robots-txt">3. Pemeriksaan Aturan Crawling (robots.txt)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pengujian-koneksi-website">4. Pengujian Koneksi Website</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#normalisasi-dan-validasi-url">5. Normalisasi dan Validasi URL</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ekstraksi-hyperlink-dari-halaman-website">6. Ekstraksi Hyperlink dari Halaman Website</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#implementasi-web-crawler-menggunakan-bfs">7. Implementasi Web Crawler Menggunakan BFS</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pengolahan-dan-penyimpanan-hasil-crawling">8. Pengolahan dan Penyimpanan Hasil Crawling</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pembangunan-directed-graph">9. Pembangunan Directed Graph</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-struktur-graph">10. Analisis Struktur Graph</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#perhitungan-pagerank">11. Perhitungan PageRank</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#peringkat-halaman-berdasarkan-pagerank">12. Peringkat Halaman Berdasarkan PageRank</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualisasi-directed-graph">13. Visualisasi Directed Graph</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualisasi-graph-interaktif-menggunakan-pyvis">14. Visualisasi Graph Interaktif Menggunakan PyVis</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ekspor-hasil-crawling-dan-pagerank-ke-csv">15. Ekspor Hasil Crawling dan PageRank ke CSV</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ringkasan-hasil-web-crawling-dan-pagerank">16. Ringkasan Hasil Web Crawling dan PageRank</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kesimpulan">17. Kesimpulan</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By The Jupyter Book Community
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

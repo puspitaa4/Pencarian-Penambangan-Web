@@ -1,0 +1,11 @@
+﻿tahap,jumlah
+Identification - Scopus,34
+Identification - ScienceDirect (HTTP 401),0
+Identification - Web of Science (Pending),0
+Duplicates removed,0
+Records screened (Title & Abstract),34
+Excluded - Total,23
+Excluded - EC1 (Non-agricultural domain),14
+Excluded - EC2 (Non-satellite LULC / UAV / IoT / General),7
+Excluded - EC3 (Review / Survey paper),2
+Studies included in SLR,11

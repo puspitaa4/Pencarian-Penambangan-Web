@@ -1,0 +1,1149 @@
+﻿ref_oa_id,jumlah_pengutip,ref_year,ref_title,ref_doi
+W4286209056,12,2022,Performance of Machine Learning Classifiers in Classifying Stunting among Under-Five Children in Zambia,10.3390/children9071082
+W3172724059,9,2021,"Investigate the risk factors of stunting, wasting, and underweight among under-five Bangladeshi children and its prediction based on machine learning approach",10.1371/journal.pone.0253172
+W3203458222,9,2021,Machine learning algorithms for predicting undernutrition among under-five children in Ethiopia,10.1017/s1368980021004262
+W4391773868,9,2024,Predicting and identifying factors associated with undernutrition among children under five years in Ghana using machine learning algorithms,10.1371/journal.pone.0296625
+W4387234807,8,2023,Machine Learning Algorithms for Predicting Stunting among Under-Five Children in Papua New Guinea,10.3390/children10101638
+W3208235678,7,2021,A machine learning classifier approach for identifying the determinants of under-five child undernutrition in Ethiopian administrative zones,10.1186/s12911-021-01652-1
+W2148143831,6,2002,SMOTE: Synthetic Minority Over-sampling Technique,10.1613/jair.953
+W3025213933,6,2020,Machine learning algorithms for predicting malnutrition among under-five children in Bangladesh,10.1016/j.nut.2020.110861
+W4405127205,6,2024,Prediction of undernutrition and identification of its influencing predictors among under-five children in Bangladesh using explainable machine learning algorithms,10.1371/journal.pone.0315393
+W2295598076,5,2016,XGBoost: A Scalable Tree Boosting System,10.1145/2939672.2939785
+W4200102028,5,2021,Predicting undernutrition among elementary schoolchildren in the Philippines using machine learning algorithms,10.1016/j.nut.2021.111571
+W4402266033,5,2024,Machine Learning Classification Analysis for Proactive Prevention of Child Stunting in Bojongsoang: A Comparative Study,10.1109/icodsa62899.2024.10651698
+W2161643046,4,2013,Maternal and child undernutrition and overweight in low-income and middle-income countries,10.1016/s0140-6736(13)60937-x
+W2911964244,4,2001,Random Forests,10.1023/a:1010933404324
+W2966371572,4,2019,A Deep Learning Approach to Predict Malnutrition Status of 0-59 Month's Older Children in Bangladesh,10.1109/iciaict.2019.8784823
+W2766509441,4,2017,Investigation of Nutritional Status of Children based on Machine Learning Techniques using Indian Demographic and Health Survey Data,10.1016/j.procs.2017.09.087
+W4406057111,4,2024,"Optimizing Stunting Detection through SMOTE and Machine Learning: a Comparative Study of XGBoost, Random Forest, SVM, and k-NN",10.47738/jads.v6i1.494
+W4410044721,4,2025,Benchmarking machine learning algorithm for stunting risk prediction in Indonesia,10.11591/eei.v14i3.8997
+W7077048135,4,,,
+W4408548920,4,2025,Machine Learning in Predicting Child Malnutrition: A Meta-Analysis of Demographic and Health Surveys Data,10.3390/ijerph22030449
+W2987201163,3,2020,A comparative analysis of gradient boosting algorithms,10.1007/s10462-020-09896-5
+W4224215879,3,2022,Efficient Machine Learning for Malnutrition Prediction among under-five children in India,10.1109/delcon54057.2022.9753080
+W4313566465,3,2023,Prediction of Stunting Among Under-5 Children in Rwanda Using Machine Learning Techniques,10.3961/jpmph.22.388
+W2544836728,3,2013,Imbalanced Datasets: From Sampling to Classifiers,10.1002/9781118646106.ch3
+W4224214214,3,2022,Optimized implementation of an improved KNN classification algorithm using Intel FPGA platform: Covid-19 case study,10.1016/j.jksuci.2022.04.006
+W4402264282,3,2024,Early Detection of Stunting in Indonesian Toddlers: A Machine Learning Approach,10.1109/icodsa62899.2024.10651637
+W4402264283,3,2024,Classifying Stunting Status in Toddlers Using K-Nearest Neighbor and Logistic Regression Analysis,10.1109/icodsa62899.2024.10652063
+W4402288830,3,2024,Predicting Stunting in Toddlers Using KNN and Naïve Bayes Methods,10.1109/icodsa62899.2024.10651676
+W1543918438,3,2007,Classification of Facial Expressions Using K-Nearest Neighbor Classifier,10.1007/978-3-540-71457-6_51
+W1988790447,3,1997,A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting,10.1006/jcss.1997.1504
+W4394842480,3,2024,Stunting Classification Analysis for Toddlers in Bojongsoang: A Data-Driven Approach,10.1109/icoseit60086.2024.10497515
+W4400293420,3,2024,Machine Learning Approach for Predicting the Impact of Food Insecurity on Nutrient Consumption and Malnutrition in Children Aged 6 Months to 5 Years,10.3390/children11070810
+W4404297341,3,2024,Unlocking insights: Using machine learning to identify wasting and risk factors in Egyptian children under 5,10.1016/j.nut.2024.112631
+W4394749261,3,2024,A Deep Learning Approach for Malnutrition Detection,10.3991/ijoe.v20i06.46919
+W4406965187,3,2025,A deep learning approach for classifying and predicting children's nutritional status in Ethiopia using LSTM-FC neural networks,10.1186/s13040-025-00425-0
+W2768348081,3,2017,LightGBM: A Highly Efficient Gradient Boosting Decision Tree,
+W4403658285,3,2024,"Comparative Analysis of Cross-Validation Techniques: LOOCV, K-folds Cross-Validation, and Repeated K-folds Cross-Validation in Machine Learning Models",10.11648/j.ajtas.20241305.13
+W4401224694,3,2024,IMPROVING STUNTING CLASSIFICATION PERFORMANCE USING COMBINATION SMOTE TECHNIQUE AND ARTIFICIAL NEURAL NETWORK ALGORITHM,10.33480/jitk.v10i1.4998
+W4403412871,3,2024,COMPARISON OF NAÏVE BAYES AND K-NEAREST NEIGHBOR MODELS FOR IDENTIFYING THE HIGHEST PREVALENCE OF STUNTING CASES IN EAST JAVA,10.30598/barekengvol18iss4pp2153-2164
+W2618851150,3,2017,A Unified Approach to Interpreting Model Predictions,10.48550/arxiv.1705.07874
+W4414315640,3,2025,Supervised machine learning for classification and prediction of stunting among under-five Egyptian children,10.1186/s12887-025-06138-x
+W2117190680,2,2012,Training and assessing classification rules with imbalanced data,10.1007/s10618-012-0295-5
+W2164777277,2,1977,The Measurement of Observer Agreement for Categorical Data,10.2307/2529310
+W2589805776,2,2014,ROSE: a Package for Binary Imbalanced Learning,10.32614/rj-2014-008
+W2994880111,2,2019,The double burden of malnutrition: aetiological pathways and consequences for health,10.1016/s0140-6736(19)32472-9
+W2995164493,2,2019,Dynamics of the double burden of malnutrition and the changing nutrition reality,10.1016/s0140-6736(19)32497-3
+W3188035648,2,2021,A machine learning approach for obesity risk prediction,10.1016/j.crbeha.2021.100053
+W4210823322,2,2022,Application of machine learning based algorithm for prediction of malnutrition among women in Bangladesh,10.1016/j.ijcce.2022.02.002
+W3208227883,2,2021,Spatial data analysis of malnutrition among children under-five years in Ethiopia,10.1186/s12874-021-01391-x
+W2104933073,2,2008,ADASYN: Adaptive synthetic sampling approach for imbalanced learning,10.1109/ijcnn.2008.4633969
+W3048995338,2,2020,Machine Learning Models to Predict Childhood and Adolescent Obesity: A Review,10.3390/nu12082466
+W3152628497,2,2021,Model and variable selection using machine learning methods with applications to childhood stunting in Bangladesh,10.1080/17538157.2021.1904938
+W4294591800,2,2022,Machine learning algorithms for predicting low birth weight in Ethiopia,10.1186/s12911-022-01981-9
+W4312203734,2,2022,A hybrid ensemble approach to accelerate the classification accuracy for predicting malnutrition among under-five children in sub-Saharan African countries,10.1016/j.nut.2022.111947
+W4283756467,2,2022,Implementation of Winsorizing and random oversampling on data containing outliers and unbalanced data with the random forest classification method,10.24815/jn.v22i2.25499
+W7045955896,2,,,
+W3027161941,2,2020,Analisis Penyakit Jantung Menggunakan Metode KNN Dan Random Forest,
+W4313409847,2,2022,Perbandingan Metode Supervised Machine Learning untuk Prediksi Prevalensi Stunting di Provisi Jawa Timur,10.25126/jtiik.2022976744
+W4379913093,2,2022,CLASSIFICATION OF STUNTING STATUS IN TODDLERS USING NAIVE BAYES METHOD IN THE CITY OF MADIUN BASED ON WEBSITE,10.33480/techno.v19i2.3337
+W4381803830,2,2023,AKSI CEGAH STUNTING MELALUI APLIKASI SAGITA: STATUS GIZI BALITA,10.31764/jmm.v7i2.13231
+W2944500604,2,2019,A Classification Model For Class Imbalance Dataset Using Genetic Programming,10.1109/access.2019.2915611
+W2970562883,2,2019,"Retracted: Comparative Study of Classifier for Chronic Kidney Disease prediction using Naive Bayes, KNN and Random Forest",10.1109/iccmc.2019.8819654
+W2944954104,2,2019,A comparison of random forest variable selection methods for classification prediction modeling,10.1016/j.eswa.2019.05.028
+W2401598834,2,2016,Childhood stunting: a global perspective,10.1111/mcn.12231
+W2800788706,2,2018,"SMOTE for Learning from Imbalanced Data: Progress and Challenges, Marking the 15-year Anniversary",10.1613/jair.1.11192
+W1492916972,2,2011,Long‐term consequences of stunting in early life,10.1111/j.1740-8709.2011.00349.x
+W4281630308,2,2022,"Significance of machine learning in healthcare: Features, pillars and applications",10.1016/j.ijin.2022.05.002
+W2739955018,2,2017,"Stunting, Wasting and Underweight in Sub-Saharan Africa: A Systematic Review",10.3390/ijerph14080863
+W4312802754,2,2022,Identification of Stunting Disease using Anthropometry Data and Long Short-Term Memory (LSTM) Model,10.18495/comengapp.v11i1.395
+W4393202909,2,2024,Implementation of Naïve Bayes and K-NN Algorithms in Diagnosing Stunting in Children,10.58905/saga.v2i1.242
+W4393974516,2,2024,Dealing imbalance dataset problem in sentiment analysis of recession in Indonesia,10.11591/ijai.v13.i2.pp2060-2072
+W4399355301,2,2024,"Analysis Of Product Recommendation Models at Each Fixed Broadband Sales Location Using K-Means, DBSCAN, Hierarchical Clustering, SVM, RF, and ANN",10.47738/jads.v5i2.210
+W1996796871,2,2015,Intelligible Models for HealthCare: Predicting Pneumonia Risk and Hospital 30-day Readmission,10.1145/2783258.2788613
+W4403483525,2,2024,"Digital Technologies Impact on Healthcare Delivery: A Systematic Review of Artificial Intelligence (AI) and Machine-Learning (ML) Adoption, Challenges, and Opportunities",10.3390/ai5040095
+W4412774016,2,2025,Predicting stunting status among under five children in ethiopia using ensemblemachine learning algorithms,10.1038/s41598-025-03206-1
+W4414197689,2,2025,"Stunting Analysis of Toddlers in Kota Baru, West Bekasi Using K-Nearest Neighbor and Naive Bayes",10.1109/icodsa67155.2025.11157237
+W4385265846,2,2023,Stunting Early Warning Application Using KNN Machine Learning Method,10.34288/jri.v5i3.228
+W4396791328,2,2024,Performance Prediction Using Cross Validation (GridSearchCV) for Stunting Prevalence,10.1109/aims61812.2024.10512657
+W7092285916,2,,,
+W4400762160,2,2024,Random forests,10.29172/7c2a6982-6d72-4cd8-bba6-2fccb06a7011
+W4387297380,2,2023,Machine Learning Model For Stunting Prediction,10.46799/jhs.v4i9.1073
+W4324130163,2,2023,Development and Assessment of Assisted Diagnosis Models Using Machine Learning for Identifying Elderly Patients With Malnutrition: Cohort Study,10.2196/42435
+W7047167133,2,,,
+W2976548269,2,2019,Determinants of stunting among under-five years children in Ethiopia from the 2016 Ethiopia demographic and Health Survey: Application of ordinal logistic regression model using complex sampling designs,10.1016/j.cegh.2019.09.011
+W4376271005,2,2023,"Predicting nutritional status for women of childbearing age from their economic, health, and demographic features: A supervised machine learning approach",10.1371/journal.pone.0277738
+W4409949274,2,2025,"Understanding Stunting: Impact, Causes, and Strategy to Accelerate Stunting Reduction—A Narrative Review",10.3390/nu17091493
+W3135710094,2,2021,Revisiting maternal and child undernutrition in low-income and middle-income countries: variable progress towards an unfinished agenda,10.1016/s0140-6736(21)00394-9
+W2967663220,2,2019,Hyperparameter Optimization for Machine Learning Models Based on Bayesian Optimization,10.11989/jest.1674-862x.80904120
+W2118978333,2,2009,Learning from Imbalanced Data,10.1109/tkde.2008.239
+W54887220,2,2011,On the Stratification of Multi-label Data,10.1007/978-3-642-23808-6_10
+W4244630340,2,2017,A Review on Imbalanced Data Handling Using Undersampling and Oversampling Technique,10.23883/ijrter.2017.3168.0uwxm
+W4323051174,2,2023,Improvement Performance of the Random Forest Method on Unbalanced Diabetes Data Classification Using Smote-Tomek Link,10.30630/joiv.7.1.1069
+W4407934213,2,2024,Enhancing Stunting Prediction for Indonesian Children Using Machine Learning with SMOTE Data Balancing,10.5626/jcse.2024.18.4.203
+W2798476254,2,2018,CatBoost: unbiased boosting with categorical features,10.48550/arxiv.1706.09516
+W1154618620,1,2015,"An economy of scales: A selective review of obesity's economic causes, consequences, and solutions",10.1016/j.jhealeco.2015.03.001
+W1239784870,1,2004,"Who Global Strategy on Diet, Physical Activity and Health",10.1177/156482650402500310
+W1513833217,1,2004,Appropriate body-mass index for Asian populations and its implications for policy and intervention strategies,10.1016/s0140-6736(03)15268-3
+W1521247714,1,1998,Approximate bias correction in econometrics,10.1016/s0304-4076(97)00099-7
+W1549237879,1,2015,Analysing farmland rental rates using Bayesian geoadditive quantile regression,10.1093/erae/jbv028
+W1557691771,1,1993,Beauty and the Labor Market,10.3386/w4518
+W1590406617,1,2003,Overweight and Obesity in Women: Health Risks and Consequences,10.1089/154099903321576565
+W1597078425,1,2013,Nutrition transition in B angladesh: is the country ready for this double burden,10.1111/obr.12100
+W1783395099,1,2007,"Socio-economic differences in health, nutrition, and population within developing countries: an overview.",
+W1878989541,1,2015,"Dual burden of underweight and overweight among women in Bangladesh: patterns, prevalence, and sociodemographic correlates.",
+W1957635050,1,2015,"The Associations of Maternal Weight Change with Breastfeeding, Diet and Physical Activity During the Postpartum Period",10.1007/s10995-015-1826-7
+W1970646001,1,2009,"Obesity, Attractiveness, and Differential Treatment in Hiring: A Field Experiment",10.3368/jhr.44.3.710
+W1978890165,1,2008,Socio-economic characteristics and obesity in underdeveloped economies: does income really matter?,10.1080/00036840701604313
+W1980234556,1,2007,"First Nationwide Survey of Prevalence of Overweight, Underweight, and Abdominal Obesity in Iranian Adults",10.1038/oby.2007.332
+W1980943180,1,2008,The effects of cigarette costs on BMI and obesity,10.1002/hec.1340
+W1990946425,1,2010,Prevention of Overweight and Obesity: How Effective is the Current Public Health Approach,10.3390/ijerph7030765
+W2016880896,1,2013,Prediction of body mass index status from voice signals based on machine learning for automated medical applications,10.1016/j.artmed.2013.02.001
+W2031117182,1,2008,Weights on the rise: where and for whom?,10.1007/s10888-008-9085-0
+W2032620982,1,2008,Issues in the construction of wealth indices for the measurement of socio-economic position in low-income countries,10.1186/1742-7622-5-3
+W2035602559,1,1981,The Analysis of Categorical Data From Complex Sample Surveys: Chi-Squared Tests for Goodness of Fit and Independence in Two-Way Tables,10.1080/01621459.1981.10477633
+W2040529395,1,1991,Race and weight change in US women: the roles of socioeconomic and marital status.,10.2105/ajph.81.3.319
+W2055177080,1,2013,New empirical nonparametric kernels for support vector machine classification,10.1016/j.asoc.2013.01.010
+W2059841002,1,2014,Diabetes Prevention in the New York City Sikh Asian Indian Community: A Pilot Study,10.3390/ijerph110505462
+W2063909986,1,1984,On Chi-Squared Tests for Multiway Contingency Tables with Cell Proportions Estimated from Survey Data,10.1214/aos/1176346391
+W2065981691,1,2014,A compressed sensing based AI learning paradigm for crude oil price forecasting,10.1016/j.eneco.2014.09.019
+W2083933010,1,2014,Selection works both ways: BMI and marital formation among young women,10.1007/s11150-014-9247-8
+W2097229443,1,2010,Assessing the impact of obesity on labor market outcomes,10.1016/j.ehb.2010.08.004
+W2103723569,1,2009,Alcohol consumption and body weight,10.1002/hec.1521
+W2110630371,1,2004,The Impact of Obesity on Wages,10.3368/jhr.xxxix.2.451
+W2116856272,1,2007,Trends of under- and overweight among rural and urban poor women indicate the double burden of malnutrition in Bangladesh,10.1093/ije/dyl306
+W2117096319,1,2015,Effect of Maternal Body Mass Index on Infant Breastfeeding Behaviors and Exclusive Direct Breastfeeding,10.1111/1552-6909.12755
+W2128449418,1,2004,Predicting Preschooler Obesity at Birth: The Role of Maternal Obesity in Early Pregnancy,10.1542/peds.114.1.e29
+W2130040771,1,2010,Subjective measures of socio-economic position and the wealth index: a comparative analysis,10.1093/heapol/czq043
+W2130756888,1,2013,Effect of a lifestyle intervention on weight change in south Asian individuals in the UK at high risk of type 2 diabetes: a family-cluster randomised controlled trial,10.1016/s2213-8587(13)70204-3
+W2135945651,1,2013,Breastfeeding and maternal weight changes during 24 months post‐partum: a cohort study,10.1111/mcn.12071
+W2144764735,1,2001,"Bias, Discrimination, and Obesity",10.1038/oby.2001.108
+W2147408739,1,2011,The medical care costs of obesity: An instrumental variables approach,10.1016/j.jhealeco.2011.10.003
+W2147534083,1,2007,Robust Regression Shrinkage and Consistent Variable Selection Through the LAD-Lasso,10.1198/073500106000000251
+W2153325392,1,2013,Evaluation of a Community Health Worker Pilot Intervention to Improve Diabetes Management in Bangladeshi Immigrants With Type 2 Diabetes in New York City,10.1177/0145721713491438
+W2154233344,1,2004,The wage effects of obesity: a longitudinal study,10.1002/hec.881
+W2155419203,1,2014,Big Data: New Tricks for Econometrics,10.1257/jep.28.2.3
+W2163859237,1,2008,Impact of obesity on women's health,10.1016/j.fertnstert.2008.02.141
+W2164928682,1,2001,Estimating Wealth Effects without Expenditure Data-or Tears: An Application to Educational Enrollments in States of India,10.2307/3088292
+W2165250079,1,2008,Robust Feature Selection Using Ensemble Feature Selection Techniques,10.1007/978-3-540-87481-2_21
+W2168754135,1,2004,Naive Bayes Classifiers That Perform Well with Continuous Variables,10.1007/978-3-540-30549-1_106
+W2172247960,1,2015,Diet and Physical Activity Interventions to Prevent or Treat Obesity in South Asian Children and Adults: A Systematic Review and Meta-Analysis,10.3390/ijerph120100566
+W2207780529,1,2015,Machine Learning Methods for Demand Estimation,10.1257/aer.p20151021
+W2234199079,1,2016,Impact of HIGH BMI on Pregnancy: Maternal and Foetal Outcome,10.1007/s13224-015-0825-3
+W2290372633,1,2016,Determinants of overweight or obesity among ever-married adult women in Bangladesh,10.1186/s40608-016-0093-5
+W2341244791,1,2016,Trends in adult body-mass index in 200 countries from 1975 to 2014: a pooled analysis of 1698 population-based measurement studies with 19·2 million participants,10.1016/s0140-6736(16)30054-x
+W2395884199,1,2016,"Obesity, diet quality and absenteeism in a working population",10.1017/s1368980016001269
+W2442584093,1,2016,Face morphology: Can it tell us something about body weight and fat?,10.1016/j.compbiomed.2016.06.006
+W2469025734,1,2016,Extracting Information from Electronic Medical Records to Identify the Obesity Status of a Patient Based on Comorbidities and Bodyweight Measures,10.1007/s10916-016-0548-8
+W2469844020,1,2004,The DHS Wealth Index,10.13140/2.1.2806.4809
+W2513311191,1,2016,"Long-term changes in childhood malnutrition are associated with long-term changes in maternal BMI: evidence from Bangladesh, 1996–2011",10.3945/ajcn.115.111773
+W2534539913,1,2016,"Impacts on Breastfeeding Practices of At-Scale Strategies That Combine Intensive Interpersonal Counseling, Mass Media, and Community Mobilization: Results of Cluster-Randomized Program Evaluations in Bangladesh and Viet Nam",10.1371/journal.pmed.1002159
+W2536458098,1,2016,"Building a National Neighborhood Dataset From Geotagged Twitter Data for Indicators of Happiness, Diet, and Physical Activity",10.2196/publichealth.5869
+W2551317447,1,2017,Human Decisions and Machine Predictions,10.1093/qje/qjx032
+W2554704547,1,2016,MULTILEVEL LINEAR REGRESSION ANALYSIS OF FACTORS INFLUENCING BODY MASS INDEX AMONG BANGLADESHI MARRIED NON-PREGNANT WOMEN,10.1017/s0021932016000572
+W2584924584,1,2017,Beyond prediction: Using big data for policy problems,10.1126/science.aal4321
+W2610886376,1,2017,Machine Learning: An Applied Econometric Approach,10.1257/jep.31.2.87
+W2770958024,1,2019,The Impact of Machine Learning on Economics,10.7208/chicago/9780226613475.003.0021
+W2777523586,1,2017,"Technology Diffusion, Outcome Variability, and Social Learning: Evidence from a Field Experiment in Kenya",10.1093/ajae/aax090
+W2789282145,1,2018,Predicting failure in the U.S. banking sector: An extreme gradient boosting approach,10.1016/j.iref.2018.03.008
+W2789722850,1,2018,A review of machine learning in obesity,10.1111/obr.12667
+W2799712840,1,2018,Missingness of Height Data from the Demographic and Health Surveys in Africa between 1991 and 2016 Was Not Random but Is Unlikely to Have Major Implications for Biases in Estimating Stunting Prevalence or the Determinants of Child Height,10.1093/jn/nxy037
+W2803581936,1,2018,A systematic review of interventions to increase physical activity among South Asian adults,10.1016/j.puhe.2018.05.009
+W2892126054,1,2018,"Overweight, obesity, and food consumption in Galapagos, Ecuador: a window on the world",10.1186/s12992-018-0409-y
+W2911488237,1,2019,Double burden of malnutrition among ever-married women in Bangladesh: a pooled analysis,10.1186/s12905-019-0725-2
+W2912652602,1,2019,Biased efficacy estimates in phase-III dengue vaccine trials due to heterogeneous exposure and differential detectability of primary infections across trial arms,10.1371/journal.pone.0210041
+W2922705140,1,2019,Machine Learning Methods That Economists Should Know About,10.1146/annurev-economics-080217-053433
+W2924888469,1,2019,A comparison of gender-linked population cancer risks between alcohol and tobacco: how many cigarettes are there in a bottle of wine?,10.1186/s12889-019-6576-9
+W2940998945,1,2019,Nutrition transition – Pattern IV: Leads Bangladeshi youth to the increasing prevalence of overweight and obesity,10.1016/j.dsx.2019.04.034
+W2941671935,1,2019,Prevalence and factors associated with early initiation of breastfeeding among Bangladeshi mothers: A nationwide cross-sectional study,10.1371/journal.pone.0215733
+W2945150131,1,2019,Predicting nationwide obesity from food sales using machine learning,10.1177/1460458219845959
+W2946494228,1,2019,Machine learning in energy economics and finance: A review,10.1016/j.eneco.2019.05.006
+W2953642481,1,2019,Socioeconomic correlates of overweight and obesity among ever-married urban women in Bangladesh,10.1186/s12889-019-7221-3
+W2963282543,1,2019,The double burden of under- and overnutrition among Bangladeshi women: Socioeconomic and community-level inequalities,10.1371/journal.pone.0219968
+W2967612475,1,2019,Predicting women's height from their socioeconomic status: A machine learning approach,10.1016/j.socscimed.2019.112486
+W2972661930,1,2019,Approaches and Alternatives to the Wealth Index to Measure Socioeconomic Status Using Survey Data: A Critical Interpretive Synthesis,10.1007/s11205-019-02187-9
+W2979610116,1,2019,Data mining and machine learning techniques applied to public health problems: A bibliometric analysis from 2009 to 2018,10.1016/j.cie.2019.106120
+W2998851620,1,2020,Economic burden of maternal morbidity – A systematic review of cost-of-illness studies,10.1371/journal.pone.0227377
+W3031286016,1,2020,Prevalence and associated risk factors of general and abdominal obesity in rural and urban women in Bangladesh,10.1371/journal.pone.0233754
+W3087049386,1,2020,Clinical features of COVID-19 mortality: development and validation of a clinical prediction model,10.1016/s2589-7500(20)30217-x
+W3096160574,1,2020,"Prevalence and associated factors of underweight, overweight and obesity among women of reproductive age group in the Maldives: Evidence from a nationally representative study",10.1371/journal.pone.0241621
+W3108919481,1,2020,Socio-economic inequalities in overweight and obesity among women of reproductive age in Bangladesh: a decomposition approach,10.1186/s12905-020-01135-x
+W3111180624,1,2020,Sociodemographic Risk Factors of Being Underweight Among Ever-Married Bangladeshi Women of Reproductive Age: A Multilevel Analysis,10.1177/1010539520979924
+W3118598290,1,2021,Real time surveillance of COVID-19 space and time clusters during the summer 2020 in Spain,10.1186/s12889-021-10961-z
+W3121708259,1,2009,Decomposing body mass index gaps between Mediterranean countries: A counterfactual quantile regression analysis,10.1016/j.ehb.2009.08.003
+W3128150471,1,2022,A simplified measure of nutritional empowerment: Using machine learning to abbreviate the Women’s Empowerment in Nutrition Index (WENI),10.1016/j.worlddev.2022.105860
+W3130075193,1,2021,Factors associated with duration of breastfeeding in Bangladesh: evidence from Bangladesh demographic and health survey 2014,10.1186/s12889-021-11804-7
+W3138965201,1,2021,"Knowledge, awareness and preventive practices of dengue outbreak in Bangladesh: A countrywide study",10.1371/journal.pone.0252852
+W3157895529,1,2021,"Trends in body mass index among ever-married Bangladeshi women, 2004–14: evidence from nationally representative population-based surveys",10.1017/jns.2021.1
+W3162261054,1,2021,Impact of malnutrition on scholastic performance among school children in Mysuru,10.1016/j.cegh.2021.100780
+W3198747117,1,2021,Regional education and wealth-related inequalities in malnutrition among women in Bangladesh,10.1017/s1368980021003840
+W3199864167,1,2023,Omitted Variable Bias of Lasso-Based Inference Methods: A Finite Sample Analysis,10.1162/rest_a_01128
+W4200008448,1,2021,"Underweight, Overweight and Obesity among Reproductive Bangladeshi Women: A Nationwide Survey",10.3390/nu13124408
+W4206456255,1,2005,Repositioning Nutrition as Central to Development: A Strategy for Large Scale Action,10.1596/978-0-8213-6399-7
+W4206495155,1,1980,Regression Diagnostics: Identifying Influential Data and Sources of Collinearity,10.1002/0471725153
+W4206997688,1,2022,What Do We Know about the Microbiome in Cystic Fibrosis? Is There a Role for Probiotics and Prebiotics?,10.3390/nu14030480
+W4213007757,1,2022,"Prevalence and associated factors of underweight and overweight/obesity among reproductive-aged women: A pooled analysis of data from South Asian countries (Bangladesh, Maldives, Nepal and Pakistan)",10.1016/j.dsx.2022.102428
+W4224991907,1,2022,Machine Labor,10.1086/717933
+W4233620411,1,1977,Detection of Influential Observation in Linear Regression,10.1080/00401706.1977.10489493
+W4250534116,1,2016,"Track 6: Actions, interventions and policies",10.1111/obr.12403
+W4291201915,1,2022,Barriers to breastfeeding are shaped by sociocultural context: an exploratory qualitative study in Bangladesh,10.1186/s41043-022-00312-y
+W4294293869,1,2022,Exclusive Breastfeeding for at Least Four Months Is Associated with a Lower Prevalence of Overweight and Obesity in Mothers and Their Children after 2–5 Years from Delivery,10.3390/nu14173599
+W4302435679,1,2000,Obesity: preventing and managing the global epidemic. Report of a WHO consultation.,
+W6962417349,1,,,
+W7033781258,1,,,
+W7980131,1,2013,"Child nutrition, agricultural production and satellite remotely sensed images: Exploring linkages in nepal",
+W79954816,1,2011,The Importance of Milk and other Animal-Source Foods for Children in Low-Income Countries,10.1177/156482651103200307
+W113286128,1,2007,Global scale climate–crop yield relationships and the impacts of recent warming,10.1088/1748-9326/2/1/014002
+W125956479,1,2003,Research on Middle School Renewal: Should Middle Grades Students Be Left Alone after School?,10.1080/00940771.2003.11494517
+W1182682356,1,2015,Temperature extremes: Effect on plant growth and development,10.1016/j.wace.2015.08.001
+W1571285711,1,2003,Modelling spatial and temporal urban growth,
+W1582941207,1,2013,"Epidemiology: Study Design and Data Analysis, Third Edition",10.1201/b16343
+W1599266856,1,2014,Environmental Temperature Impact on Bone and Cartilage Growth,10.1002/j.2040-4603.2014.tb00556.x
+W1970560071,1,2012,Child malnutrition and climate in Sub-Saharan Africa: An analysis of recent trends in Kenya,10.1016/j.apgeog.2012.06.017
+W1974213192,1,2006,Study design III: Cross-sectional studies,10.1038/sj.ebd.6400375
+W1977025920,1,2007,Are urban children really healthier? Evidence from 47 developing countries,10.1016/j.socscimed.2007.06.032
+W1980893061,1,2005,Study design I,10.1038/sj.ebd.6400355
+W1981012806,1,2014,Mapping the Global Distribution of Livestock,10.1371/journal.pone.0096084
+W1982319584,1,2014,Using satellite remote sensing and household survey data to assess human health and nutrition response to environmental change,10.1007/s11111-013-0201-0
+W1986831413,1,2005,Child hunger in the developing world: An analysis of environmental and social correlates,10.1016/j.foodpol.2005.10.007
+W2002633634,1,2007,High altitude and early childhood growth retardation: new evidence from Tibet,10.1038/sj.ejcn.1602711
+W2015128339,1,2015,Geographical accessibility to healthcare and malnutrition in Rwanda,10.1016/j.socscimed.2015.02.004
+W2018103081,1,2012,Exploring the relationship between climate change and rice yield in Bangladesh: An analysis of time series data,10.1016/j.agsy.2012.06.004
+W2047120335,1,1996,Geographically Weighted Regression: A Method for Exploring Spatial Nonstationarity,10.1111/j.1538-4632.1996.tb00936.x
+W2067149099,1,2014,"Climate change, crop production and child under nutrition in Ethiopia; a longitudinal panel study",10.1186/1471-2458-14-884
+W2077705386,1,2004,Poor nutritional status of younger Tibetan children living at high altitudes,10.1038/sj.ejcn.1601915
+W2080773656,1,2012,‘I hold on to my teddy bear really tight’: Children’s experiences when they are home alone.,10.1111/j.1939-0025.2011.01141.x
+W2085524726,1,2010,The biophysical and geographical correlates of child malnutrition in Africa,10.1002/psp.599
+W2103223210,1,2001,Energy and Water Balance at High Altitude,10.1152/physiologyonline.2001.16.3.134
+W2106350236,1,2003,Nutritional Importance of Animal Source Foods,10.1093/jn/133.11.3932s
+W2109048204,1,2010,Ecosystem Services and Food Security: Economic Perspectives on Environmental Sustainability,10.3390/su2113520
+W2115606368,1,2010,Between Freedom and Fear: Children's Views on Home Alone,10.1093/bjsw/bcq067
+W2118898434,1,1995,Local Indicators of Spatial Association—LISA,10.1111/j.1538-4632.1995.tb00338.x
+W2133752524,1,2014,An open source software for fast grid-based data-mining in spatial epidemiology (FGBASE),10.1186/1476-072x-13-46
+W2137068815,1,2011,The effect of water and sanitation on child health: evidence from the demographic and health surveys 1986–2007,10.1093/ije/dyr102
+W2139368713,1,2008,Climate and Vectorborne Diseases,10.1016/j.amepre.2008.08.030
+W2151304832,1,2010,Use of Causal Language in Observational Studies of Obesity and Nutrition,10.1159/000322940
+W2154180993,1,2005,Impact of regional climate change on human health,10.1038/nature04188
+W2157355630,1,1995,Generalized additive models for medical research,10.1177/096228029500400302
+W2167401134,1,2014,Environmental risk factors and child nutritional status and survival in a context of climate variability and change,10.1016/j.apgeog.2014.08.007
+W2168924589,1,2003,"Observational research methods. Research design II: cohort, cross sectional, and case-control studies",10.1136/emj.20.1.54
+W2286643779,1,,,
+W2337135418,1,2016,Zika Virus and Birth Defects — Reviewing the Evidence for Causality,10.1056/nejmsr1604338
+W2354592850,1,2016,Urbanicity Gradients Are Associated with the Household- and Individual-Level Double Burden of Malnutrition in Sub-Saharan Africa,10.3945/jn.115.226654
+W2390503303,1,2016,Methodology series module 3: Cross-sectional studies,10.4103/0019-5154.182410
+W2406425419,1,2016,"Facility distance and child mortality: a multi-country study of health facility access, service utilization, and child health outcomes",10.1093/ije/dyw062
+W2409248802,1,1965,Sampling Organizations and Groups of Unequal Sizes,10.2307/2091346
+W2412247133,1,2018,Transforming Our World: The 2030 Agenda for Sustainable Development,10.1891/9780826190123.ap02
+W2412937684,1,2016,Impact of disasters on child stunting in Nepal,10.2147/rmhp.s101124
+W2465974379,1,2016,"Climate-Related Child Undernutrition in the Lake Victoria Basin: An Integrated Spatial Analysis of Health Surveys, NDVI, and Precipitation Data",10.1109/jstars.2016.2569411
+W2472652876,1,2016,Risk factors associated with underweight status in children under five: an analysis of the 2010 Rwanda Demographic Health Survey (RDHS),10.1186/s40795-016-0078-2
+W2476706138,1,2016,"Rainfall variation and child health: effect of rainfall on diarrhea among under 5 children in Rwanda, 2010",10.1186/s12889-016-3435-9
+W2742157907,1,2017,Determinants of childhood stunting in the Democratic Republic of Congo: further analysis of Demographic and Health Survey 2013–14,10.1186/s12889-017-4621-0
+W2746125954,1,2017,"Evidence-Based Practice in the social sciences? A scale of causality, interventions, and possibilities for scientific proof",10.1177/0959354317726876
+W2747207142,1,2017,Multiscale Geographically Weighted Regression (MGWR),10.1080/24694452.2017.1352480
+W2765469686,1,2017,Levels and trends in child malnutrition. UNICEF/ WHO / World Bank Group joint child malnutrition estimates: key findings of the 2017 edition.,
+W2769945036,1,2016,Spatial Distribution of Determinants of Malnutrition of Children under Five Years in Rwanda: SimultaneousMeasurement of Three Anthropometric Indices,10.1080/09709274.2016.11906996
+W2787894218,1,2009,The Elements of Statistical Learning,10.1007/978-0-387-84858-7
+W2792204131,1,2018,Deforestation and child diet diversity: A geospatial analysis of 15 Sub-Saharan African countries,10.1016/j.healthplace.2018.03.002
+W2794205519,1,2018,The DHS Program's Modeled Surfaces Spatial Datasets,10.1111/sifp.12050
+W2802928307,1,2018,Relationship Between Leaving Children at Home Alone and Their Mental Health: Results From the A-CHILD Study in Japan,10.3389/fpsyt.2018.00192
+W2890466827,1,2018,Predictors of stunting with particular focus on complementary feeding practices: A cross-sectional study in the northern province of Rwanda,10.1016/j.nut.2018.07.016
+W2898588563,1,2018,Reduction in nutritional quality and growing area suitability of common bean under climate change induced drought stress in Africa,10.1038/s41598-018-33952-4
+W2900419705,1,2018,Environmental Risk Factors Associated with Child Stunting: A Systematic Review of the Literature,10.29024/aogh.2361
+W2948613401,1,2019,mgwr: A Python Implementation of Multiscale Geographically Weighted Regression for Investigating Process Spatial Heterogeneity and Scale,10.3390/ijgi8060269
+W2954944474,1,2019,"Stunting, food security, markets and food policy in Rwanda",10.1186/s12889-019-7208-0
+W2987094465,1,2019,"Stunting spatial pattern in Rwanda: An examination of the demographic, socio-economic and environmental determinants",10.4081/gh.2019.820
+W2997874751,1,2019,"The Impact of slope steepness and land use type on soil properties in Cirandu Sub-Sub Catchment, Citarum Watershed",10.1088/1755-1315/393/1/012059
+W3013799664,1,2020,Environmental temperature and growth faltering in African children: a cross-sectional study,10.1016/s2542-5196(20)30037-1
+W3014404004,1,2020,Targeting the spatial context of obesity determinants via multiscale geographically weighted regression,10.1186/s12942-020-00204-6
+W3083729893,1,2020,"Tackling Child Malnutrition by Strengthening the Linkage Between Agricultural Production, Food Security, and Nutrition in Rural Rwanda",10.1007/978-981-15-5358-5_1
+W3094867791,1,2020,Characterizing the contribution of high temperatures to child undernourishment in Sub-Saharan Africa,10.1038/s41598-020-74942-9
+W3102478313,1,2020,Spatio‐temporal patterns of malaria incidence in Rwanda,10.1111/tgis.12711
+W3112529795,1,2021,Climate impacts associated with reduced diet diversity in children across nineteen countries,10.1088/1748-9326/abd0ab
+W3113116845,1,2020,"A systematic review and meta-analysis assessing the impact of droughts, flooding, and climate variability on malnutrition",10.1080/17441692.2020.1860247
+W3120567962,1,2021,RZWQM Simulation of Soil Moisture and Maize Yield in Newly Cultivated Land with Different Soil Bulk Density,10.1080/00103624.2020.1869767
+W3123849119,1,2003,Home alone: supervision after school and child behavior,10.1016/s0047-2727(03)00022-7
+W3136089373,1,2021,"Urban Growth and Land Use/Land Cover Changes in the Post-Genocide Period, Kigali, Rwanda",10.1177/0975425321997971
+W3136729388,1,2021,Satellite Observations and Malaria: New Opportunities for Research and Applications,10.1016/j.pt.2021.03.003
+W3138037230,1,2020,"Multiscale Geographically Weighted Regression: Computation, Inference, and Application",10.13140/rg.2.2.11227.39209/1
+W3163590128,1,2021,"Left-Behind Children, Parent-Child Communication and Psychological Resilience: A Structural Equation Modeling Analysis",10.3390/ijerph18105123
+W3200048526,1,2021,Performance of individual dietary diversity score to identify malnutrition among patients living with HIV in Ethiopia,10.1038/s41598-021-98202-6
+W3210671895,1,2021,Being Left Alone at Home and Dental Caries of Children Aged 6–7 Years,10.2188/jea.je20210321
+W4206273989,1,2022,"Malnutrition and Associated Risk Factors among Children 6–59 Months Old in the Landslide-Prone Bududa District, Eastern Uganda: A Cohort Study",10.1093/cdn/nzac005
+W4223433422,1,2022,Every drop matters: combining population-based and satellite data to investigate the link between lifetime rainfall exposure and chronic undernutrition in children under five years in rural Burkina Faso,10.1088/1748-9326/ac661c
+W4237967735,1,2019,Geospatial Health Data: Modeling and Visualization with R-INLA and Shiny,10.1201/9780429341823
+W4248043422,1,2019,"Epidemiology and Geography: Principles, Methods and Tools of Spatial Analysis",10.51926/iste.9781784055738
+W4281747899,1,2022,Climate change and child malnutrition: A Nigerian perspective,10.1016/j.foodpol.2022.102281
+W4283463352,1,2022,Heat exposure and child nutrition: Evidence from West Africa,10.1016/j.jeem.2022.102698
+W4290673830,1,2022,Over half of known human pathogenic diseases can be aggravated by climate change,10.1038/s41558-022-01426-1
+W4290759222,1,2022,Association Between Compliance With the New WHO-Recommended Frequency and Timing of Antenatal Care Contacts and Receiving Quality Antenatal Care in Cameroon,10.1177/21582440221117807
+W4290830343,1,2022,Climate change is making hundreds of diseases much worse,10.1038/d41586-022-02167-z
+W4304205524,1,2022,"Exploring Housing Determinants of Obesity Prevalence Using Multiscale Geographically Weighted Regression in Chicago, Illinois",10.1080/00330124.2022.2111692
+W4306795896,1,2022,"Association between water, sanitation and hygiene (WASH) and child undernutrition in Ethiopia: a hierarchical approach",10.1186/s12889-022-14309-z
+W4318938821,1,2023,Is stunting in children under five associated with the state of vegetation in the Democratic Republic of the Congo? Secondary analysis of Demographic Health Survey data and the satellite-derived leaf area index,10.1016/j.heliyon.2023.e13453
+W4327611817,1,2023,The effect of extreme weather events on child nutrition and health,10.1007/s12571-023-01354-8
+W4376601624,1,2023,Understanding the spatial heterogeneity of COVID-19 vaccination uptake in England,10.1186/s12889-023-15801-w
+W4378084654,1,2023,Generation of global 1 km daily soil moisture product from 2000 to 2020 using ensemble learning,10.5194/essd-15-2055-2023
+W4378214087,1,2023,Understanding the spatial non-stationarity in the relationships between malaria incidence and environmental risk factors using Geographically Weighted Random Forest: A case study in Rwanda.,10.4081/gh.2023.1184
+W4385665028,1,2023,"Climate, weather and child health in Burkina Faso",10.1111/1467-8489.12530
+W4386967839,1,2023,Multiscale Geographically Weighted Regression: Theory and Practice,10.1201/9781003435464
+W4392348589,1,2024,Towards more realistic measures of accessibility to emergency departments in Sweden,10.1186/s12942-024-00364-9
+W7019859633,1,,,
+W7050427176,1,,,
+W79911733,1,1987,The effects of variety in food choices on dietary quality,10.1016/s0002-8223(21)03212-0
+W189916372,1,2022,Food and Agriculture Organization of the United Nations,10.18356/9789210018289c230
+W2040979840,1,2009,Number of 24-Hour Diet Recalls Needed to Estimate Energy Intake,10.1016/j.annepidem.2009.04.010
+W2053154970,1,1960,A Coefficient of Agreement for Nominal Scales,10.1177/001316446002000104
+W2132791018,1,2005,Borderline-SMOTE: A New Over-Sampling Method in Imbalanced Data Sets Learning,10.1007/11538059_91
+W2135551453,1,2005,Exercise and the Institute of Medicine Recommendations for Nutrition,10.1097/01.csmr.0000306206.72186.00
+W2161104930,1,2010,Reliability of anthropometric measures in a longitudinal cohort of patients initiating ART in West Africa,10.1186/1471-2288-10-102
+W2338956734,1,2016,Results of an Impact Evaluation Study on DepED's School-Based Feeding Program,10.62986/dp2016.05
+W2622755869,1,2017,Using a Random Forest to Inspire a Neural Network and Improving on It,10.1137/1.9781611974973.1
+W2885447793,1,2018,"“Food prices were high, and the dal became watery”. Mixed-method evidence on household food insecurity and children’s diets in India",10.1016/j.worlddev.2018.07.009
+W2888444840,1,2018,An Introduction to Neural Networks,10.1007/978-3-319-94463-0_1
+W2905647916,1,2018,A Supply Chain Profile of a School-based Feeding Program using the Centralized Kitchen Model,10.14716/ijtech.v9i7.2073
+W3009371255,1,2007,Household Food Insecurity Access Scale (HFIAS) for Measurement of Food Access: Indicator Guide: Version 3,10.1037/e576842013-001
+W3082801777,1,2021,Evaluation of machine learning algorithms for health and wellness applications: A tutorial,10.1016/j.compbiomed.2021.104324
+W3204938617,1,2021,Supervised Machine Learning for Text Analysis in R,10.1201/9781003093459
+W4256121867,1,2015,Video Comment on Kotaro Shibagaki et al.,10.1055/s-0035-1563795
+W4311593127,1,2022,A Community-Led Central Kitchen Model for School Feeding Programs in the Philippines: Learnings for Multisectoral Action for Health,10.9745/ghsp-d-21-00391
+W6830022554,1,,,
+W7008043439,1,,,
+W1972120259,1,1996,Relation between fat malabsorption and transit abnormalities in human carcinoid diarrhea,10.1053/gast.1996.v110.pm8566586
+W2018064769,1,2015,Malabsorption blood test: Assessing fat absorption in patients with cystic fibrosis and pancreatic insufficiency,10.1002/jcph.484
+W2018288385,1,1983,Assessment of fat malabsorption.,10.1136/jcp.36.12.1362
+W2797818426,1,2018,Advances in Evaluation of Chronic Diarrhea in Infants,10.1053/j.gastro.2018.03.067
+W2908285635,1,2018,An alternative SMOTE oversampling strategy for high-dimensional datasets,10.1016/j.asoc.2018.12.024
+W2922073769,1,2019,An Overview of Overfitting and its Solutions,10.1088/1742-6596/1168/2/022022
+W2965857035,1,2018,A Comparative Analysis of Gradient Descent-Based Optimization Algorithms on Convolutional Neural Networks,10.1109/ctems.2018.8769211
+W3004999509,1,2019,Effectivity of microscopic test as a simple diagnostic method to detect fat malabsorption in children,10.13181/mji.v28i4.3640
+W3016108562,1,2020,A Comprehensive Survey of Loss Functions in Machine Learning,10.1007/s40745-020-00253-5
+W3024761859,1,2020,A review on the long short-term memory model,10.1007/s10462-020-09838-1
+W3045233820,1,2020,Review and Comparison of Commonly Used Activation Functions for Deep Neural Networks,10.1007/978-981-15-5495-7_11
+W3122272388,1,2021,Dropout technique for image classification based on extreme learning machine,10.1016/j.gltp.2021.01.015
+W3160605082,1,2020,The Role of Activation Function in CNN,10.1109/itca52113.2020.00096
+W3187743275,1,2021,Confidence interval for micro-averaged F1 and macro-averaged F1 scores,10.1007/s10489-021-02635-5
+W4225644721,1,2022,An Overview of Deep Learning in Medical Imaging,10.2139/ssrn.4031820
+W1967320885,1,1989,Discriminatory Analysis. Nonparametric Discrimination: Consistency Properties,10.2307/1403797
+W2074376061,1,2014,"Extent of Anaemia among Preschool Children in EAG States, India: A Challenge to Policy Makers",10.1155/2014/868752
+W2333423099,1,2015,Determinants and Trends of Anaemia among Children in Empowered Action Group States of India.,10.1093/ije/dyv096.193
+W2908608914,1,2019,The influence of maternal agency on severe child undernutrition in conflict-ridden Nigeria: Modeling heterogeneous treatment effects with machine learning,10.1371/journal.pone.0208937
+W2916869788,1,2019,Using classification techniques for statistical analysis of Anemia,10.1016/j.artmed.2019.02.005
+W3087669208,1,2020,"Infant malnutrition, clean-water access and government interventions in India: a machine learning approach towards causal inference",10.1080/13504851.2020.1822507
+W3102872052,1,2020,Conditional Inference Trees and Random Forests,10.1007/978-3-030-46216-1_25
+W3196890769,1,2021,Sociodemographic risk factors of under-five stunting in Bangladesh: Assessing the role of interactions using a machine learning method,10.1371/journal.pone.0256729
+W4200185632,1,2021,"Child stature, maternal education, and early childhood development in Nigeria",10.1371/journal.pone.0260937
+W4294564509,1,2022,Predicting child anaemia in the North-Eastern states of India: a machine learning approach,10.1007/s13198-022-01765-4
+W4297181723,1,2022,Does money matter for child nutrition? Exploration of a preschool nutrition program in rural South-Central China,10.1016/j.nut.2022.111850
+W6910681941,1,,,
+W1513368033,1,2012,"Description of Nutritional Status and Many Factors That Influence the Nutritional Status of Children Who Have 2-5 Years Old in Farmer's Family at Pelangki Muaradua, South Oku",
+W3041568739,1,2020,Improving Classification Performance for a Novel Imbalanced Medical Dataset using SMOTE Method,10.30534/ijatcse/2020/104932020
+W3097034441,1,2020,Perbandingan CART dan Random Forest untuk Deteksi Kanker berbasis Klasifikasi Data Microarray,10.29207/resti.v4i5.2083
+W3099649961,1,2020,Penerapan Metode Klasifikasi K-Nearest Neigbor pada Dataset Penderita Penyakit Diabetes,10.33096/ijodas.v1i2.11
+W3129060894,1,2021,"Prediction of COVID-19 confirmed, death, and cured cases in India using random forest model",10.26599/bdma.2020.9020016
+W3134032068,1,2021,Klasifikasi Analisis Perbandingan Algoritma Optimasi pada Random Forest untuk Klasifikasi Data Bank Marketing,10.29207/resti.v5i1.2813
+W3135156596,1,2021,SMOTE-ENC: A Novel SMOTE-Based Method to Generate Synthetic Data for Nominal and Continuous Features,10.3390/asi4010018
+W3136145967,1,2020,Deskripsi Status Gizi Anak Usia 3 Sampai 5 Tahun Pada Masa Covid-19,10.37985/murhum.v1i1.3
+W3174387012,1,2021,Perbandingan Metode KNN Dan LBPH Pada Klasifikasi Daun Herbal,10.29207/resti.v5i3.3006
+W4213146912,1,2021,GANGGUAN KESEHATAN PADA ANAK USIA DINI AKIBAT KEKURANGAN GIZI DAN UPAYA PENCEGAHANNYA,10.24239/abulava.vol2.iss2.40
+W4213225379,1,2022,Klasifikasi Tingkat Kepuasan Pengguna dengan Menggunakan Metode K-Nearest Neighbour (KNN),10.37034/jsisfotek.v4i1.114
+W2772832743,1,2017,Handling class imbalance problem using oversampling techniques: A review,10.1109/icacci.2017.8125820
+W2932501555,1,2018,Machine Learning Based Effort Estimation Using Standardization,10.1109/gucon.2018.8674908
+W2949697405,1,2019,Towards Explaining the Effects of Data Preprocessing on Machine Learning,10.1109/icde.2019.00245
+W2967543682,1,2019,Explaining the fall of socioeconomic inequality in childhood stunting in Indonesia,10.1016/j.ssmph.2019.100469
+W3021503072,1,2020,Machine Learning with Oversampling and Undersampling Techniques: Overview Study and Experimental Results,10.1109/icics49469.2020.239556
+W3134374200,1,2020,Handling Imbalanced Dataset Classification in Machine Learning,10.1109/punecon50868.2020.9362471
+W4214903820,1,2021,Disease Prediction: Smart Disease Prediction System using Random Forest Algorithm,10.1109/icissgt52025.2021.00021
+W4282594656,1,2022,Machine Learning based Factors affecting Malnutrition and Anemia among children in India,10.1109/iciccs53718.2022.9788386
+W4292196084,1,2022,Supervised models to predict the Stunting in East Aceh,10.52088/ijesty.v2i3.280
+W4366993192,1,2023,Learning from crowds with robust logistic regression,10.1016/j.ins.2023.119010
+W4385640592,1,2023,PREDICTION OF STUNTING PREVALENCE IN EAST JAVA PROVINCE WITH RANDOM FOREST ALGORITHM,10.52436/1.jutif.2023.4.1.614
+W2955843720,1,2019,PENGGUNAAN SUPPORT VECTOR REGRESSION DALAM PEMODELAN INDEKS SAHAM SYARIAH INDONESIA DENGAN ALGORITME GRID SEARCH,10.29244/ijsa.v3i2.172
+W2984621434,1,2019,Naive Bayes classifier optimization for text classification on e-government using particle swarm optimization,10.14710/jtsiskom.8.1.2020.21-26
+W3004187473,1,2020,Exploring the Nutritional Ecology of Stunting: New Approaches to an Old Problem,10.3390/nu12020371
+W3033875599,1,2020,IMPLEMENTASI SUPPORT VECTOR MACHINE PADA PREDIKSI HARGA SAHAM GABUNGAN (IHSG),10.35760/tr.2020.25i1.2571
+W3083145960,1,2020,Synthetic minority oversampling of vital statistics data with generative adversarial networks,10.1093/jamia/ocaa127
+W3173586325,1,2021,"Hubungan Pendidikan, Pekerjaan Ibu dan Riwayat Pemberian ASI Dengan Kejadian Stunting Pada Anak Sekolah Dasar",
+W4220894258,1,2022,Human-Computer Interaction for Recognizing Speech Emotions Using Multilayer Perceptron Classifier,10.1155/2022/6005446
+W4221090179,1,2022,Hybrid Hypercube Optimization Search Algorithm and Multilayer Perceptron Neural Network for Medical Data Classification,10.1155/2022/1612468
+W4285803365,1,2022,Machine Learning Methods for Hypercholesterolemia Long-Term Risk Prediction,10.3390/s22145365
+W4287888559,1,2022,Bank Customer Classification Algorithm Based on Improved Decision Tree,10.1109/acie55485.2022.00014
+W4290717778,1,2022,eXplainable and Reliable Against Adversarial Machine Learning in Data Analytics,10.1109/access.2022.3197299
+W4292387981,1,2022,Stock price prediction based on optimized random forest model,10.1109/cacml55074.2022.00134
+W4298006674,1,2022,Sentiment Analysis for the Brazilian Anesthesiologist Using Multi-Layer Perceptron Classifier and Random Forest Methods,10.15575/join.v7i1.900
+W4312452627,1,2022,Random Forest Algorithm in Prediction of Protein Subcellular Localization,10.1109/icdacai57211.2022.00024
+W4386214379,1,2023,Sentiment Analysis of Nanovest Investment Application Using Naive Bayes Algorithm,10.23887/janapati.v12i2.62302
+W3142592862,1,2021,Pengaruh Negatif Stunting terhadap Perkembangan Kognitif Anak,10.7454/bikfokes.v1i2.1012
+W3217026315,1,2021,IMPLEMENTASI METODE NAÏVE BAYES CLASSIFIER UNTUK KLASIFIKASI STATUS GIZI STUNTING PADA BALITA,10.33884/jif.v9i01.3741
+W4376645147,1,2023,Factors Associated with Stunting in Children Under Five Years,10.25311/keskom.vol9.iss1.1294
+W4386058344,1,2023,THE RISK FACTORS OF STUNTING CHILDREN AGED 0-5 YEARS IN INDONESIA: A MULTILEVEL ANALYSIS,10.22487/htj.v9i1.1004
+W4387574009,1,2023,Perbandingan Algoritma K-Nearest Neighbor dan Naïve Bayes Classifier untuk Klasifikasi Status Gizi Pada Balita,10.57152/malcom.v3i1.474
+W4392892742,1,2024,Analisis Perbandingan Kinerja Model Machine Learning untuk Memprediksi Risiko Stunting pada Pertumbuhan Anak,10.57152/malcom.v4i2.1210
+W4400262084,1,2023,Kejadian Stunting pada Balita di Wilayah Kerja Puskesmas Poncol,10.15294/higeia.v7i2.64230
+W7219461540,1,2023,Prediction of Stunted Toddlers Using K-Nearest Neighbor Algorithm in Kamarang Lebak Village,
+W38301456,1,2012,Random Forests and Decision Trees,
+W1528741131,1,2015,What Is Machine Learning?,10.1007/978-3-319-18305-3_1
+W2955874640,1,2019,Klasifikasi Web Berbahaya Menggunakan Metode Logistic Regression,
+W3082059448,1,2020,Boosting methods for multi-class imbalanced data classification: an experimental review,10.1186/s40537-020-00349-y
+W3108020864,1,2017,Sistem Diagnosis Penyakit Hati Menggunakan Metode Naïve Bayes,
+W3109563237,1,2020,Benchmarking of Multi-Class Algorithms for Classifying Documents Related to Stunting,10.3390/app10238621
+W4205121480,1,2021,"Komparasi Support Vector Machine, Logistic Regression Dan Artificial Neural Network Dalam Prediksi Penyakit Jantung",10.26418/jp.v7i3.48053
+W4292489485,1,2022,Analisis Sentimen Masyarakat Terhadap Kebijakan Vaksinasi Covid-19 pada Media Sosial Twitter menggunakan Metode Logistic Regression,10.37859/coscitech.v3i2.3836
+W4320016065,1,2023,Diagnosis of Breast Cancer Using Random Forests,10.1016/j.procs.2023.01.025
+W1864224110,1,2015,BPSO-Adaboost-KNN ensemble learning algorithm for multi-class imbalanced data classification,10.1016/j.engappai.2015.09.011
+W2885045535,1,2018,Boosted Gaussian Bayes Classifier and its application in bank credit scoring,10.25073/jaec.201822.193
+W3038343158,1,2020,Permasalahan Stunting dan Pencegahannya,10.35816/jiskh.v11i1.253
+W4313296848,1,2022,Prevention of Stunting through Improving Maternal Parenting and Early Detection of Pregnancy Risk Factors,10.55927/jpmb.v1i9.1977
+W1680011859,1,2015,Improved classification techniques by combining KNN and Random Forest with Naive Bayesian classifier,10.1109/icetech.2015.7274997
+W1976308803,1,2009,Prevalence and risk factors for stunting and severe stunting among under-fives in North Maluku province of Indonesia,10.1186/1471-2431-9-64
+W2807258775,1,2018,Traffic accident detection using random forest classifier,10.1109/lt.2018.8368509
+W2944946918,1,2019,Determinants of the Stunting of Children Under Two Years Old in Indonesia: A Multilevel Analysis of the 2013 Indonesia Basic Health Survey,10.3390/nu11051106
+W3033331169,1,2020,PEMBERDAYAAN MASYARAKAT DALAM RANGKA STOP GENERASI STUNTING,10.31764/jmm.v4i2.1910
+W3095666019,1,2020,AI-based smart prediction of clinical disease using random forest classifier and Naive Bayes,10.1007/s11227-020-03481-x
+W3201990632,1,2021,Decision tree learning through a Predictive Model for Student Academic Performance in Intelligent M-Learning environments,10.1016/j.caeai.2021.100035
+W4293075801,1,2022,Faktor-faktor Risiko Stunting pada Balita di Indonesia: Suatu Scoping Review,10.56338/mppki.v5i6.2289
+W1548149292,1,2010,Early childhood stunting and later fine motor abilities,10.1111/j.1469-8749.2010.03640.x
+W2002016471,1,1996,Artificial neural networks: a tutorial,10.1109/2.485891
+W2062848325,1,2008,What are artificial neural networks?,10.1038/nbt1386
+W2088794999,1,2013,"Gradient boosting machines, a tutorial",10.3389/fnbot.2013.00021
+W2150661028,1,2015,Determinants of stunting and severe stunting among under-fives in Tanzania: evidence from the 2010 cross-sectional household survey,10.1186/s12887-015-0482-9
+W2484385175,1,2016,"Determinants of stunting in Indonesian children: evidence from a cross-sectional survey indicate a prominent role for the water, sanitation and hygiene sector in stunting reduction",10.1186/s12889-016-3339-8
+W2610314771,1,2016,A comparative analysis on linear regression and support vector regression,10.1109/get.2016.7916627
+W2624813631,1,2017,The effect of early childhood stunting on children's cognitive achievements: Evidence from young lives Ethiopia.,10.17863/cam.111687
+W2994954803,1,2019,Efficient drone hijacking detection using two-step GA-XGBoost,10.1016/j.sysarc.2019.101694
+W3025167876,1,1996,Physical Status: The Use and Interpretation of Anthropometry,10.1093/ajcn/64.5.830
+W3048348389,1,2020,Novel XGBoost Tuned Machine Learning Model for Software Bug Prediction,10.1109/iciem48762.2020.9160152
+W3118299338,1,2020,A Review on Linear Regression Comprehensive in Machine Learning,10.38094/jastt1457
+W4308325365,1,2023,Prediction of linear model on stunting prevalence with machine learning approach,10.11591/eei.v12i1.4028
+W4366850565,1,2023,Tree-Structured Parzen Estimator: Understanding Its Algorithm Components and Their Roles for Better Empirical Performance,10.48550/arxiv.2304.11127
+W2485843484,1,2016,Penerapan Algoritma K-Nearest Neighbor pada Information Retrieval dalam Penentuan Topik Referensi Tugas Akhir,
+W2891571852,1,2018,PENERAPAN METODE NAIVE BAYES UNTUK KLASIFIKASI STATUS GIZI (STUDI KASUS DI KLINIK BROMO MALANG),
+W2969488627,1,2019,Perbandingan Akurasi Klasifikasi Citra Kayu Jati Menggunakan Metode Naive Bayes dan k-Nearest Neighbor (k-NN),10.26418/jp.v5i2.32473
+W3022917242,1,2020,Machine Learning Diagnosis Kanker Payudara Menggunakan Algoritma Support Vector Machine,10.37424/informasi.v12i1.48
+W3048339157,1,2018,Belajar Machine Learning: Teori dan Praktik,
+W3082467679,1,2019,UPAYA PEMERINTAH DAERAH DALAM PENANGGULANGAN STUNTING DI PROVINSI KEPULAUAN BANGKA BELITUNG,10.36341/jdp.v2i2.947
+W3108618632,1,2019,Algoritma k-Nearest Neighbor Berbasis Backward Elimination Pada Client Telemarketing,
+W3135528581,1,2020,Analisa Faktor Penyebab Stunting Menggunakan Algoritma C4.5,
+W3158898477,1,2020,Klasifikasi Status Stunting Balita Di Desa Slangit Menggunakan Metode K-Nearest Neighbor,10.51211/itbi.v5i1.1431
+W3204709431,1,2021,"Analisis Perbandingan Algoritma Decision Tree, kNN, dan Naive Bayes untuk Prediksi Kesuksesan Start-up",10.14421/jiska.2021.6.3.178-188
+W3213557940,1,2021,PENERAPAN ALGORITMA K-NEAREST NEIGHBORS PADA KLASIFIKASI PENENTUAN GIZI BALITA (STUDI KASUS DI POSYANDU DESA BLUTO),10.36040/jati.v5i2.3738
+W4280547671,1,2022,APLIKASI NAÏVE BAYES CLASSIFIER (NBC) PADA KLASIFIKASI STATUS GIZI BALITA STUNTING DENGAN PENGUJIAN K-FOLD CROSS VALIDATION,10.14710/j.gauss.v11i1.33991
+W4312770728,1,2022,Klasifikasi Status Gizi Balita Menggunakan Naïve Bayes dan K-Nearest Neighbor Berbasis Web,10.30865/mib.v6i2.3566
+W4387651025,1,2022,Clustering Artikel pada Portal Berita Online Menggunakan Metode K-Means,10.24843/jtrti.2022.v03.i01.p34
+W7066584717,1,,,
+W1569393484,1,2014,"Global, Regional and Country Trends in Underweight and Stunting as Indicators of Nutrition and Health of Populations",10.1159/000354930
+W2510487214,1,2016,An Efficient Data Partitioning to Improve Classification Performance While Keeping Parameters Interpretable,10.1371/journal.pone.0161788
+W2605628417,1,2017,Factors influencing stunting among children in rural Tanzania: an agro-climatic zone perspective,10.1007/s12571-017-0672-4
+W2913353671,1,2019,Using Changes in Weight-for-Age z Score to Predict Effectiveness of Childhood Tuberculosis Therapy,10.1093/jpids/piy138
+W3028441744,1,2020,Prevalence and factors associated with stunting among school children in Egypt,10.26719/emhj.20.047
+W3157887010,1,2020,Analysis of factors affecting the prevalence of stunting on children under five years,
+W3182064909,1,2021,Machine Learning in Healthcare,10.2174/13892029mte2andulz
+W3183654847,1,2021,The COVID-19 crisis will exacerbate maternal and child undernutrition and child mortality in low- and middle-income countries,10.1038/s43016-021-00319-4
+W4200046054,1,2021,"Prevalence, Trends, and Socioeconomic Determinants of Coexisting Forms of Malnutrition Amongst Children under Five Years of Age in Pakistan",10.3390/nu13124566
+W4210668674,1,2022,Prevalence of child stunting in Sub-Saharan Africa and its risk factors,10.1016/j.nutos.2022.01.009
+W4245055982,1,2011,Evaluating Learning Algorithms: A Classification Perspective,10.1017/cbo9780511921803
+W4319773311,1,2023,"Prevalence and associated factors influencing stunting and wasting among children of ages 1 to 5 years in Nkwanta South Municipality, Ghana",10.1016/j.nut.2023.111996
+W4386253020,1,2023,Healthcare predictive analytics using machine learning and deep learning techniques: a survey,10.1186/s43067-023-00108-y
+W4386714309,1,2023,Environmental Factors Associated with Incidence of Stunting in Toddlers: Literature Review,10.32672/jse.v8i3.5740
+W4391563012,1,2024,"Factors Associated with Childhood Stunting in Four North African Countries: Evidence from Multiple Indicator Cluster Surveys, 2014–2019",10.3390/nu16040473
+W4391953684,1,2024,Predicting stunting in Rwanda using artificial neural networks: a demographic health survey 2020 analysis,10.12688/f1000research.141458.2
+W4395479959,1,2024,Prevalence of childhood stunting and determinants in low and lower-middle income African countries: Evidence from standard demographic and health survey,10.1371/journal.pone.0302212
+W4403290699,1,2024,Greylag goose optimization and multilayer perceptron for enhancing lung cancer classification,10.1038/s41598-024-72013-x
+W4403541657,1,2024,EEG-based optimization of eye state classification using modified-BER metaheuristic algorithm,10.1038/s41598-024-74475-5
+W4404544294,1,2024,Multitask multilayer-prediction model for predicting mechanical ventilation and the associated mortality rate,10.1007/s00521-024-10468-9
+W2078734051,1,2008,The Effect of Poverty on Child Development and Educational Outcomes,10.1196/annals.1425.023
+W2605214836,1,2017,"The effect of maternal and child factors on stunting, wasting and underweight among preschool children in Northern Ghana",10.1186/s40795-017-0154-2
+W2773607772,1,2018,Paediatric Bone Age Assessment Using Deep Convolutional Neural Networks,10.1007/978-3-030-00889-5_34
+W2889544245,1,2015,Nutritional interventions for preventing stunting in children (0 to 5 years) living in urban slums in low and middle-income countries (LMIC),10.1002/14651858.cd011695.pub2
+W2891801802,1,2018,Investigation on the Impact of Leadership Styles Using Data Mining Techniques,10.5772/intechopen.78660
+W2912501419,1,2019,Deep neural networks in psychiatry,10.1038/s41380-019-0365-9
+W2943652408,1,2019,"Determinants of stunting, underweight and wasting among children < 5 years of age: evidence from 2012-2013 Pakistan demographic and health survey",10.1186/s12889-019-6688-2
+W3081901970,1,2020,Intelligent food processing: Journey from artificial neural network to deep learning,10.1016/j.cosrev.2020.100297
+W3108451342,1,2020,Tackling Childhood Stunting in the Eastern Mediterranean Region in the Context of COVID-19,10.3390/children7110239
+W3133995056,1,2021,Maternal factors associated with moderate and severe stunting in Ethiopian children: analysis of some environmental factors based on 2016 demographic health survey,10.1186/s12937-021-00677-6
+W3164792150,1,2021,A long short-term memory-fully connected (LSTM-FC) neural network for predicting the incidence of bronchopneumonia in children,10.1007/s11356-021-14632-9
+W3172797027,1,2021,Malnutrition in early life and its neurodevelopmental and cognitive consequences: a scoping review,10.1017/s0954422421000159
+W3183426671,1,2021,Effectiveness of Community Nutrition-Specific Interventions on Improving Malnutrition of Children under 5 Years of Age in the Eastern Mediterranean Region: A Systematic Review and Meta-Analysis,10.3390/ijerph18157844
+W3193460380,1,2021,ASD classification for children using deep neural network,10.1016/j.gltp.2021.08.042
+W4206428167,1,2022,Malnutrition matters: Association of stunting and underweight with early childhood development indicators in Nepal,10.1111/mcn.13321
+W4292574946,1,2022,"The prevalence and socio-demographic risk factors of coexistence of stunting, wasting, and underweight among children under five years in Bangladesh: a cross-sectional study",10.1186/s40795-022-00584-x
+W4297237921,1,2022,Public Health Implications of Wasting and Stunting Relationship in Children under Five Years Highly Vulnerable to Undernutrition in Guatemala: The REDAC Study,10.3390/nu14193945
+W4309200317,1,2022,Prevalence and determinants of wasting among under‐5 Egyptian children: Application of quantile regression,10.1002/fsn3.3144
+W4311576974,1,2022,Applications of Artificial Intelligence to Obesity Research: Scoping Review of Methodologies,10.2196/40589
+W4318830546,1,2022,"Overview of the Poverty, Food Security and Nutrition Situation in Egypt",10.1007/978-3-031-10676-7_2
+W4384341111,1,2023,Deep Learning for Medical Image-Based Cancer Diagnosis,10.3390/cancers15143608
+W4388936634,1,2023,New Hybrid Deep Learning Models to Predict Cost From Healthcare Providers in Smart Hospitals,10.1109/access.2023.3336424
+W4389951841,1,2023,Effects of Malnutrition on the Immune System and Infection and the Role of Nutritional Strategies Regarding Improvements in Children’s Health Status: A Literature Review,10.3390/nu16010001
+W4401035311,1,2024,A DNN-based diagnosis on autism spectrum disorder in children,10.54254/2755-2721/67/20240606
+W4404916232,1,2024,Deep Learning Approach for Stunting Classification in Toddlers,10.1109/ictiia61827.2024.10761797
+W2007496527,1,2003,Hypoalbuminemia in Acute Illness: Is There a Rationale for Intervention? A meta-analysis of cohort studies and controlled trials,10.1097/01.sla.0000055547.93484.87
+W2289602271,1,2015,American Brain Tumor Association Adolescent and Young Adult Primary Brain and Central Nervous System Tumors Diagnosed in the United States in 2008-2012,10.1093/neuonc/nov297
+W2411861246,1,1994,Clinical Significance of Preoperative Nutritional Status in Pediatric Surgical Patients,10.5144/0256-4947.1994.511
+W2765420256,1,2017,MRI features predict p53 status in lower-grade gliomas via a machine-learning approach,10.1016/j.nicl.2017.10.030
+W2799271863,1,2018,SIOPE – Brain tumor group consensus guideline on craniospinal target volume delineation for high-precision radiotherapy,10.1016/j.radonc.2018.04.016
+W2807973758,1,2018,Molecular heterogeneity and CXorf67 alterations in posterior fossa group A (PFA) ependymomas,10.1007/s00401-018-1877-0
+W2889646458,1,2018,Global cancer statistics 2018: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries,10.3322/caac.21492
+W2940407568,1,2019,Natural History and Management of Incidentally Discovered Focal Brain Lesions Indeterminate for Tumor in Children,10.1093/neuros/nyz078
+W3089696587,1,2020,A Narrative Review of the Role of Transthyretin in Health and Disease,10.1007/s40120-020-00217-0
+W3128433493,1,2021,A Phase I and Surgical Study of Ribociclib and Everolimus in Children with Recurrent or Refractory Malignant Brain Tumors: A Pediatric Brain Tumor Consortium Study,10.1158/1078-0432.ccr-20-4078
+W3193929510,1,2021,"Brain and other central nervous system tumor statistics, 2021",10.3322/caac.21693
+W4200155877,1,2021,A Summary of the Inaugural WHO Classification of Pediatric Tumors: Transitioning from the Optical into the Molecular Era,10.1158/2159-8290.cd-21-1094
+W4200165841,1,2021,Vorinostat and isotretinoin with chemotherapy in young children with embryonal brain tumors: A report from the Pediatric Brain Tumor Consortium (PBTC-026),10.1093/neuonc/noab293
+W4206344290,1,2022,An MRI radiomics approach to predict survival and tumour-infiltrating macrophages in gliomas,10.1093/brain/awab340
+W4223915091,1,2022,Perioperative Nutritional Support: A Review of Current Literature,10.3390/nu14081601
+W4224222733,1,2022,MRI Radiogenomics of Pediatric Medulloblastoma: A Multicenter Study,10.1148/radiol.212137
+W4283751862,1,2022,A Survey of Radiomics in Precision Diagnosis and Treatment of Adult Gliomas,10.3390/jcm11133802
+W4285395409,1,2022,Advanced Neuroimaging Approaches to Pediatric Brain Tumors,10.3390/cancers14143401
+W4292849648,1,2022,Novel 3D magnetic resonance fingerprinting radiomics in adult brain tumors: a feasibility study,10.1007/s00330-022-09067-w
+W4366996459,1,2023,Radiomics and Deep Learning in Nasopharyngeal Carcinoma: A Review,10.1109/rbme.2023.3269776
+W4379644804,1,2023,Stochastic Gradient Descent Introduces an Effective Landscape-Dependent Regularization Favoring Flat Solutions,10.1103/physrevlett.130.237101
+W4385666904,1,2023,Non-invasive tumor microenvironment evaluation and treatment response prediction in gastric cancer using deep learning radiomics,10.1016/j.xcrm.2023.101146
+W4385684655,1,2023,Preoperative Nutritional Status and Enhanced Recovery after Surgery (ERAS) Prior to Radical Cystectomy: A Review of the Literature,10.1080/01635581.2023.2244172
+W4388289280,1,2023,Microglia in pediatric brain tumors: The missing link to successful immunotherapy,10.1016/j.xcrm.2023.101246
+W4389500255,1,2023,Adolescents and Young Adults With Cancer: CNS Tumors,10.1200/jco.23.01747
+W4399621836,1,2024,Relationship between preoperative nutritional status assessed using anthropometric measures and postoperative complications in pediatric surgical patients,10.1007/s00383-024-05736-7
+W4400090870,1,2024,Radiomics and artificial intelligence applications in pediatric brain tumors,10.1007/s12519-024-00823-0
+W4400177159,1,2024,Early prognostication of overall survival for pediatric diffuse midline gliomas using MRI radiomics and machine learning: A two-center study,10.1093/noajnl/vdae108
+W4401055572,1,2024,Radiomics as a tool for prognostic prediction in transarterial chemoembolization for hepatocellular carcinoma: a systematic review and meta-analysis,10.1007/s11547-024-01840-9
+W4402103446,1,2024,Multimodal deep learning improves recurrence risk prediction in pediatric low-grade gliomas,10.1093/neuonc/noae173
+W4405248120,1,2024,Automated Neuroprognostication Via Machine Learning in Neonates with Hypoxic‐Ischemic Encephalopathy,10.1002/ana.27154
+W3161224560,1,2021,Enhancing the prediction of student performance based on the machine learning XGBoost algorithm,10.1080/10494820.2021.1928235
+W3216120081,1,2021,Importance-SMOTE: a synthetic minority oversampling method for noisy imbalanced data,10.1007/s00500-021-06532-4
+W4224046409,1,2022,XGBoost-based and tumor-immune characterized gene signature for the prediction of metastatic status in breast cancer,10.1186/s12967-022-03369-9
+W4323570225,1,2023,Optimization of Support Vector Machine and XGBoost Methods Using Feature Selection to Improve Classification Performance,10.31289/jite.v6i2.8373
+W4380682253,1,2023,Model-Aware XGBoost Method Towards Optimum Performance of Flexible Distributed Raman Amplifier,10.1109/jphot.2023.3286272
+W4386376246,1,2023,kNN Classification: a review,10.1007/s10472-023-09882-x
+W4386753762,1,2023,Optimalisasi Strategi Pemasaran dengan Segmentasi Pelanggan Menggunakan Penerapan K-Means Clustering pada Transaksi Online Retail,10.34010/jati.v13i2.10090
+W4399297194,1,2024,"Comparison between KNN, W-KNN, Wc-KNN and Wk-KNN models on a CDC heart disease dataset",10.21203/rs.3.rs-4505140/v1
+W1959608418,1,2013,Auto-Encoding Variational Bayes,10.48550/arxiv.1312.6114
+W2143017915,1,2003,The geometry of ROC space: understanding machine learning metrics through ROC isometrics,
+W2883451019,1,2018,Short-term Electrical Load Prediction Using Evolving Neural Network,10.1088/1757-899x/384/1/012010
+W3015619187,1,2020,Data Mining Based Prediction of Malnutrition in Afghan Children,10.1109/kst48564.2020.9059388
+W3122262679,1,2021,Use of Machine Learning to Determine the Information Value of a BMI Screening Program,10.1016/j.amepre.2020.10.016
+W3126673261,1,2021,Comparison of feature importance measures as explanations for classification models,10.1007/s42452-021-04148-9
+W3154320592,1,2021,Prediction of early childhood obesity with machine learning and electronic health record data,10.1016/j.ijmedinf.2021.104454
+W3174808618,1,2021,A machine learning logistic classifier approach for identifying the determinants of Under-5 child morbidity in Bangladesh,10.1016/j.cegh.2021.100812
+W4304098281,1,2022,Recent advances in decision trees: an updated survey,10.1007/s10462-022-10275-5
+W4320725980,1,2023,Evaluation of a decided sample size in machine learning applications,10.1186/s12859-023-05156-9
+W4366992038,1,2023,A self-inspected adaptive SMOTE algorithm (SASMOTE) for highly imbalanced data classification in healthcare,10.1186/s13040-023-00330-4
+W4379034651,1,2022,Adaptive Class-Balanced Loss Based on Re-Weighting,10.1109/acait56212.2022.10137858
+W4385958134,1,2023,Machine Learning for Data Science Handbook: Data Mining and Knowledge Discovery Handbook,10.1007/978-3-031-24628-9
+W4386005663,1,2021,Classification tree and random forest model to predict under-five malnutrition in Bangladesh,10.15406/bbij.2021.10.00337
+W4386022104,1,2023,A tutorial on automatic post-stratification and weighting in conventional and regression-based norming of psychometric tests,10.3758/s13428-023-02207-0
+W4391515181,1,2024,A review of random forest-based feature selection methods for data science education and applications,10.1007/s41060-024-00509-w
+W4399882764,1,2024,Cross-Validation Visualized: A Narrative Guide to Advanced Methods,10.3390/make6020065
+W4406759380,1,2025,Applying Machine Learning Sampling Techniques to Address Data Imbalance in a Chilean COVID-19 Symptoms and Comorbidities Dataset,10.3390/app15031132
+W3214744085,1,2021,A Brief Overview of the Accuracy of Classification Algorithms for Data Prediction in Machine Learning Applications,10.47738/jads.v2i3.38
+W3217113976,1,2021,Application of the Vector Machine Support Method in Twitter Social Media Sentiment Analysis Regarding the Covid-19 Vaccine Issue in Indonesia,10.47738/jads.v2i3.40
+W4312844874,1,2022,Implementation of the K-Nearest Neighbor Algorithm for the Classification of Student Thesis Subjects,10.47738/jads.v3i3.66
+W4385559197,1,2023,STAKEHOLDERS' ROLE IN THE IMPLEMENTATION OF STUNTING MANAGEMENT POLICIES IN GARUT REGENCY,10.20473/jaki.v11i1.2023.26-35
+W4389580660,1,2023,Multiple Choice Question Difficulty Level Classification with Multi Class Confusion Matrix in the Online Question Bank of Education Gallery,10.47738/jads.v4i4.132
+W4390174389,1,2024,Hyperparameters optimization XGBoost for network intrusion detection using CSE-CIC-IDS 2018 dataset,10.11591/ijai.v13.i1.pp817-826
+W4392265807,1,2024,Strengthening emotional intelligence intervention on behavior changes of mothers in stunting prevention,10.11591/ijphs.v13i2.23652
+W4393974798,1,2024,Comparative analysis of explainable AI models for predicting lung cancer using diverse datasets,10.11591/ijai.v13.i2.pp1980-1991
+W4394005978,1,2024,Evaluation of sequential feature selection in improving the K-nearest neighbor classifier for diabetes prediction,10.11591/ijai.v13.i2.pp1567-1573
+W4394006230,1,2024,"Sensitivity and feature importance of climate factors and evaluation of different machine learning models for predicting fire hotspots in Kalimantan, Indonesia",10.11591/ijai.v13.i2.pp2212-2225
+W4398135615,1,2024,"Maternal factors associated with stunting among children under two years in South Nias, Indonesia: a cross-sectional study",10.11591/ijphs.v13i3.24316
+W4399467615,1,2024,Machine Learning Techniques for Diabetes Prediction: A Comparative Analysis,10.47738/jads.v5i2.219
+W4400427115,1,2024,THE EFFECTS OF SOCIAL ASSISTANCE PROGRAMS ON STUNTING PREVALENCE RATES IN INDONESIA,10.20473/jaki.v12i1.2024.74-85
+W4400733379,1,2024,The prediction of thermal sensation in building using support vector machine and extreme gradient boosting,10.11591/ijai.v13.i3.pp2963-2970
+W4401496578,1,2024,Spatial analysis of environmental sanitation and stunting incidents,10.11591/ijphs.v13i4.23442
+W4402271226,1,2024,Early Stopping on CNN-LSTM Development to Improve Classification Performance,10.47738/jads.v5i3.312
+W4402272189,1,2024,Improved Hybrid Machine and Deep Learning Model for Optimization of Smart Egg Incubator,10.47738/jads.v5i3.304
+W4402274134,1,2024,Retinopathy Classification using Convolutional Neural Network Method with Adaptive Momentum Optimization and Applied Batch Normalization,10.47738/jads.v5i3.309
+W4403209700,1,2024,Multi-Label Feature Aware XGBoost Model For Student Performance Assessment Using Behavior Data in Online Learning Environment,10.11591/ijai.v13.i4.pp4537-4543
+W4403209739,1,2024,Elevating fraud detection: machine learning models with computational intelligence optimization,10.11591/ijai.v13.i4.pp4273-4280
+W4403209789,1,2024,Enhancing interpretability in random forest: Leveraging inTrees for association rule extraction insights,10.11591/ijai.v13.i4.pp4054-4061
+W4403324783,1,2024,Identifying Student Learning Styles Using Support Vector Machine in Felder-Silverman Model,10.47738/jads.v5i3.337
+W4403324787,1,2024,Breast Cancer Prediction Using Metrics-Based Classification,10.47738/jads.v5i3.351
+W2129888542,1,2013,Explaining prediction models and individual predictions with feature contributions,10.1007/s10115-013-0679-x
+W2156977465,1,2007,Evidence for the use of probiotics and prebiotics in inflammatory bowel disease: a review of clinical trials,10.1017/s0029665107005563
+W2789894922,1,2018,Big Data and Machine Learning in Health Care,10.1001/jama.2017.18391
+W2919115771,1,2015,Deep learning,10.1038/nature14539
+W4386877094,1,2023,"Mengenal Lebih Dalam Ciri–ciri Stunting, Cara Pencegahannya, dan Perilaku Hidup Sehat dan Bersih",10.5281/zenodo.8364100
+W4406148593,1,2023,Pengembangan Sistem Informasi Deteksi Dini Stunting Berbasis Sistem Pakar Menggunakan Metode Forward Chaining,10.35889/jutisi.v12i3.1435
+W2939793098,1,2019,Hybrid Approach to Improving the Results of the SVM Classification Using the Random Forest Algorithm,10.1016/j.procs.2019.02.077
+W4200235677,1,2021,Implementation of Random Forest in Classification Model of Diabetes Prediction based on Drug Review Content,10.1109/icodsa53588.2021.9617218
+W4407453083,1,2025,An overview of modern machine learning methods for effect measure modification analyses in high-dimensional settings,10.1016/j.ssmph.2025.101764
+W4408723033,1,2024,Application of the K-Nearest Neighbor (KNN) Algorithm for Stunting Diagnosis in Infants Aged 1-12 Months,10.32493/informatika.v9i2.40983
+W6903849195,1,,,
+W1506285740,1,1994,Fast Algorithms for Mining Association Rules in Large Databases,
+W1664695950,1,2013,Principles of Data Mining,10.1007/978-1-4471-7493-6
+W2060422862,1,1955,On certain integrals of Lipschitz-Hankel type involving products of bessel functions,10.1098/rsta.1955.0005
+W2125055259,1,1992,C4.5: Programs for Machine Learning,
+W2148061495,1,2012,Data mining techniques and applications – A decade review from 2000 to 2011,10.1016/j.eswa.2012.02.063
+W2161160262,1,2002,An efficient k-means clustering algorithm: analysis and implementation,10.1109/tpami.2002.1017616
+W7200351801,1,2017,The Republic of Indonesia health system review,
+W2160269050,1,2012,Patterns of Stunting and Wasting: Potential Explanatory Factors,10.3945/an.111.001107
+W2398688360,1,2013,A Review of Data Classification Using K-Nearest Neighbour Algorithm,
+W2915590742,1,2018,Perspective: What Does Stunting Really Mean? A Critical Review of the Evidence,10.1093/advances/nmy101
+W2957730700,1,2019,"Identifying causal risk factors for stunting in children under five years of age in South Jakarta, Indonesia",10.1016/j.enfcli.2019.04.093
+W4210788698,1,2022,Caregivers Systematically Overestimate Their Child's Height-for-Age Relative to Other Children in Rural Ethiopia,10.1093/jn/nxac015
+W4308416704,1,2022,Application of The Naïve Bayes Classifier Algorithm to Classify Community Complaints,10.29207/resti.v6i5.4498
+W4313644050,1,2022,Implementation of new indicators of pediatric malnutrition and comparison to previous indicators,10.1016/j.ijpam.2022.12.003
+W4400835374,1,2024,Infant Vulnerability Detection At 0-1 Years Old Affected By Stunting Using The K-Nearest Neighbor Algorithm,10.35585/inspir.v14i1.82
+W4402030655,1,2024,Optimization of K Value in KNN Algorithm for Spam and HAM Classification in SMS Texts,10.35870/ijsecs.v4i2.2681
+W4406108721,1,2024,Comparison of supervised machine learning methods in predicting the prevalence of stunting in north sumatra province,10.52465/joscex.v5i4.498
+W4407556075,1,2024,The Impact of Balanced Data Techniques on Classification Model Performance,10.15294/sji.v11i2.3649
+W4412038079,1,2025,"Penerapan Machine Learning untuk Klasifikasi Teks Depresi pada Kesehatan Mental dengan SVM, TF-IDF, dan Chi-Square",10.24252/shift.v5i2.210
+W7128203989,1,2025,PERBANDINGAN METODE SVM DAN NAÏVE BAYES DALAM ANALISIS SENTIMEN KONFLIK PERANG DAGANG CINA-AMERIKA PADA APLIKASI X,10.52453/t.v16i1.465
+W7217682993,1,2023,Exploratory Data Analysis (EDA) methods for healthcare classification,
+W2770905548,1,2017,Using Visual Exploratory Data Analysis to Facilitate Collaboration and Hypothesis Generation in Cross-Disciplinary Research,10.3390/ijgi6110368
+W2947864811,1,2019,An Intelligent Crypto-Locker Ransomware Detection Technique Using Support Vector Machine Classification And Grey Wolf Optimization Algorithms,10.26634/jse.13.3.15685
+W4243290034,1,2017,SHORT SURVEY ON NAIVE BAYES ALGORITHM,10.21090/ijaerd.40826
+W4313026583,1,2022,Microarray-Based Classification Model of Parkinson Identification by using Firefly Algorithm-Support Vector Machine,10.1109/icoict55009.2022.9914897
+W4313067650,1,2022,QSAR Study on Falcipain Inhibitors as Anti-malaria using Genetic Algorithm-Support Vector Machine,10.1109/ic2ie56416.2022.9970052
+W4378574390,1,2023,Machine Learning-Based Adaptive Synthetic Sampling Technique for Intrusion Detection,10.3390/app13116504
+W4406610597,1,2025,Imbalanced Data Problem in Machine Learning: A Review,10.1109/access.2025.3531662
+W4407214890,1,2024,Support Vector Machine-Based Classification of Toddler Stunting in Bandarharjo,10.1109/comnetsat63286.2024.10862872
+W4408860110,1,2025,Implementation of Camel Algorithm-Support Vector Machine in Predicting Angiotensin Converting Enzyme (ACE) Inhibitor as Antihypertensive Agent,10.1109/icadeis65852.2025.10933060
+W4412008913,1,2025,Improving Gaussian Naive Bayes classification on imbalanced data through coordinate-based minority feature mining,10.7717/peerj-cs.3003
+W1534477342,1,2000,Ensemble Methods in Machine Learning,10.1007/3-540-45014-9_1
+W2003303386,1,2014,Tweet sentiment analysis with classifier ensembles,10.1016/j.dss.2014.07.003
+W2099454382,1,2011,"A Review on Ensembles for the Class Imbalance Problem: Bagging-, Boosting-, and Hybrid-Based Approaches",10.1109/tsmcc.2011.2161285
+W2725310424,1,2018,On the Role of Text Preprocessing in Neural Network Architectures: An Evaluation Study on Text Categorization and Sentiment Analysis,10.18653/v1/w18-5406
+W2912934387,1,1996,Bagging Predictors,10.1007/bf00058655
+W2973017024,1,2020,A New Web-Based Big Data Analytics for Dynamic Public Opinion Mapping in Digital Networks on Contested Biotechnology Fields,10.1089/omi.2019.0130
+W3036750114,1,2020,Analysis of Sentiment of Moving a National Capital with Feature Selection Naive Bayes Algorithm and Support Vector Machine,10.29207/resti.v4i3.1942
+W3159841030,1,2021,Pengaruh Text Preprocessing terhadap Analisis Sentimen Komentar Masyarakat pada Media Sosial Twitter (Studi Kasus Pandemi COVID-19),10.30865/mib.v5i2.2835
+W4285455659,1,2023,Automatic Smart Crawling on Twitter for Weather Information in Indonesia,10.1016/j.procs.2023.10.585
+W4383227025,1,2023,Implementation of CRNN Method for Lung Cancer Detection based on Microarray Data,10.30630/joiv.7.2.1339
+W4386449461,1,2023,Micronutrients and Nutrition Status of School-Aged Children in Indonesia,10.1155/2023/4610038
+W4390905682,1,2023,Ensemble Learning in QSAR: Unveiling Insights into PTP1B Inhibitors for Diabetes Mellitus Treatment,10.1109/icoabcd59879.2023.10390909
+W4391885732,1,2024,Sentiment Analysis of Financial News Data using TF-IDF and Machine Learning Algorithms,10.1109/icaic60265.2024.10433843
+W4392748502,1,2024,Green Consumerism: A Cross-Cultural Linguistic and Sentiment Analysis of Sustainable Consumption Discourse on Twitter (X),10.1080/10641734.2024.2318705
+W4394064362,1,2024,Sentiment analysis of coronavirus data with ensemble and machine learning methods,10.31127/tuje.1352481
+W4405235524,1,2024,Analysis of Free Lunch Policy In Indonesia: Comperative Study of Free Lunch Policies in Developed Countries,10.47172/2965-730x.sdgsreview.v5.n02.pe03191
+W4406771635,1,2025,Comparative Analysis of TF-IDF and Word2Vec in Sentiment Analysis: A Case of Food Reviews,10.1051/itmconf/20257002013
+W4409882988,1,2025,Comprehensive Review of Hybrid Feature Selection Methods for Microarray-Based Cancer Detection,10.1109/access.2025.3564706
+W4415366349,1,2025,An Integrated Random Forest for Analyzing Public Sentiment on the “Makan Bergizi Gratis” Program,10.51519/journalisi.v7i3.1184
+W2103647733,1,2014,Understanding logistic regression analysis,10.11613/bm.2014.003
+W2761837637,1,2017,Logistic Regression and Growth Charts to Determine Children Nutritional and Stunting Status: A Review,10.1016/j.procs.2017.10.045
+W2969719278,1,2019,Forecasting mining capital cost for open-pit mining projects based on artificial neural network approach,10.1016/j.resourpol.2019.101474
+W3013330736,1,2020,The random forest algorithm for statistical learning,10.1177/1536867x20909688
+W3159837519,1,2021,Random forest model for feature-based Alzheimer’s disease conversion prediction from early mild cognitive impairment subjects,10.1371/journal.pone.0244773
+W3185650147,1,2021,"Comparison among random forest, logistic regression, and existing clinical risk scores for predicting outcomes in patients with atrial fibrillation: A report from the J‐RHYTHM registry",10.1002/clc.23688
+W4226245662,1,2022,Logistic regression technique for prediction of cardiovascular disease,10.1016/j.gltp.2022.04.008
+W4320016039,1,2023,Early detection of Parkinson's disease using machine learning,10.1016/j.procs.2023.01.007
+W4392059944,1,2024,Machine Learning Method to Predict the Toddlers’ Nutritional Status,10.20895/infotel.v15i4.988
+W4399518148,1,2024,LOW BIRTH WEIGHT IS RELATED TO STUNTING INCIDENTS: INDONESIAN NUTRITION STATUS SURVEY DATA ANALYSIS,10.1101/2024.06.10.24308684
+W4403766144,1,2024,Robustness investigation of cross-validation based quality measures for model assessment,10.59972/f5yl4dl2
+W4406024750,1,2024,Risk Factors for Stunting among Children in Indonesia: A Systematic Review,10.53713/htechj.v2i6.296
+W4408325356,1,2024,Multilabel Classification Abusive Language and Hate Speech on Indonesian Twitter Using Transformer Model: IndoBERTweet & IndoRoBERTa,10.1109/icicyta64807.2024.10912874
+W7046363315,1,,,
+W2001246541,1,2003,ESPEN Guidelines for Nutrition Screening 2002,10.1016/s0261-5614(03)00098-0
+W2052139208,1,2003,Nutritional risk screening (NRS 2002): a new method based on an analysis of controlled clinical trials,10.1016/s0261-5614(02)00214-5
+W2981442728,1,2018,Malnutrition prevalence in adrenal insufficiency among hospitalized elderly patients: limitations of the body mass index in the assessment of malnutrition.,10.6133/apjcn.201811_27(6).0002
+W3016895531,1,2020,"Malnutrition, Health and the Role of Machine Learning in Clinical Setting",10.3389/fnut.2020.00044
+W3198763585,1,2021,Malnutrition in children under the age of 5 years in a primary health care setting,10.4102/safp.v63i1.5337
+W4297347954,1,2022,Key Factors and AI-Based Risk Prediction of Malnutrition in Hospitalized Older Women,10.3390/geriatrics7050105
+W4386840496,1,2023,Explainable AI for malnutrition risk prediction from m-Health and clinical data,10.1016/j.smhl.2023.100429
+W4393037945,1,2023,Artificial intelligence in malnutrition research: a bibliometric analysis,10.31763/businta.v7i1.605
+W4399660853,1,2024,Applying generative AI with retrieval augmented generation to summarize and extract key clinical information from electronic health records,10.1016/j.jbi.2024.104662
+W4400315930,1,2024,Artificial Intelligence in Malnutrition: A Systematic Literature Review,10.1016/j.advnut.2024.100264
+W4401336507,1,2024,Recognizing and Predicting the Risk of Malnutrition in the Elderly Using Artificial Intelligence: A Systematic Review,10.31632/ijalsr.2024.v07i03.001
+W2972914098,1,2019,SMOTETomek-Based Resampling for Personality Recognition,10.1109/access.2019.2940061
+W4200305088,1,2021,Shared geographic spatial risk of childhood undernutrition in Malawi: An application of joint spatial component model,10.1016/j.puhip.2021.100224
+W4225328445,1,2022,Recommendations on compiling test datasets for evaluating artificial intelligence solutions in pathology,10.1038/s41379-022-01147-y
+W4294719100,1,2022,Spatial and Machine Learning Approach to Model Childhood Stunting in Pakistan: Role of Socio-Economic and Environmental Factors,10.3390/ijerph191710967
+W4306173410,1,2022,Nutritional factors for anemia in pregnancy: A systematic review with meta-analysis,10.3389/fpubh.2022.1041136
+W4382797056,1,2023,Correlation of Anemia in Pregnant Women with Stunting Incidence: A Review,10.55324/ijoms.v2i9.545
+W4388048821,1,2023,Leveraging machine learning to evaluate factors influencing vitamin D insufficiency in SLE patients: A case study from southern Bangladesh,10.1371/journal.pgph.0002475
+W4394728564,1,2024,Application of machine learning methods for predicting childhood anaemia: Analysis of Ethiopian Demographic Health Survey of 2016,10.1371/journal.pone.0300172
+W4396553501,1,2024,Anemia Prediction Using Machine Learning Algorithms,10.1007/978-3-031-58604-0_20
+W4400177915,1,2024,Random forest and spatial cross-validation performance in predicting species abundance distributions,10.1186/s40068-024-00352-9
+W4400930687,1,2024,"The Relationship Between Body Mass Index And Anemia An Pregnancy At The Muara Fajar Rumbai Community Health Center, Pekanbaru City",10.24198/obgynia.v7i2.702
+W4403336215,1,2024,Employing machine learning techniques for prediction of micronutrient supplementation status during pregnancy in East African Countries,10.1038/s41598-024-75455-5
+W4405532777,1,2024,Leveraging machine learning models for anemia severity detection among pregnant women following ANC: Ethiopian context,10.1186/s12889-024-21039-x
+W4406046367,1,2024,Comprehensive Analysis of Grid and Randomized Search on Dataset Performance,10.55581/ejeas.1581494
+W4407198521,1,2024,Classification of Stunting in Toddlers from Bandarharjo Using K-Nearest Neighbors and Random Forest Algorithms,10.1109/comnetsat63286.2024.10862317
+W4415264391,1,2025,Non-technical loss detection in power distribution networks using machine learning,10.1038/s41598-025-20048-z
+W7215372689,1,2024,LILA dan Sanitasi Lingkungan Faktor Resiko Stunting pada 1000 Hari Pertama Kehidupan,
+W1996485006,1,2014,Prediction of bacterial protein subcellular localization by incorporating various features into Chou's PseAAC and a backward feature selection approach,10.1016/j.biochi.2014.06.001
+W2141854801,1,2012,A genetic algorithm–support vector machine method with parameter optimization for selecting the tag SNPs,10.1016/j.jbi.2012.12.002
+W2539116812,1,2016,Using an ensemble classifier based on sequential floating forward selection for financial distress prediction problem,10.1016/j.jretconser.2016.10.002
+W2771578193,1,2017,"Inference in population genetics using forward and backward, discrete and continuous time processes",10.1016/j.jtbi.2017.12.008
+W2773188111,1,2017,Improving performance of spatio-temporal machine learning models using forward feature selection and target-oriented validation,10.1016/j.envsoft.2017.12.001
+W2783880908,1,2017,PREDIKSI TINGKAT KELANCARAN PEMBAYARAN KREDIT BANK MENGGUNAKAN ALGORITMA NAÏVE BAYES BERBASIS FORWARD SELECTION,10.33096/ilkom.v9i3.163.317-324
+W2954564311,1,2019,Air quality warning system based on a localized PM2.5 soft sensor using a novel approach of Bayesian regularized neural network via forward feature selection,10.1016/j.ecoenv.2019.109386
+W3004996716,1,2020,Forward Selection pada Support Vector Machine untuk Memprediksi Kanker Payudara,10.31294/infortech.v1i2.7398
+W3033316526,1,2020,Penerapan Algoritma Naive Bayes dan Forward Selection dalam Pengklasifikasian Status Gizi Stunting pada Puskesmas Pandanaran Semarang,10.33633/joins.v5i1.2745
+W3097930621,1,2020,Feature selection to increase the random forest method performance on high dimensional data,10.26555/ijain.v6i3.471
+W3134386954,1,2020,Sosialisasi Pengaruh Stunting Terhadap Pertumbuhan dan Perkembangan Anak Usia Dini,10.37985/murhum.v1i2.11
+W3213932206,1,2021,Beyond personal factors: Multilevel determinants of childhood stunting in Indonesia,10.1371/journal.pone.0260265
+W4285025575,1,2022,Impact of Stunting on Development of Children between 1-3 Years of Age,10.4314/ejhs.v32i3.13
+W4385398816,1,2023,The K-Nearest Neighbor Algorithm using Forward Selection and Backward Elimination in Predicting the Student’s Satisfaction Level of University Ichsan Gorontalo toward Online Lectures during the COVID-19 Pandemic,10.33096/ilkom.v15i1.1381.118-123
+W4390883009,1,2024,Analisis Perbandingan Algoritma Machine Learning untuk Prediksi Stunting pada Anak,10.57152/malcom.v4i1.1078
+W4391574707,1,2024,Penerapan: Penerapan Metode SMOTE Untuk Mengatasi Imbalanced Data Pada Klasifikasi Ujaran Kebencian,10.31294/coscience.v4i1.2990
+W4391985733,1,2024,Prediction Stunting Analysis Using Random Forest Algorithm and Random Search Optimization,10.31289/jite.v7i2.10628
+W4392337177,1,2024,Fuzzy expert system design for detecting stunting,10.11591/ijeecs.v34.i1.pp556-564
+W4392899362,1,2024,Implementasi Algoritma Decision Tree dan Support Vector Machine (SVM) untuk Prediksi Risiko Stunting pada Keluarga,10.57152/malcom.v3i2.1228
+W4411435464,1,2022,Upaya Peningkatan Kunjungan Posyandu di Dusun Serai Serumpun Desa Sumber Agung,10.22437/jppm.v1i1.22573
+W7216310046,1,2024,Optimalisasi Algoritma Support Vector Machine (SVM) Dalam Klasifikasi Kejadian Data Stunting,
+W1749887058,1,2015,Random forest for ordinal responses: Prediction and variable selection,10.1016/j.csda.2015.10.005
+W2064331516,1,2015,"Undernutrition and associated risk factors among school age children in Addis Ababa, Ethiopia",10.1186/s12889-015-1714-5
+W2132424470,1,2011,An assessment of the effectiveness of a random forest classifier for land-cover classification,10.1016/j.isprsjprs.2011.11.002
+W2155261478,1,2010,Variable selection using random forests,10.1016/j.patrec.2010.03.014
+W2613910074,1,2017,Child malnutrition in sub-Saharan Africa: A meta-analysis of demographic and health surveys (2006-2016),10.1371/journal.pone.0177338
+W2761807691,1,2017,Poverty and malnutrition in Africa: a conceptual analysis,10.1108/nfs-02-2017-0027
+W2895635915,1,2018,Gender and household structure factors associated with maternal and child undernutrition in rural communities in Ethiopia,10.1371/journal.pone.0203914
+W2969300656,1,2019,Factors affecting child malnutrition in Ethiopia,10.4314/ahs.v19i2.13
+W2971825723,1,2019,Association of low birth weight with undernutrition in preschool-aged children in Malawi,10.1186/s12937-019-0477-8
+W2994654868,1,2019,Poor nutrition for under-five children from poor households in Ethiopia: Evidence from 2016 Demographic and Health Survey,10.1371/journal.pone.0225996
+W2994755066,1,2019,"Prevalence of underweight, wasting and stunting among young children with a significant cognitive delay in 47 low‐income and middle‐income countries",10.1111/jir.12698
+W2995266335,1,2019,"Risk Factors Associated with Under-Five Stunting, Wasting, and Underweight Based on Ethiopian Demographic Health Survey Datasets in Tigray Region, Ethiopia",10.1155/2019/6967170
+W3013699033,1,2020,Determinants of under-nutrition among children under five years of age in Ethiopia,10.1186/s12889-020-08539-2
+W3025898555,1,2020,Comparison and Analysis of Classification Algorithm Performance for Nutritional Status Data,10.5120/ijca2020920157
+W3116399070,1,2021,"Survival and predictors of mortality among severe acute malnourished under-five children admitted at Felege-Hiwot comprehensive specialized hospital, northwest, Ethiopia: a retrospective cohort study",10.1186/s12887-021-02651-x
+W3124350526,1,2014,An analysis of trends and determinants of child undernutrition in Ethiopia,10.21955/gatesopenres.1115884.1
+W3128511439,1,2021,Features Explaining Malnutrition in India: A Machine Learning Approach to Demographic and Health Survey Data,10.1007/978-981-16-0401-0_7
+W4200341783,1,2021,"Risk factors associated with the coexistence of stunting, underweight, and wasting in children under 5 from 31 sub-Saharan African countries",10.1136/bmjopen-2021-052267
+W4311021432,1,2022,Determinants of undernutrition among young children in Ethiopia,10.1038/s41598-022-25160-y
+W4321787370,1,2023,"Factors associated with wasting and stunting among children aged 06–59 months in South Ari District, Southern Ethiopia: a community-based cross-sectional study",10.1186/s40795-023-00683-3
+W4390062404,1,2023,The application of machine learning approaches to determine the predictors of anemia among under five children in Ethiopia,10.1038/s41598-023-50128-x
+W4391440682,1,2024,Assessing risk factors for malnutrition among women in Bangladesh and forecasting malnutrition using machine learning approaches,10.1186/s40795-023-00808-8
+W4399204392,1,2024,Machine learning prediction of nutritional status among pregnant women in Bangladesh: Evidence from Bangladesh demographic and health survey 2017–18,10.1371/journal.pone.0304389
+W4399526160,1,2024,Employing advanced supervised machine learning approaches for predicting micronutrient intake status among children aged 6–23 months in Ethiopia,10.3389/fnut.2024.1397399
+W4399950926,1,2024,Newborn Weight Prediction And Interpretation Utilizing Explainable Machine Learning,10.1109/icaeee62219.2024.10561798
+W4400461700,1,2024,Factors of acute respiratory infection among under-five children across sub-Saharan African countries using machine learning approaches,10.1038/s41598-024-65620-1
+W4400912141,1,2024,PREDICTING UNDERNUTRITION RISK FACTORS USING MACHINE LEARNING TECHNIQUES IN NIGERIAN UNDER FIVE CHILDREN,10.47760/ijcsmc.2024.v13i07.006
+W4404391538,1,2024,"Multistate Markov chain modeling for child undernutrition transitions in Ethiopia: a longitudinal data analysis, 2002–2016",10.1186/s12874-024-02399-9
+W4405195783,1,2024,Random Forest Algorithm for Toddler Nutritional Status Classification Website,10.30871/jaic.v8i2.8463
+W4405345978,1,2024,Dynamic Bayesian network modeling for longitudinal data on child undernutrition in Ethiopia (2002–2016),10.3389/fpubh.2024.1399094
+W4406658538,1,2024,Early-Stage Diabetes Risk Prediction Utilizing Machine Learning with Explainable AI from Polynomial and Binning Feature Generation,10.1109/icict64387.2024.10839710
+W4407070137,1,2025,Explainability enhanced liver disease diagnosis technique using tree selection and stacking ensemble-based random forest model,10.1016/j.infoh.2025.01.001
+W4409289336,1,2025,An Ensemble Approach for Artificial Neural Network-Based Liver Disease Identification from Optimal Features through Hybrid Modeling Integrated with Advanced Explainable AI,10.47852/bonviewmedin52024744
+W4414270980,1,2025,Hepatitis C Detection from Blood Donor Data Using Hybrid Deep Feature Synthesis and Interpretable Machine Learning,10.1109/ncim65934.2025.11160156
+W4414605161,1,2025,An Explainable Ensemble Learning Framework with Feature Optimization for Accurate Maternal Health Risk Prediction,10.1109/qpain66474.2025.11172243
+W7039346084,1,,,
+W7118130448,1,2026,"Dynamic copula Bayesian network predictive model for assessing the impact of initiative programs on child undernutrition in Ethiopia, 2009–2016",10.1186/s12889-025-25928-7
+W7118181643,1,2026,Explainable Machine Learning for Multiclass Classification of Concurrent Child Undernutrition in Ethiopia,10.4108/eetismla.11185
+W1550840754,1,1983,Diarrhea and Nutrient Requirements,10.1007/978-1-4615-9284-6_16
+W1831050183,1,2008,Building Predictive Models in R Using the caret Package,10.18637/jss.v028.i05
+W1997513857,1,2013,Defining Pediatric Malnutrition: A Paradigm Shift Toward Etiology‐Related Definitions,10.1177/0148607113479972
+W2012313852,1,2001,DIARRHEA AND MALABSORPTION IN THE ELDERLY,10.1016/s0889-8553(05)70189-8
+W2096984628,1,2014,"Determinants of Severe Acute Malnutrition among Under Five Children in Shashogo Woreda, Southern Ethiopia: A Community Based Matched Case Control Study",10.4172/2155-9600.1000300
+W2121072026,1,2012,Nutritional consequences of chronic diarrhoea,10.1016/j.bpg.2012.11.003
+W2121253563,1,2015,"An investigation on factors associated with malnutrition among underfive children in Nakaseke and Nakasongola districts, Uganda",10.1186/s12887-015-0448-y
+W2154369295,1,2015,Predictors of the risk of malnutrition among children under the age of 5 years in Somalia,10.1017/s1368980015001913
+W2295992765,1,2016,Assessing comorbidity and correlates of wasting and stunting among children in Somalia using cross-sectional household surveys: 2007 to 2010,10.1136/bmjopen-2015-009854
+W2315153749,1,2014,"Assessment of Factors Associated with Malnutrition among Under Five Years Age Children at Machakel Woreda, Northwest Ethiopia: A Case Control Study",10.4172/2155-9600.1000256
+W2496812631,1,2012,Approach to the Patient with Diarrhea and Malabsorption,10.1016/b978-1-4377-1604-7.00142-1
+W2610786384,1,2017,Child wasting is a severe public health problem in the predominantly rural population of Ethiopia: A community based cross–sectional study,10.1186/s13690-017-0194-8
+W2617523349,1,2017,"Determinants for Acute Malnutrition among Under-Five Children at Public Health Facilities in Gedeo Zone, Ethiopia: A Case-Control Study",10.4172/2161-0665.1000317
+W2754934236,1,2017,Severe childhood malnutrition,10.1038/nrdp.2017.67
+W2910355480,1,2019,Evaluation of Sampling and Cross-Validation Tuning Strategies for Regional-Scale Machine Learning Classification,10.3390/rs11020185
+W3012322587,1,2020,Regarding: Shung et al: Validation of a Machine Learning Model That Outperforms Clinical Risk Scoring Systems for Upper Gastrointestinal Bleeding,10.1053/j.gastro.2020.01.055
+W3081515430,1,2020,"Prevalence of Acute Malnutrition and Associated Factors Among Under-Five Children in Gursum District, Somali Region, Ethiopia",10.11648/j.sjph.20200804.15
+W3086270910,1,2020,Poverty Trend and Infant Malnutrition in Rwanda,10.29252/nfsr.7.3.25
+W3093687995,1,2020,Breastfeeding and Infections in Early Childhood: A Cohort Study,10.1542/peds.2019-1892
+W3095010054,1,2020,Machine learning approach for predicting under-five mortality determinants in Ethiopia: evidence from the 2016 Ethiopian Demographic and Health Survey,10.1186/s41118-020-00106-2
+W3100395941,1,2020,Association between birth interval and wasting in children under 5 years of age in Ethiopia: a systematic review and meta-analysis protocol,10.1136/bmjopen-2020-037976
+W3133930821,1,2021,Health information source use and trust among a vulnerable rural disparities population,10.1111/jrh.12561
+W3135348396,1,2021,"Childhood Malnutrition and the Association with Diarrhea, Water supply, Sanitation, and Hygiene Practices in Kersa and Omo Nada Districts of Jimma Zone, Ethiopia",10.1177/1178630221999635
+W3138223366,1,2021,"Prevalence and determinants of concurrent wasting and stunting and other indicators of malnutrition among children 6–59 months old in Kersa, Ethiopia",10.1111/mcn.13172
+W3157693472,1,2021,"Assessment of Prevalence and Factors Associated with Malnutrition Among Under-Five Children in Debre Berhan Town, Ethiopia",10.2147/ijgm.s307026
+W3161932837,1,2021,"Effect of inappropriate complementary feeding practices on the nutritional status of children aged 6-24 months in urban Moshi, Northern Tanzania: Cohort study",10.1371/journal.pone.0250562
+W3178301638,1,2021,Spatial Variations and Determinants of Acute Malnutrition Among Under-Five Children in Ethiopia: Evidence from 2019 Ethiopian Demographic Health Survey,10.5334/aogh.3500
+W3200917837,1,2021,A Survey on Data Cleaning Methods for Improved Machine Learning Model Performance,10.48550/arxiv.2109.07127
+W4206351168,1,2021,"Determinants of severe acute malnutrition among children aged 6–59 months in the pastoral community of Liban District, Guji Zone, Oromia Regional State, Southeastern Ethiopia: a case–control study",10.1017/jns.2021.98
+W4214938658,1,2022,Pediatric Nutrition in Practice,10.1159/isbn.978-3-318-06296-0
+W4220964016,1,2022,Determinants of severe acute malnutrition among children aged 6–36 months in Kalafo district (riverine context) of Ethiopia,10.1038/s41598-022-09184-y
+W4224994475,1,2022,"The Burden of Undernutrition and Its Associated Factors Among Children Below 5 Years of Age in Bambao Region, Comoros",10.3389/fnut.2022.885002
+W4241955795,1,2015,"Determinants of acute malnutrition among children aged 6–59 months in Public Hospitals, Oromia region, West Ethiopia: a case–control study",10.1186/s40795-015-0031-9
+W4280644393,1,2022,Is maternal autonomy associated with child nutritional status? Evidence from a cross-sectional study in India,10.1371/journal.pone.0268126
+W4281258035,1,2022,"Determinants of severe acute malnutrition among children aged 6—23 months in bahir dar city public hospitals, Northwest Ethiopia, 2020: a case control study",10.1186/s12887-022-03327-w
+W4282960814,1,2022,Experiences of young Australian mothers with infant feeding,10.1186/s12884-022-04796-8
+W4293545989,1,2022,Access to health services and health inequalities in remote and rural areas,10.3126/jmcjms.v10i2.47868
+W4294983363,1,2022,High Per Parameter: A Large-Scale Study of Hyperparameter Tuning for Machine Learning Algorithms,10.3390/a15090315
+W4298008149,1,2022,Severe acute malnutrition and associated factors among children under-five years: A community based-cross sectional study in Ethiopia,10.1016/j.heliyon.2022.e10791
+W4312445102,1,2022,A Machine Learning Technique for Rice Blast Disease Severity Prediction Using K-Means SMOTE Class Balancing,10.4018/ijrcm.315304
+W4313465576,1,2022,"Acute malnutrition and its contributing factors among children under-five years in rural kebeles of Shashemene Oromia, Ethiopia",10.3389/fnut.2022.1053928
+W4320920901,1,2023,Machine Learning Models Using SHapley Additive exPlanation for Fire Risk Assessment Mode and Effects Analysis of Stadiums,10.3390/s23042151
+W4327857425,1,2023,"Prevalence and multi-level factors associated with acute malnutrition among children aged 6–59 months from war affected communities of Tigray, Northern Ethiopia, 2021: a cross-sectional study",10.1186/s13031-023-00508-x
+W4367315129,1,2023,Spatial distribution and associated factors of severe malnutrition among under-five children in Ethiopia: further analysis of 2019 mini EDHS,10.1186/s12889-023-15639-2
+W4387213236,1,2023,"Determinants of acute malnutrition among 6–59 months old children in public hospitals in Gambella town, Southwest Ethiopia: unmatched case-control study",10.3389/fnut.2023.1212504
+W4387940645,1,2023,"Prevalence of Acute Malnutrition and Associated Factors among Children aged 6–59 months in South Wollo Zone, East Amhara, Northeast Ethiopia: a Community-based cross-sectional study",10.1136/bmjopen-2022-062582
+W4389269471,1,2023,Women’s autonomy in healthcare decision making: a systematic review,10.1186/s12905-023-02792-4
+W4392902264,1,2024,"A machine learning approach for diagnostic and prognostic predictions, key risk factors and interactions",10.1007/s10742-024-00324-7
+W4392931831,1,2024,Association between short birth spacing and child malnutrition in Bangladesh: a propensity score matching approach,10.1136/bmjpo-2023-002240
+W4393182100,1,2024,Feature selection strategies: a comparative analysis of SHAP-value and importance-based methods,10.1186/s40537-024-00905-w
+W4393191489,1,2024,Effects of short birth interval on child malnutrition in the Asia‐Pacific region: Evidence from a systematic review and meta‐analysis,10.1111/mcn.13643
+W4394626880,1,2024,"Prevalence and associated factors of malnutrition among under-five children living in slum areas of Bahir Dar Town, Ethiopia",10.11604/pamj.2024.47.176.33439
+W4396620372,1,2024,"Determinants of severe acute malnutrition among children less than five years visiting health centers in Leqa Dulacha District, East Wallaga Zone, Oromia Region, Ethiopia: A case control study",10.1002/hsr2.1939
+W4396977748,1,2024,Individual and community level determinants of delayed antenatal care initiation in Ethiopia: A multilevel analysis of the 2019 Ethiopian Mini Demographic Health Survey,10.1371/journal.pone.0300750
+W4397029759,1,2024,Spatial variation of zero fruits/vegetables consumption and associated factors among children aged 6–23 months in Ethiopia: geographical weighted regression analysis,10.3389/fnut.2024.1374845
+W4401622338,1,2024,Determinants of severe acute malnutrition among under-five children in Ethiopia: analysis using data from the 2016 Ethiopia Demographic and Health Survey,10.3389/fnut.2024.1403591
+W4403140655,1,2024,Comparing AI/ML approaches and classical regression for predictive modeling using large population health databases: Applications to COVID-19 case prediction,10.1016/j.gloepi.2024.100168
+W4404118342,1,2024,Hyperparameter Tuning Decision Tree and Recursive Feature Elimination Technique for Improved Chronic Kidney Disease Classification,10.15294/sji.v11i3.12990
+W4404154719,1,2024,"Investigating a severe acute malnutrition outbreak in Dubti District, Awsiresu Zone, Afar Region, Northeast Ethiopia (2022)",10.3389/fpubh.2024.1475104
+W4410406004,1,2025,Comparison of methods for tuning machine learning model hyper-parameters: with application to predicting high-need high-cost health care users,10.1186/s12874-025-02561-x
+W4413900097,1,2025,"Prevalence and factors associated with acute malnutrition among children aged 6–59 months in West Wollega, Oromia, Ethiopia, 2024",10.1186/s41043-025-00928-w
+W4416679389,1,2025,Machine learning vs. traditional logistic regression: predictive performance and risk factor identification for child nutritional outcome in Pakistan,10.1186/s12889-025-25621-9
+W2168745915,1,1965,An Analysis of Variance Test for Normality (Complete Samples),10.1093/biomet/52.3-4.591
+W3179950556,1,2023,"Hyperparameter optimization: Foundations, algorithms, best practices, and open challenges",10.1002/widm.1484
+W4306407818,1,2022,Monte Carlo cross-validation for a study with binary outcome and limited sample size,10.1186/s12911-022-02016-z
+W4321598399,1,2023,Standard vs. Nutrient-Enriched Cow’s Milk and Its Impacts on Child Growth: A Systematic Review and Meta-Analysis,10.3390/nu15051124
+W4375859133,1,2023,Evaluation of stacked ensemble model performance to predict clinical outcomes: A COVID-19 study,10.1016/j.ijmedinf.2023.105090
+W4396667414,1,2024,Stunting and its association with education and cognitive outcomes in adulthood: A longitudinal study in Indonesia,10.1371/journal.pone.0295380
+W4399203492,1,2024,An ensemble classification method based on machine learning models for malicious Uniform Resource Locators (URL),10.1371/journal.pone.0302196
+W4399677660,1,2024,"Hyperparameter optimization: Classics, acceleration, online, multi-objective, and tools",10.3934/mbe.2024275
+W4401488582,1,2024,Metaheuristic-based ensemble learning: an extensive review of methods and applications,10.1007/s00521-024-10203-4
+W4404914928,1,2024,A Genetic algorithm aided hyper parameter optimization based ensemble model for respiratory disease prediction with Explainable AI,10.1371/journal.pone.0308015
+W4404959087,1,2024,The Use of Machine Learning Models with Optuna in Disease Prediction,10.3390/electronics13234775
+W4406933079,1,2025,An Optimized Weighted-Voting-Based Ensemble Learning Approach for Fake News Classification,10.3390/math13030449
+W4408082665,1,2025,Soft voting ensemble model to improve Parkinson’s disease prediction with SMOTE,10.26555/ijain.v11i1.1627
+W4410061945,1,2025,Soft voting ensemble classifier for liquefaction prediction based on SPT data,10.1007/s10462-025-11230-w
+W1603288131,1,2015,Influence of Demographic and Health Survey Point Displacements on Raster-Based Analyses,10.1007/s40980-015-0013-1
+W2019129161,1,2014,Hyperresolution information and hyperresolution ignorance in modelling the hydrology of the land surface,10.1007/s11430-014-5003-4
+W2029660080,1,2007,New refinements and validation of the MODIS Land-Surface Temperature/Emissivity products,10.1016/j.rse.2006.06.026
+W2074614819,1,2008,Influences of the Indian Ocean dipole on the Asian summer monsoon in the following year,10.1002/joc.1678
+W2261645655,1,2015,The climate hazards infrared precipitation with stations—a new environmental record for monitoring extremes,10.1038/sdata.2015.66
+W2913323966,1,2019,Deep learning and process understanding for data-driven Earth system science,10.1038/s41586-019-0912-1
+W2947363587,1,2019,An overview of GeoAI applications in health and healthcare,10.1186/s12942-019-0171-2
+W2965189723,1,2019,"Hunger, nutrition, and precipitation: evidence from Ghana and Bangladesh",10.1007/s11111-019-00323-8
+W3011716490,1,2020,Forecasting severe grape downy mildew attacks using machine learning,10.1371/journal.pone.0230254
+W3089953404,1,2020,Climate change impacts and adaptations on health of Internally Displaced People (IDP): An exploratory study on coastal areas of Bangladesh,10.1016/j.heliyon.2020.e05018
+W3135535939,1,2021,Climate change and child health: a scoping review and an expanded conceptual framework,10.1016/s2542-5196(20)30274-6
+W3143479390,1,2021,Modelling spatial processes in quantitative human geography,10.1080/19475683.2021.1903996
+W3205971907,1,2021,Uncertainty in geospatial health: challenges and opportunities ahead,10.1016/j.annepidem.2021.10.002
+W4200044265,1,2021,Climate Risk Country Profile,10.1596/36379
+W4200421873,1,2021,"Climate change adaptation in Bangladesh: Current practices, challenges and the way forward",10.1016/j.joclim.2021.100108
+W4385817052,1,2023,"Exploring barriers to accessing healthcare services for older indigenous people in the Chittagong Hill Tract, Bangladesh",10.3934/publichealth.2023047
+W4386633822,1,2023,Global urban high-resolution land-use mapping: From benchmarks to multi-megacity applications,10.1016/j.rse.2023.113758
+W4396605309,1,2024,Livelihood vulnerability of coastal communities in context of the climate change: A index-based assessment,10.1016/j.wds.2024.100152
+W4400496764,1,2024,Climate dynamics and the effect of topography on snow cover variation in the Indus-Ganges-Brahmaputra river basins,10.1016/j.atmosres.2024.107571
+W4404644735,1,2024,Climate change impact on health in Bangladesh,10.1016/b978-0-443-29240-8.00022-5
+W4409923396,1,2025,The state of climate change adaptation research in Bangladesh: a systematic literature review,10.1007/s11027-025-10219-8
+W4410300728,1,2025,"AI and Geospatial Technologies for Climate Change Mitigation: Opportunities, Challenges, and Pathways to Sustainability",10.1016/j.procs.2025.04.089
+W4412385503,1,2025,Uncertainty in Determining Impacts of Climate Change on Human Health,10.1007/978-3-031-85542-9_13
+W4413777224,1,2025,Impact of Heat on Birth Outcomes and Child Nutrition: Study Protocol using the CIDACS Birth Cohort,10.12688/wellcomeopenres.23909.2
+W4415642320,1,2025,Climate Change and Impacts on Human Health: An Experience of Coastal Region People in Bangladesh,10.1002/cli2.70022
+W4415717756,1,2025,Nutritional status and determinants of malnutrition among under-five children in a specialized hospital in Bangladesh during the COVID-19 pandemic,10.1016/j.nutos.2025.10.008
+W4417288610,1,2025,Availability and accessibility of Earth observation data,10.1016/b978-0-443-30204-6.00002-4
+W4417508699,1,2025,Does humidity matter? Prenatal heat and child health in South Asia,10.1126/sciadv.adx3010
+W1680392829,1,1995,A Study of Cross-Validation and Bootstrap for Accuracy Estimation and Model Selection,10.5281/zenodo.19712698
+W2071937436,1,2007,Developmental potential in the first 5 years for children in developing countries,10.1016/s0140-6736(07)60032-4
+W2152844620,1,2015,4.1 The WHO Child Growth Standards,10.1159/000360352
+W2282821441,1,2016,"""Why Should I Trust You?"": Explaining the Predictions of Any Classifier",10.1145/2939672.2939778
+W2898227265,1,2018,CatBoost: gradient boosting with categorical features support,10.48550/arxiv.1810.11363
+W2953079191,1,2019,"Ensemble of optimal trees, random forest and random projection ensemble classification",10.1007/s11634-019-00364-9
+W3107374123,1,2020,"Spatial distribution and associated factors of underweight in Ethiopia: An analysis of Ethiopian demographic and health survey, 2016",10.1371/journal.pone.0242744
+W4383619745,1,2023,A Review of Evaluation Metrics in Machine Learning Algorithms,10.1007/978-3-031-35314-7_2
+W4386195058,1,2023,"The State of the World's Children 2023: For Every Child, Vaccination",10.18356/9789210027557
+W4391984837,1,2024,A Machine Learning Approach for Predicting Stunting in Under Five Children: The Case of Pakistan Demographic and Health Survey,10.21203/rs.3.rs-2907309/v1
+W4405253579,1,2024,Risk factor identification and classification of malnutrition among under-five children in Bangladesh: Machine learning and statistical approach,10.48550/arxiv.2412.05813
+W6907583348,1,,,
+W3154678429,1,2021,Parental considerations during complementary feeding in higher income countries: a systematic review of qualitative evidence,10.1017/s1368980021001749
+W3197705117,1,2021,Benefits and Risks of Iron Interventions in Infants in Rural Bangladesh,10.1056/nejmoa2034187
+W4205452629,1,2022,Association of Dietary Diversity With Growth Outcomes in Infants and Children Aged Under 5 Years: A Systematic Review,10.1016/j.jneb.2021.08.016
+W4210994439,1,2021,"Effects of vitamin and mineral supplementation during pregnancy on maternal, birth, child health and development outcomes in low- and middle-income countries: A systematic review",10.1002/cl2.1127
+W4282981774,1,2022,"Risk of Chronic Disease after an Episode of Marasmus, Kwashiorkor or Mixed–Type Severe Acute Malnutrition in the Democratic Republic of Congo: The Lwiro Follow-Up Study",10.3390/nu14122465
+W4296809782,1,2022,Evaluation of School Children Nutritional Status in Ecuador Using Nutrimetry: A Proposal of an Education Protocol to Address the Determinants of Malnutrition,10.3390/nu14183686
+W4307360397,1,2022,The Association between Iron and Folic Acid Supplementation and Malaria Prophylaxis and Linear Growth among Children and Neonatal Mortality in Sub-Saharan Africa—A Pooled Analysis,10.3390/nu14214496
+W4307551520,1,2022,A Randomized Pilot Trial of Micronutrient Supplementation for Under-5 Children in an Urban Low-Cost Flat Community in Malaysia: A Framework for Community-Based Research Integration,10.3390/ijerph192113878
+W4311784504,1,2022,Identifying Predictors for Minimum Dietary Diversity and Minimum Meal Frequency in Children Aged 6–23 Months in Uganda,10.3390/nu14245208
+W4324020339,1,2023,Ultra-processed foods in a rural Ecuadorian community: associations with child anthropometry and bone maturation,10.1017/s0007114523000624
+W4381951392,1,2023,Temporal Dietary Diversity Patterns Are Associated with Linear Growth but Not Ponderal Growth in Young Children in Rural Vietnam,10.1016/j.tjnut.2023.06.030
+W4389379762,1,2023,Factors associated with stunting among children aged below 60 months from rural Malawi: a matched case-control study,10.18697/ajfand.125.23685
+W4392646093,1,2024,"Determinants of Undernutrition among Children Admitted to a Pediatric Hospital in Port Sudan, Sudan",10.3390/nu16060787
+W4399682278,1,2024,"Household food and water insecurity and its association with diarrhoea, respiratory illness, and stunting in Ecuadorian children under 5 years",10.1111/mcn.13683
+W4400548792,1,2024,The role of national nutrition programs on stunting reduction in Rwanda using machine learning classifiers: a retrospective study,10.1186/s40795-024-00903-4
+W4401640143,1,2024,Analysis of Determinants of Stunting and Identifications of Stunting Risk Profiles Among Under 2-Year-Old Children in Ethiopia. A Latent Class Analysis,10.1177/23333928241271921
+W4402175922,1,2024,A predictive model for stunting among children under the age of three,10.3389/fped.2024.1441714
+W4403845965,1,2024,Practical guide to SHAP analysis: Explaining supervised machine learning model predictions in drug development,10.1111/cts.70056
+W4404937206,1,2024,Dietary diversity and development among early childhood children in rural China,10.3389/fpubh.2024.1485548
+W4406793702,1,2025,Prediction of stunting and its socioeconomic determinants among adolescent girls in Ethiopia using machine learning algorithms,10.1371/journal.pone.0316452
+W4410703466,1,2025,A multilevel analysis of factors associated with stunting among children under five years in Lesotho: a study of the lesotho multiple cluster indicator survey 2018,10.1186/s41043-025-00901-7
+W4411469780,1,2025,"Interventional impact of liposomal iron on iron-deficient children developmental outcome: randomized, double-blind, placebo-controlled trial",10.1038/s41390-025-04204-9
+W4414059180,1,2025,Artificial intelligence in nutrition science: Balancing innovation and ethical responsibility,10.1177/02601060251375834
+W4414492172,1,2025,Tackling Global Malnutrition and Hunger in the Final Push Toward the 2030 Agenda,10.3390/nu17193059
+W4414552891,1,2025,Determinants of sub-optimal complementary feeding practices among caregivers of children aged 6–23 months in low-and middle-income countries: scoping review,10.3389/fpubh.2025.1655685
+W4415569381,1,2025,The Importance of Socioeconomic Factors Associated with Maternal Nutrition Knowledge and Undernutrition Among Children Under Five,10.3390/nu17213355
+W4416569570,1,2025,The Relationship between Stunting and Body Resistance to Infection in Children: A Literature Review,10.33005/jdiversemedres.v2i3.93
+W7014922270,1,,,
+W7126662311,1,2025,Modelos de machine learning para la detección temprana de deficiencias nutricionales en la infancia,
+W7154498399,1,2026,Does Functionality Appreciation Mediate the Relationship Between Breastfeeding Attitudes and Breastfeeding Intentions?,10.3390/nu18081248
+W7221801747,1,2025,Toddler Development in the Context of Malnutrition: A Systematic Literature Review,10.55606/ijhs.v5i1.4841
+W1872737529,1,2013,The relationship between foot posture and lower limb kinematics during walking: A systematic review,10.1016/j.gaitpost.2013.01.010
+W2000515886,1,2012,Prevalence of spine deformity among 7-11 year old children,10.5937/mckg46-1712
+W2005195902,1,2011,The prevalence and impact of scoliosis in Pompe disease: Lessons learned from the Pompe Registry,10.1016/j.ymgme.2011.08.011
+W2028285880,1,2006,Scoliosis and the respiratory system,10.1016/j.prrv.2006.04.009
+W2086243529,1,2013,"Association between body mass index, body height, and the prevalence of spinal deformities",10.1016/j.spinee.2013.09.034
+W2098886804,1,2009,Quality of life of patients with adolescent idiopathic scoliosis undergoing conservative treatment,10.1186/1748-7161-4-s2-o69
+W2120894088,1,2014,A health economic evaluation of screening and treatment in patients with adolescent idiopathic scoliosis,10.1186/s13013-014-0021-8
+W2332580171,1,2014,Prevalence of Scoliosis Among Primary and Middle School Students in Mainland China: A Systematic Review and Meta-analysis,10.1097/brs.0000000000000664
+W2505660380,1,2016,Scoliosis epidemiology is not similar all over the world: a study from a scoliosis school screening on Chongming Island (China),10.1186/s12891-016-1140-6
+W2560123953,1,2016,Morphological and Functional Changes in Schoolchildren with Bad Posture,10.5005/jp-journals-10053-0026
+W2790910058,1,2018,Children’s and parents’ perspectives of health-related quality of life in newly diagnosed adolescent idiopathic scoliosis,10.1016/j.jor.2018.02.003
+W2806686670,1,2018,Does School Screening Affect Scoliosis Curve Magnitude at Presentation to a Pediatric Orthopedic Clinic?,10.1016/j.jspd.2017.12.007
+W2921311623,1,2019,Health-related quality of life in children and adolescent with different types of scoliosis: A cross-sectional study,10.1097/jcma.0000000000000020
+W2924255077,1,2019,PREVALENCE OF SCOLIOSIS IN ELEMENTARY SCHOOL STUDENTS AGED 8-11 YEARS,10.22190/fupes181205053h
+W2946418776,1,2019,Epidemiology of spinal deformities among secondary school children in Rwanda.,
+W3039232647,1,2020,Interpretability of machine learning‐based prediction models in healthcare,10.1002/widm.1379
+W3120047874,1,2021,Flat foot and spinal degeneration: Evidence from nationwide population-based cohort study,10.1016/j.jfma.2020.12.019
+W4213437915,1,2013,Public health and biomedical aspects of scoliosis among school population at the age of 7-14 in the Republic of Macedonia,10.5937/medist1301057a
+W4224879985,1,2022,"The Hereditary Nature of Adolescent Spinal Deformities: A Study of Over 600,000 Adolescents",10.1097/brs.0000000000004355
+W4226062262,1,2022,Sagittal imbalance of the spine is associated with poor sitting posture among primary and secondary school students in China: a cross-sectional study,10.1186/s12891-022-05021-5
+W4312100077,1,2022,Relation of Flatfoot Severity with Flexibility and Isometric Strength of the Foot and Trunk Extensors in Children,10.3390/children10010019
+W4362691901,1,2023,Development and validation of machine learning-based models for prediction of adolescent idiopathic scoliosis: A retrospective study,10.1097/md.0000000000033441
+W4392600583,1,2024,Prevalence of Scoliosis in Children and Adolescents with Cystic Fibrosis,10.3390/children11030321
+W4394580701,1,2024,The Association of Sagittal Spinal Posture among Elementary School Pupils with Sex and Grade,10.3390/children11040446
+W4400929299,1,2024,Prevalence of scoliosis in children and adolescents: a systematic review and meta-analysis,10.3389/fped.2024.1399049
+W4401430544,1,2024,The application of machine learning methods for predicting the progression of adolescent idiopathic scoliosis: a systematic review,10.1186/s12938-024-01272-6
+W4406307805,1,2025,The Comparison of Classical Statistical and Machine Learning Methods in Prediction of Thrombosis in Patients with Acute Myeloid Leukemia,10.3390/bioengineering12010063
+W4406906970,1,2025,"Machine Learning in Pediatric Healthcare: Current Trends, Challenges, and Future Directions",10.3390/jcm14030807
+W4407405317,1,2025,"Genome-wide profiling of circulating microRNAs in adolescent idiopathic scoliosis and their relation to spinal deformity severity, and disease pathophysiology",10.1038/s41598-025-88985-3
+W4409149001,1,2025,Development and validation of a machine learning model for early detection of adolescent idiopathic scoliosis using census data,10.1016/j.jrras.2025.101483
+W4410597972,1,2025,Artificial Intelligence in Pediatric Orthopedics: A Comprehensive Review,10.3390/medicina61060954
+W4415174321,1,2025,"Postural deficiencies prevalence and correlation with foot conditions, body composition, and coordination, in Romanian preadolescents children: descriptive observational study",10.3389/fped.2025.1621792
+W4415618314,1,2025,Global prevalence and associated risk factors of scoliosis in children and adolescents: a systematic review and meta-analysis,10.1186/s12889-025-24905-4
+W6991006719,1,,,
+W1124664932,1,1990,Towards a national nutrition policy: guidelines for countries of the Eastern Mediterranean Region.,
+W2166147966,1,2013,The W orld H ealth O rganization's global target for reducing childhood stunting by 2025: rationale and proposed actions,10.1111/mcn.12075
+W2604975863,1,2017,Exploration of machine learning techniques in predicting multiple sclerosis disease course,10.1371/journal.pone.0174866
+W2738681903,1,2017,Predicting diabetes mellitus using SMOTE and ensemble machine learning approach: The Henry Ford ExercIse Testing (FIT) project,10.1371/journal.pone.0179805
+W2953383812,1,2019,A Realist Perspective on AI-era Public Management*,10.1145/3325112.3325261
+W3087103930,1,2020,On the Importance of Train–Test Split Ratio of Datasets in Automatic Landslide Detection by Supervised Classification,10.3390/rs12183054
+W3121206340,1,2021,Dinamika Komposisi Penduduk: Dampak Potensial Pandemi Covid-19 terhadap Demografi di Indonesia,10.22146/jp.63351
+W3135028703,1,2021,"Machine Learning: Algorithms, Real-World Applications and Research Directions",10.1007/s42979-021-00592-x
+W4221115039,1,2022,Stunting Classification in Children's Measurement Data Using Machine Learning Models,10.37899/journallamultiapp.v3i2.614
+W4304694200,1,2022,AI adoption and diffusion in public administration: A systematic literature review and future research agenda,10.1016/j.giq.2022.101774
+W4307377740,1,2022,Can the Target of 40% Stunting Reduction by 2024 Be Reached?,10.18502/ijph.v51i10.11002
+W4307493249,1,2022,Understanding basic principles of Artificial Intelligence: a practical guide for intensivists.,10.23750/abm.v93i5.13626
+W4309601441,1,2022,"Predicting Malnutrition Status of Under-Five Children in Dhamar Governorate, Yemen Using Data Mining Techniques",10.9734/ajrcos/2022/v14i4296
+W4387902283,1,2023,Machine learning algorithms for prediction of double burden of malnutrition among Tunisian adults,10.1093/eurpub/ckad160.1286
+W4389003030,1,2023,Artificial Intelligence for Diagnosing Child Stunting: A Systematic Literature Review,10.33168/jsms.2023.0635
+W4396772698,1,2024,Unveiling the Influence of AI Predictive Analytics on Patient Outcomes: A Comprehensive Narrative Review,10.7759/cureus.59954
+W4400618090,1,2024,Machine learning techniques in bankruptcy prediction: A systematic literature review,10.1016/j.eswa.2024.124761
+W4410468716,1,2024,"COMPARISON OF RANDOM FOREST, K-NEAREST NEIGHBOR, DECISION TREE, AND XGBOOST ALGORITHMS FOR DETECTING STUNTING IN TODDLERS",10.52436/1.jutif.2024.5.6.2629
+W4413929620,1,2025,"Performance Comparison of Random Forest, SVM, and XGBoost Algorithms with SMOTE for Stunting Prediction",10.30871/jaic.v9i4.9701
+W2999309192,1,2020,The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation,10.1186/s12864-019-6413-7
+W3007453563,1,2020,A tutorial on calibration measurements and calibration models for clinical prediction models,10.1093/jamia/ocz228
+W4307965112,1,2022,Cleaning of anthropometric data from PCORnet electronic health records using automated algorithms,10.1093/jamiaopen/ooac089
+W4313555233,1,2023,A theoretical distribution analysis of synthetic minority oversampling technique (SMOTE) for imbalanced learning,10.1007/s10994-022-06296-4
+W4361225827,1,2023,Inflammation: the driver of poor outcomes among children with severe acute malnutrition?,10.1093/nutrit/nuad030
+W4392262176,1,2024,Enhancing Prediction Accuracy in an Imbalanced Dataset of Dengue Infection Cases Using a Two-layer Ensemble Outlier Detection and Feature Selection,10.22266/ijies2024.0430.44
+W4392356648,1,2024,Cost-sensitive learning for imbalanced medical data: a review,10.1007/s10462-023-10652-8
+W4392612957,1,2024,Understanding decision curve analysis in clinical prediction model research,10.1093/postmj/qgae027
+W4394857110,1,2024,TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods,10.1136/bmj-2023-078378
+W4404797146,1,2024,A hybridization of XGBoost machine learning model by Optuna hyperparameter tuning suite for cardiovascular disease classification with significant effect of outliers and heterogeneous training datasets,10.1016/j.ijcard.2024.132757
+W4406076717,1,2025,Addressing Imbalance in Health Datasets: A New Method NR-Clustering SMOTE and Distance Metric Modification,10.32604/cmc.2024.060837
+W4406933890,1,2025,A Survey of Methods for Addressing Imbalance Data Problems in Agriculture Applications,10.3390/rs17030454
+W4409181419,1,2025,Cost-sensitive classification with cost uncertainty: do we need surrogate losses?,10.1007/s10994-024-06634-8
+W3177240742,1,2021,Machine learning based classification of EEG signal for detection of child epileptic seizure without snipping,10.1007/s10772-021-09855-7
+W4385763840,1,2023,NutriAI: AI-Powered Child Malnutrition Assessment in Low-Resource Environments,10.24963/ijcai.2023/708
+W4391482967,1,2024,Artificial intelligence for the practical assessment of nutritional status in emergencies,10.1111/exsy.13550
+W4402780379,1,2024,Investigating Spatial Effects through Machine Learning and Leveraging Explainable AI for Child Malnutrition in Pakistan,10.3390/ijgi13090330
+W4405119876,1,2024,Using Machine Learning to Fight Child Acute Malnutrition and Predict Weight Gain During Outpatient Treatment with a Simplified Combined Protocol,10.3390/nu16234213
+W4409660509,1,2024,GDVM: A Deep Learning Assisted Fetal Health Prediction System Using Gradient Distance Vector Model,10.1109/icetems64039.2024.10965032
+W4409763403,1,2025,Experimental Analysis of Malarial Parasites Infection by using Deep Learning based on Medical Image Processing Logic,10.1109/icicacs65178.2025.10967798
+W4410007351,1,2025,Nutraceuticals for Gut–Brain Axis Health: A Novel Approach to Combat Malnutrition and Future Personalised Nutraceutical Interventions,10.3390/nu17091551
+W4412405241,1,2025,NutriVision: Early Detection of Malnutrition Using Advanced Deep Learning,10.1109/icetecc65365.2025.11070276
+W4412725251,1,2025,Early Childhood Anemia in Ghana: Prevalence and Predictors Using Machine Learning Techniques,10.3390/children12070924
+W139336620,1,2012,Delayed Puberty,10.1056/nejmcp1109290
+W167016754,1,2001,The foundations of cost-sensitive learning,
+W1581921613,1,1993,Abdominal fat deposition in 11-year-old children.,
+W1792110071,1,2012,"Extended international ( IOTF ) body mass index cut‐offs for thinness, overweight and obesity",10.1111/j.2047-6310.2012.00064.x
+W1875061881,1,2007,"Bias in random forest variable importance measures: Illustrations, sources and a solution",10.1186/1471-2105-8-25
+W1901632217,1,2000,Growth and pubertal development in children and adolescents: effects of diet and physical activity,10.1093/ajcn/72.2.521s
+W1916003715,1,1999,Relation of circumferences and skinfold thicknesses to lipid and insulin concentrations in children and adolescents: the Bogalusa Heart Study,10.1093/ajcn/69.2.308
+W1966782702,1,2008,Is Sleep Duration Associated With Childhood Obesity? A Systematic Review and Meta‐analysis,10.1038/oby.2007.63
+W1969656932,1,2014,Tools & Techniques - Statistics: Dealing with time-varying covariates in survival analysis – joint models versus Cox models,10.4244/eijv10i2a47
+W1970224163,1,1997,Measuring general levels of physical activity: preliminary evidence for the Physical Activity Questionnaire for Older Children,10.1097/00005768-199710000-00011
+W1977215480,1,2002,An assessment of maturity from anthropometric measurements,10.1249/00005768-200204000-00020
+W1983099697,1,2000,"The hypothalamic–pituitary–adrenal axis activity as a predictor of cardiovascular disease, type 2 diabetes and stroke",10.1046/j.1365-2796.2000.00603.x
+W1983937635,1,2013,Sleep patterns and insomnia among adolescents: a population‐based study,10.1111/jsr.12055
+W1991385723,1,2009,Acute stress and food-related reward activation in the brain during food choice during eating in the absence of hunger,10.1038/ijo.2009.221
+W1996299251,1,1983,A Global Measure of Perceived Stress,10.2307/2136404
+W2000202544,1,1996,"Sex Steroids, Growth Hormone, Insulin-Like Growth Factor-1: Neuroendocrine and Metabolic Regulation in Puberty",10.1159/000184763
+W2028744383,1,2010,Long-term impact of overweight and obesity in childhood and adolescence on morbidity and premature mortality in adulthood: systematic review,10.1038/ijo.2010.222
+W2032908038,1,2011,"Childhood Adiposity, Adult Adiposity, and Cardiovascular Risk Factors",10.1056/nejmoa1010112
+W2033391564,1,2007,Patterns of Inheritance of Constitutional Delay of Growth and Puberty in Families of Adolescent Girls and Boys Referred to Specialist Pediatric Care,10.1210/jc.2007-1786
+W2035183892,1,2004,"Growth, Maturation, and Physical Activity",10.5040/9781492596837
+W2048717385,1,2004,Metabolic and Body Composition Factors in Subgroups of Obesity: What Do We Know?,10.1210/jc.2004-0165
+W2050737832,1,2005,Crossvalidation of anthropometry against magnetic resonance imaging for the assessment of visceral and subcutaneous adipose tissue in children,10.1038/sj.ijo.0803163
+W2051101556,1,2011,Stress and Adiposity: A Meta‐Analysis of Longitudinal Studies,10.1038/oby.2010.241
+W2054433727,1,1985,Clinical longitudinal standards for height and height velocity for North American children,10.1016/s0022-3476(85)80501-1
+W2058573765,1,2011,Convergent Validity of the Arab Teens Lifestyle Study (ATLS) Physical Activity Questionnaire,10.3390/ijerph8093810
+W2062088153,1,2010,Survival Analysis with Error-Prone Time-Varying Covariates: A Risk Set Calibration Approach,10.1111/j.1541-0420.2010.01423.x
+W2091158265,1,2011,Bone Age Advancement in Prepubertal Children With Obesity and Premature Adrenarche: Possible Potentiating Factors,10.1038/oby.2010.305
+W2093162830,1,2012,Puberty in Girls of the 21st Century,10.1016/j.jpag.2012.05.009
+W2093442803,1,2015,Novel approaches to short stature therapy,10.1016/j.beem.2015.01.003
+W2103443485,1,2015,Biological maturation of youth athletes: assessment and implications,10.1136/bjsports-2015-094623
+W2104129218,1,2000,Establishing a standard definition for child overweight and obesity worldwide: international survey,10.1136/bmj.320.7244.1240
+W2112525783,1,2001,Diet Culture and Obesity in Northern Africa,10.1093/jn/131.3.887s
+W2113615714,1,2002,Delayed Puberty: Analysis of a Large Case Series from an Academic Center,10.1210/jcem.87.4.8395
+W2126545477,1,2004,Obesity and the Metabolic Syndrome in Children and Adolescents,10.1056/nejmoa031049
+W2129958556,1,2015,Machine Learning Techniques for Prediction of Early Childhood Obesity,10.4338/aci-2015-03-ra-0036
+W2132718347,1,2014,Optimizing Bone Health in Children and Adolescents,10.1542/peds.2014-2173
+W2133918111,1,2011,"Nutrition transition among adolescents of a south-Mediterranean country: dietary patterns, association with socio-economic factors, overweight and blood pressure. A cross-sectional study in Tunisia",10.1186/1475-2891-10-38
+W2160178741,1,2000,Measurement of dietary intake in children,10.1017/s0029665100000318
+W2164330572,1,2013,An insight into classification with imbalanced data: Empirical results and current trends on using data intrinsic characteristics,10.1016/j.ins.2013.07.007
+W2169795788,1,2010,Validation of the Arabic version of the Cohen perceived stress scale (PSS-10) among pregnant and postpartum women,10.1186/1471-244x-10-111
+W2171919099,1,1976,The adolescent growth spurt of boys and girls of the Harpenden Growth Study,10.1080/03014467600001231
+W2177870565,1,2015,Machine Learning in Medicine,10.1161/circulationaha.115.001593
+W2528375239,1,2016,Consensus Statement of the American Academy of Sleep Medicine on the Recommended Amount of Sleep for Healthy Children: Methodology and Discussion,10.5664/jcsm.6288
+W2605253636,1,2017,Can machine-learning improve cardiovascular risk prediction using routine clinical data?,10.1371/journal.pone.0174944
+W2737706773,1,2018,Random forest versus logistic regression: a large-scale benchmark experiment,10.1186/s12859-018-2264-5
+W2784244485,1,2018,The age of adolescence,10.1016/s2352-4642(18)30022-1
+W2936503027,1,2019,Survey on deep learning with class imbalance,10.1186/s40537-019-0192-5
+W2982119342,1,2019,Longitudinal changes in moderate‐to‐vigorous‐intensity physical activity in children and adolescents: A systematic review and meta‐analysis,10.1111/obr.12953
+W3121349251,1,2021,Artificial Intelligence in Nutrients Science Research: A Review,10.3390/nu13020322
+W3212081173,1,2021,Age-Based Anthropometric Cutoffs Provide Inconsistent Estimates of Undernutrition: Findings from a Cross-Sectional Assessment of Late-Adolescent and Young Women in Rural Pakistan,10.1093/cdn/nzab130
+W3217603436,1,2021,Nutrition in adolescent growth and development,10.1016/s0140-6736(21)01590-7
+W4220688694,1,2022,Current clinical management of constitutional delay of growth and puberty,10.1186/s13052-022-01242-5
+W4223565955,1,2022,"Physical activity questionnaire for older children (PAQ-C): Arabic translation, cross-cultural adaptation, and psychometric validation in school-aged children in Saudi Arabia",10.7717/peerj.13237
+W4243367342,1,2018,Learning from Imbalanced Data Sets,10.1007/978-3-319-98074-4
+W4306405378,1,2022,Machine Learning-Based Rainfall Forecasting with Multiple Non-Linear Feature Selection Algorithms,10.1007/s11269-022-03341-8
+W4306673276,1,2022,Growth until Peak Height Velocity Occurs Rapidly in Early Maturing Adolescent Boys,10.3390/children9101570
+W4307179387,1,2022,Influence of Waist Circumference Measurement Site on Visceral Fat and Metabolic Risk in Youth,10.7570/jomes22046
+W4312222144,1,2022,Psychometric properties of the Arabic version of Physical Activity Questionnaire for Adolescents (PAQ-A),10.1016/j.apnr.2022.151660
+W4313294690,1,2022,Effects of Dietary Diversity on Growth Outcomes of Children Aged 6 to 23 Months in India: Evidence from National Family and Health Survey,10.3390/nu15010159
+W4313584645,1,2023,Optimal cut-off value of waist circumference-to-height ratio to predict central obesity in children and adolescents: A systematic review and meta-analysis of diagnostic studies,10.3389/fnut.2022.985319
+W4319049461,1,2023,"Trees, forests, and impurity-based variable importance in regression",10.1214/21-aihp1240
+W4360764565,1,2022,Cost-Sensitive Ensemble Learning for Highly Imbalanced Classification,10.1109/icmla55696.2022.00225
+W4362705657,1,2023,"Obesity, Chronic Stress, and Stress Reduction",10.1016/j.gtc.2023.03.009
+W4389827832,1,2023,"A comparative analysis of linear regression, neural networks and random forest regression for predicting air ozone employing soft sensor models",10.1038/s41598-023-49899-0
+W4390901779,1,2023,Moving Beyond the Stigma: Understanding and Overcoming the Resistance to the Acceptance and Adoption of Artificial Intelligence Chatbots,10.61838/kman.najm.1.2.4
+W4391547627,1,2024,DeepHealthNet: Adolescent Obesity Prediction System Based on a Deep Learning Framework,10.1109/jbhi.2024.3356580
+W4393318778,1,2024,"Machine Learning Optimization Techniques: A Survey, Classification, Challenges, and Future Research Issues",10.1007/s11831-024-10110-w
+W4396523826,1,2024,The Ethical Compass: Establishing ethical guidelines for research practices in sports medicine and exercise science,10.61838/kman.intjssh.7.2.4
+W4399390176,1,2024,Understanding random resampling techniques for class imbalance correction and their consequences on calibration and discrimination of clinical risk prediction models,10.1016/j.jbi.2024.104666
+W4403177057,1,2024,A thorough examination of ChatGPT-3.5 potential applications in medical writing: A preliminary study,10.1097/md.0000000000039757
+W4403649327,1,2024,Identifying Key Factors for Predicting the Age at Peak Height Velocity in Preadolescent Team Sports Athletes Using Explainable Machine Learning,10.3390/sports12110287
+W4405279714,1,2024,Transient patterns of advanced brain ageing in female adolescents with anorexia nervosa,10.1192/bjp.2024.119
+W4407994119,1,2025,Modified Cortisol Circadian Rhythm: The Hidden Toll of Night-Shift Work,10.3390/ijms26052090
+W4409230535,1,2025,The Critical Role of Body Composition Assessment in Advancing Research and Clinical Health Risk Assessment across the Lifespan,10.7570/jomes25010
+W4411864770,1,2025,A comprehensive evaluation of oversampling techniques for enhancing text classification performance,10.1038/s41598-025-05791-7
+W4414798802,1,2025,An Oversampling-Enhanced Multi-Class Imbalanced Classification Framework for Patient Health Status Prediction Using Patient-Reported Outcomes,10.1109/access.2025.3617316
+W4415460891,1,2025,Adolescent Nutrition and Health: a Critical Period for Nutritional Intervention to Prevent Long Term Health Consequences,10.1007/s13668-025-00706-4
+W4415498343,1,2025,Child Nutrition Report 2025: Feeding Profit: How Food Environments Are Failing Children,10.18356/9789211594577
+W7220768128,1,2004,The Physical Activity Questionnaire for Older Children (PAQ-C) and Adolescents (PAQ-A) Manual,10.23688/qdka-0b54
+W4220917335,1,2022,A Density-Based Random Forest for Imbalanced Data Classification,10.3390/fi14030090
+W4379929625,1,2023,Prediction of malnutrition in newbornInfants using machine learning techniques,10.21203/rs.3.rs-2958834/v1
+W4387221508,1,2023,CLASSIFICATION OF TODDLER’S NUTRITIONAL STATUS USING THE ROUGH SET ALGORITHM,10.30598/barekengvol17iss3pp1483-1494
+W4390474867,1,2023,Cancer Treatment: An Interdisciplinary Approach,10.1007/978-3-031-43983-4
+W4403348907,1,2024,Prediction and feature selection of low birth weight using machine learning algorithms,10.1186/s41043-024-00647-8
+W4408515361,1,2025,44th International Symposium on Intensive Care & Emergency Medicine,10.1186/s13054-025-05304-y
+W4408861373,1,2025,A Case Study on Stunting Classification in Toddlers from Karyajaya South Sumatra Using Extreme Gradient Boosting and K-Nearest Neighbors,10.1109/icadeis65852.2025.10933224
+W4410228513,1,2025,Liver Disease Classification by Analysing Salient Features of Liver Function Test (LFT): An Explainable Machine Learning Approach,10.1109/iatmsi64286.2025.10984852
+W4410528135,1,2025,Determining Toddler’s Nutritional Status with Machine Learning Classification Analysis Approach,10.30812/matrik.v24i2.4092
+W4413094436,1,2025,"Distinct gut microbiota profiles and network properties in older Korean individuals with subjective cognitive decline, mild cognitive impairment, and Alzheimer’s disease",10.1186/s13195-025-01820-9
+W4413929632,1,2025,SMOTE and Weighted Random Forest for Classification of Areas Based on Health Problems in Java,10.30871/jaic.v9i4.9933
+W4413968307,1,2025,Enhancing Nutritional Predictive Models: Addressing Class Imbalance with Machine Learning,10.53797/jthkks.v6i1.3a.2025
+W4415724213,1,2025,Empowering Community Health Volunteers: Enhancing Early Stunting Detection through Knowledge and Skill Development in Indonesia’s 3T Regions,10.61194/jrkpk.v4i2.894
+W4415948386,1,2025,Implementation of Random Forest Algorithm in Handling Imbalanced Data: A Study on Default Models and Hyperparameter Tuning,10.21512/ijcshai.v2i2.14417
+W6999719793,1,,,
+W7117565902,1,2025,Predicting Professional Entrepreneurial Intention Through Core Determinants of Entrepreneurial Attitude,10.34306/ijcitsm.v6i1.229
+W7147585549,1,2026,Visualizing the Adoption of Circular Economy Practices in Emerging Apparel Industry through Rich Picture,10.34306/att.v8i2.874
+W7152066033,1,2026,Trust and Perceived Value as Strategic Drivers in Indonesia Omnichannel Beautypreneurship,10.34306/att.v8i2.738
+W7154176527,1,2026,Driving Hospital Revisit Intentions Through a Technopreneurship Approach to eWOM Care Quality and Patient Experience,10.34306/att.v8i2.730
+W7160317376,1,2026,Charismatic Leadership and Participation Strengthening Innovation Culture in HRM Planning,10.34306/att.v8i2.765
+W7164504265,1,2026,Geometry Learning Pathways for Creative Thinking via Edupreneurial Approaches,10.34306/att.v8i2.723
+W7204223763,1,2026,Machine Learning-Based Big Data Analytics for Personalized Health Insurance Services,10.68012/shem.v2i1.54
+W7204447680,1,2025,Enhancing Academic Wellbeing through Empathic Digital Attendance Systems using UTAUT Approach,10.68012/jot.v1i2.15
+W7204470349,1,2026,"Heart Attacks and Brain Strokes in Early, Mid and Late Age: Study From Data Science Perspective",10.68012/heal.v1i2.105
+W7215902142,1,2024,Hybrid Gradient Boosting and SMOTE-ENN for Toddler Nutritional Status Classification on Imbalanced Data,10.61944/bids.v3i2.93
+W7216516496,1,2024,Multidisciplinary Dental Hospital Management Of Nasopharyngeal Cancer Patients Undergoing Chemo-Radiotherapy,
+W7224908229,1,2026,Advanced Big Data Analytics for Proactive Cyber Threat Mitigation in Large Scale Computer Networks,10.33050/corisinta.v3i2.191
+W41868933,1,2008,"KDD, SEMMA AND CRISP-DM: A PARALLEL OVERVIEW",
+W4322742253,1,2023,Disparities of Health Program Information Systems in Indonesia: A Cross-Sectional Indonesian Health Facility Research 2019,10.3390/ijerph20054384
+W4380627512,1,2023,Interpretation of Machine Learning Models for Data Sets with Many Features Using Feature Importance,10.1021/acsomega.3c03722
+W4405291438,1,2024,VISUALISASI DATA E-PPGBM MENGGUNAKAN GOOGLE DATA STUDIO,10.32382/mgp.v31i2.1185
+W4411727921,1,2025,Evaluation of Machine Learning Techniques in the Classification of Malware Attacks,10.1109/icitiit64777.2025.11040446
+W4411747340,1,2025,AI and Machine Learning untuk Diagnosis dan Intervensi Dini pada Stunting Balita: A Systematic Literature Review,10.23969/infomatek.v27i1.24136
+W4417422934,1,2025,"Evaluation of Anthropometric Data Quality for Children from Electronic-Based Nutrition Surveillance: A Case Study in Magelang Regency, Central Java, Indonesia",10.30597/mkmi.v21i4.43510
+W3028852288,1,2020,Automatic tuning of hyperparameters using Bayesian optimization,10.1007/s12530-020-09345-2
+W3139236016,1,2021,Explanation of machine learning models using shapley additive explanation and application for real data in hospital,10.1016/j.cmpb.2021.106584
+W4210752606,1,2022,Modifying the SMOTE and Safe-Level SMOTE Oversampling Method to Improve Performance,10.1007/978-3-030-89776-5_4
+W4385606583,1,2023,Diabetes mellitus early warning and factor analysis using ensemble Bayesian networks with SMOTE-ENN and Boruta,10.1038/s41598-023-40036-5
+W4403828470,1,2024,"Performance Metrics for Multilabel Emotion Classification: Comparing Micro, Macro, and Weighted F1-Scores",10.3390/app14219863
+W7221255537,1,2025,Data Analysis and Explainable Machine Learning for Stunting Prediction,10.5281/zenodo.23631297
+W1965033387,1,2014,The Immune System in Children with Malnutrition—A Systematic Review,10.1371/journal.pone.0105017
+W2001619934,1,1936,THE USE OF MULTIPLE MEASUREMENTS IN TAXONOMIC PROBLEMS,10.1111/j.1469-1809.1936.tb02137.x
+W2056132907,1,2006,Extremely randomized trees,10.1007/s10994-006-6226-1
+W2075623847,1,2008,Maternal and child undernutrition: consequences for adult health and human capital,10.1016/s0140-6736(07)61692-4
+W2122111042,1,1967,Nearest neighbor pattern classification,10.1109/tit.1967.1053964
+W2475334473,1,2016,Wide & Deep Learning for Recommender Systems,10.1145/2988450.2988454
+W2752725766,1,2017,Determinants of severe acute malnutrition among children under 5 years of age in Nepal: a community-based case–control study,10.1136/bmjopen-2017-017084
+W2908097847,1,2018,Population Classification upon Dietary Data Using Machine Learning Techniques with IoT and Big Data,10.1007/978-981-13-1456-8_2
+W2969724595,1,2021,TabNet: Attentive Interpretable Tabular Learning,10.1609/aaai.v35i8.16826
+W3018139790,1,2020,geoBoundaries: A global database of political administrative boundaries,10.1371/journal.pone.0231866
+W3134081851,1,2021,Early and Long-term Consequences of Nutritional Stunting: From Childhood to Adulthood.,10.23750/abm.v92i1.11346
+W3174082502,1,2021,Revisiting Deep Learning Models for Tabular Data,10.48550/arxiv.2106.11959
+W3174086521,1,2021,TabNet: Attentive Interpretable Tabular Learning,
+W4239510810,1,1995,Support-Vector Networks,10.1007/bf00994018
+W4297957988,1,2017,Classification And Regression Trees,10.1201/9781315139470
+W4387106371,1,2023,Prevalence and determinants of stunting among children under 5 years in remote Nepal,10.1002/rfc2.58
+W4392710573,1,2024,Malnutrition among under-five children in Nepal: A focus on socioeconomic status and maternal BMI,10.1016/j.cegh.2024.101571
+W4409765915,1,2025,Identifying determinants of malnutrition in under-five children in Bangladesh: insights from the BDHS-2022 cross-sectional study,10.1038/s41598-025-99288-y
+W7127362900,1,2026,Predicting Anemia Among Under-Five Children in Nepal Using Machine Learning and Deep Learning,10.48550/arxiv.2602.01005
+W2998701638,1,2019,CRISP-DM Twenty Years Later: From Data Mining Processes to Data Science Trajectories,10.1109/tkde.2019.2962680
+W3015351929,1,2020,Comparing Different Resampling Methods in Predicting Students’ Performance Using Machine Learning Techniques,10.1109/access.2020.2986809
+W3092000273,1,2020,Risk Factors of Stunting in Developing Countries: A Scoping Review,10.3889/oamjms.2020.4466
+W3157699413,1,2022,DeepSMOTE: Fusing Deep Learning and SMOTE for Imbalanced Data,10.1109/tnnls.2021.3136503
+W3200695110,1,2021,Feature wise normalization: An effective way of normalizing data,10.1016/j.patcog.2021.108307
+W3206152519,1,2021,An Analysis of Performance Metrics for Imbalanced Classification,10.1007/978-3-030-88942-5_6
+W4225597912,1,2022,On evaluation metrics for medical applications of artificial intelligence,10.1038/s41598-022-09954-8
+W4281783320,1,2022,Feature selection for global tropospheric ozone prediction based on the BO-XGBoost-RFE algorithm,10.1038/s41598-022-13498-2
+W4285496636,1,2022,Addressing Binary Classification over Class Imbalanced Clinical Datasets Using Computationally Intelligent Techniques,10.3390/healthcare10071293
+W4310213200,1,2022,Recursive Feature Elimination for Improving Learning Points on Hand-Sign Recognition,10.3390/fi14120352
+W4313908475,1,2023,Data preparation for machine learning in rock engineering,10.1088/1755-1315/1124/1/012072
+W4377157984,1,2023,KOMPARASI METODE SMOTE DAN ADASYN UNTUK PENANGANAN DATA TIDAK SEIMBANG MULTICLASS,10.33795/jip.v9i3.1330
+W4378905854,1,2023,Automatic and Early Detection of Parkinson’s Disease by Analyzing Acoustic Signals Using Classification Algorithms Based on Recursive Feature Elimination Method,10.3390/diagnostics13111924
+W4386971333,1,2023,Comparative Study of Missing Value Imputation Techniques on E-Commerce Product Ratings,10.31449/inf.v47i3.4156
+W4390528038,1,2024,Levels of stunting associated factors among under-five children in Ethiopia: A multi-level ordinal logistic regression analysis,10.1371/journal.pone.0296451
+W4394849997,1,2024,"The Accuracy Data of the Toddlers' Nutritional Status using the ""PSG Balita"" App",10.22442/jlumhs.2024.01130
+W4401645656,1,2024,Predicting dementia in Parkinson's disease on a small tabular dataset using hybrid LightGBM–TabPFN and SHAP,10.1177/20552076241272585
+W4402633104,1,2024,Understanding stunting and its determinant among children in the most populous state of India using estimation of population mean under ranked set sampling in the presence of missing data,10.1080/08898480.2024.2402011
+W4404449711,1,2024,An early prediction model for toddler nutrition based on machine learning from imbalanced data,10.1016/j.procs.2024.10.251
+W4404761269,1,2024,"Multiclass classification of toddler nutritional status using support vector machine: A case study of community health centers in Bangkalan, Indonesia",10.1051/bioconf/202414601082
+W7008806407,1,,,
+W2125620273,1,2013,Paternal obesity is associated with IGF2hypomethylation in newborns: results from a Newborn Epigenetics Study (NEST) cohort,10.1186/1741-7015-11-29
+W2329712382,1,2014,The Effect of Maternal Obesity on the Offspring,10.1097/grf.0000000000000043
+W4309028162,1,2022,Data augmentation: A comprehensive survey of modern approaches,10.1016/j.array.2022.100258
+W4320484903,1,2023,An Ensemble of Light Gradient Boosting Machine and Adaptive Boosting for Prediction of Type-2 Diabetes,10.1007/s44196-023-00184-y
+W4381662000,1,2023,Ensemble Learning for Disease Prediction: A Review,10.3390/healthcare11121808
+W4382752495,1,2023,Adequate Nutrition in Early Childhood,10.3390/children10071155
+W4388982729,1,2023,A Hybrid Ensemble Learning Approach Utilizing Light Gradient Boosting Machine and Category Boosting Model for Lifestyle-Based Prediction of Type-II Diabetes Mellitus,10.4236/jdaip.2023.114025
+W4394873395,1,2024,Data Preprocessing Techniques for AI and Machine Learning Readiness: Scoping Review of Wearable Sensor Data in Cancer Care,10.2196/59587
+W4399239059,1,2024,Predicting Obesity Levels with High Accuracy: Insights from a CatBoost Machine Learning Model,10.60084/ijds.v2i1.195
+W4401845321,1,2024,Overnutrition and associated factors among women of reproductive age in Sub-Saharan Africa: A hierarchical analysis of 2019–2023 standard demographic and health survey data,10.1016/j.nut.2024.112563
+W4404798480,1,2024,Optimizing Performance of AdaBoost Algorithm through Undersampling and Hyperparameter Tuning on CICIoT 2023 Dataset,10.31358/techne.v23i2.467
+W4404877521,1,2024,The Role Of Nutrition In Early Childhood Development And Its Impact On Educational Outcomes,10.70008/jeser.v1i01.55
+W4406073122,1,2025,Worldwide prevalence of the double burden of malnutrition in children and adolescents at the individual level: systematic review and meta-regression,10.1016/j.jped.2024.11.010
+W4416134560,1,2025,Designing a robust extreme gradient boosting model with SHAP-based interpretation for predicting carbonation depth in recycled aggregate concrete,10.1007/s10462-025-11411-7
+W6960370361,1,,,
+W7120149439,1,2026,Machine Learning and SHapley Additive exPlanation-Based Interpretation for Predicting Mastitis in Dairy Cows,10.3390/ani16020204
+W7161047911,1,2024,"Handling Imbalanced Datasets in Machine Learning: Challenges, Approaches, and Best Practices",10.30880/jastec.2024.01.02.003
+W4408466702,1,2025,Social and economic predictors of under-five stunting in Mexico: a comprehensive approach through the XGB model,10.7189/jogh.15.04065
+W4408684039,1,2025,A Comparative Analysis of Hyper-Parameter Optimization Methods for Predicting Heart Failure Outcomes,10.3390/app15063393
+W4412520072,1,2025,Prevalence of malnutrition and associated factors in Chinese children and adolescents aged 3–14 years using machine learning algorithms,10.7189/jogh.15.04204
+W4416343438,1,2025,Machine Learning with Neural Networks and Random Forest to Predict Nutritional Risk in Children Under 5 Years of Age,10.18280/isi.300922
+W7149399207,1,2026,Application of machine learning algorithm for predicting acute malnutrition among under 5 children in east Africa using recent DHS,10.1038/s41598-026-46944-6
+W2000795003,1,2008,Maternal and child undernutrition: global and regional exposures and health consequences,10.1016/s0140-6736(07)61690-0
+W2035675177,1,2013,A systematic analysis of global anemia burden from 1990 to 2010,10.1182/blood-2013-06-508325
+W2062704571,1,2013,Control of iron deficiency anemia in low- and middle-income countries,10.1182/blood-2012-09-453522
+W2077902399,1,2009,"Worldwide prevalence of anaemia, WHO Vitamin and Mineral Nutrition Information System, 1993–2005",10.1017/s1368980008002401
+W2088783173,1,2013,Maternal and child nutrition – Authors' reply,10.1016/s0140-6736(13)62320-x
+W2125661115,1,2011,Anaemia in low-income and middle-income countries,10.1016/s0140-6736(10)62304-5
+W2156665896,1,2010,Feature Selection with the Boruta Package,10.18637/jss.v036.i11
+W2163472591,1,2013,"Global, regional, and national trends in haemoglobin concentration and prevalence of total and severe anaemia in children and pregnant and non-pregnant women for 1995–2011: a systematic analysis of population-representative data",10.1016/s2214-109x(13)70001-9
+W2228344586,1,2016,Maternal anemia and risk of adverse birth and health outcomes in low- and middle-income countries: systematic review and meta-analysis,10.3945/ajcn.115.107896
+W2228869027,1,2016,Determinants of anemia among 6–59 months aged children in Bangladesh: evidence from nationally representative data,10.1186/s12887-015-0536-z
+W2893787565,1,2016,Anemia types prediction based on data mining classification algorithms,
+W3039961102,1,2020,Trends and determinants of anaemia in women of Nepal: a multilevel analysis,10.1111/mcn.13044
+W3091890341,1,2020,Prevalence and risk factors of childhood anemia in Nepal: A multilevel analysis,10.1371/journal.pone.0239409
+W3212870278,1,2021,Spatial variation and determinants of childhood anemia among children aged 6 to 59 months in Ethiopia: further analysis of Ethiopian demographic and health survey 2016,10.1186/s12887-021-02901-y

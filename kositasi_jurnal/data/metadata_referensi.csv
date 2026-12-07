@@ -1,0 +1,124 @@
+﻿ref_id,ref_title,ref_year,ref_journal
+W2911964244,Random Forests,2001,Machine Learning
+W2295598076,XGBoost: A Scalable Tree Boosting System,2016,ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+W4239510810,Support-Vector Networks,1995,Machine Learning
+W2618851150,A Unified Approach to Interpreting Model Predictions,2017,neural information processing systems
+W2101234009,Scikit-learn: Machine Learning in Python,2012,ORBi (University of Liège)
+W2148143831,SMOTE: Synthetic Minority Over-sampling Technique,2002,Journal of Artificial Intelligence Research
+W1988790447,A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting,1997,Journal of Computer and System Sciences
+W2161643046,Maternal and child undernutrition and overweight in low-income and middle-income countries,2013,The Lancet
+W2075623847,Maternal and child undernutrition: consequences for adult health and human capital,2008,The Lancet
+W2177870565,Machine Learning in Medicine,2015,Circulation
+W2987201163,A comparative analysis of gradient boosting algorithms,2020,Artificial Intelligence Review
+W2792467716,"WHO child growth standards: length/height-for-age, weight-for-age, weight-for-length, weight-for-height and body mass index-for-age - Methods and development",2006,(2006)
+W1492916972,Long‐term consequences of stunting in early life,2011,Maternal and Child Nutrition
+W3135710094,Revisiting maternal and child undernutrition in low-income and middle-income countries: variable progress towards an unfinished agenda,2021,The Lancet
+W3134081851,Early and Long-term Consequences of Nutritional Stunting: From Childhood to Adulthood.,2021,Acta bio-medica dell'Ateneo parmense/Acta biomedica
+W3084378266,"Comparison of Conventional Statistical Methods with Machine Learning in Medicine: Diagnosis, Drug Development, and Treatment",2020,Medicina
+W3082627770,"Stunting in childhood: an overview of global burden, trends, determinants, and drivers of decline",2020,American Journal of Clinical Nutrition
+W2896653578,"Prevalence thresholds for wasting, overweight and stunting in children under 5 years",2018,Public Health Nutrition
+W2613910074,Child malnutrition in sub-Saharan Africa: A meta-analysis of demographic and health surveys (2006-2016),2017,PLoS ONE
+W3094163441,RFRSF: Employee Turnover Prediction Based on Random Forests and Survival Analysis,2020,Lecture notes in computer science
+W2738681903,Predicting diabetes mellitus using SMOTE and ensemble machine learning approach: The Henry Ford ExercIse Testing (FIT) project,2017,PLoS ONE
+W4210668674,Prevalence of child stunting in Sub-Saharan Africa and its risk factors,2022,Clinical Nutrition Open Science
+W2564808673,Different forms of malnutrition among under five children in Bangladesh: a cross sectional study on prevalence and determinants,2017,BMC Nutrition
+W2808643466,Children who are both wasted and stunted are also underweight and have a high risk of death: a descriptive epidemiology of multiple anthropometric deficits using data from 51 countries,2018,Archives of Public Health
+W4297207068,Machine Learning in Nutrition Research,2022,Advances in Nutrition
+W4313566465,Prediction of Stunting Among Under-5 Children in Rwanda Using Machine Learning Techniques,2023,Journal of Preventive Medicine and Public Health
+W3203458222,Machine learning algorithms for predicting undernutrition among under-five children in Ethiopia,2021,Public Health Nutrition
+W3025213933,Machine learning algorithms for predicting malnutrition among under-five children in Bangladesh,2020,Nutrition
+W3034736805,Predictors of Stunting Among Children Under Five Year of Age in Indonesia: A Scoping Review,2020,Global Journal of Health Science
+W3172724059,"Investigate the risk factors of stunting, wasting, and underweight among under-five Bangladeshi children and its prediction based on machine learning approach",2021,PLoS ONE
+W3208235678,A machine learning classifier approach for identifying the determinants of under-five child undernutrition in Ethiopian administrative zones,2021,BMC Medical Informatics and Decision Making
+W4286209056,Performance of Machine Learning Classifiers in Classifying Stunting among Under-Five Children in Zambia,2022,Children
+W4387234807,Machine Learning Algorithms for Predicting Stunting among Under-Five Children in Papua New Guinea,2023,Children
+W4391773868,Predicting and identifying factors associated with undernutrition among children under five years in Ghana using machine learning algorithms,2024,PLoS ONE
+W4404586452,"Hybrid Machine Learning for Stunting Prevalence: A Novel Comprehensive Approach to Its Classification, Prediction, and Clustering Optimization in Aceh, Indonesia",2024,Informatics
+W4405127205,Prediction of undernutrition and identification of its influencing predictors among under-five children in Bangladesh using explainable machine learning algorithms,2024,PLoS ONE
+W4406057111,"Optimizing Stunting Detection through SMOTE and Machine Learning: a Comparative Study of XGBoost, Random Forest, SVM, and k-NN",2024,Journal of Applied Data Sciences
+W4406793702,Prediction of stunting and its socioeconomic determinants among adolescent girls in Ethiopia using machine learning algorithms,2025,PLoS ONE
+W4412774016,Predicting stunting status among under five children in ethiopia using ensemblemachine learning algorithms,2025,Scientific Reports
+W4414315640,Supervised machine learning for classification and prediction of stunting among under-five Egyptian children,2025,BMC Pediatrics
+W2766509441,Investigation of Nutritional Status of Children based on Machine Learning Techniques using Indian Demographic and Health Survey Data,2017,Procedia Computer Science
+W2976548269,Determinants of stunting among under-five years children in Ethiopia from the 2016 Ethiopia demographic and Health Survey: Application of ordinal logistic regression model using complex sampling designs,2019,Clinical Epidemiology and Global Health
+W4391440682,Assessing risk factors for malnutrition among women in Bangladesh and forecasting malnutrition using machine learning approaches,2024,BMC Nutrition
+W4393974516,Dealing imbalance dataset problem in sentiment analysis of recession in Indonesia,2024,IAES International Journal of Artificial Intelligence
+W4410044721,Benchmarking machine learning algorithm for stunting risk prediction in Indonesia,2025,Bulletin of Electrical Engineering and Informatics
+W2966371572,A Deep Learning Approach to Predict Malnutrition Status of 0-59 Month's Older Children in Bangladesh,2019,"IEEE International Conference on Industry 4.0, Artificial Intelligence, and Communications Technology (IAICT)"
+W4312203734,A hybrid ensemble approach to accelerate the classification accuracy for predicting malnutrition among under-five children in sub-Saharan African countries,2022,Nutrition
+W4224215879,Efficient Machine Learning for Malnutrition Prediction among under-five children in India,2022,IEEE Delhi Section Conference (DELCON)
+W4200102028,Predicting undernutrition among elementary schoolchildren in the Philippines using machine learning algorithms,2021,Nutrition
+W4402266033,Machine Learning Classification Analysis for Proactive Prevention of Child Stunting in Bojongsoang: A Comparative Study,2024,International Conference on Data Science and Its Applications (ICoDSA)
+W2135046866,Regression Shrinkage and Selection Via the Lasso,1996,Journal of the Royal Statistical Society Series B (Statistical Methodology)
+W2912934387,Bagging Predictors,1996,Machine Learning
+W2787894218,The Elements of Statistical Learning,2009,Springer series in statistics
+W2122111042,Nearest neighbor pattern classification,1967,IEEE Transactions on Information Theory
+W2581082771,Dermatologist-level classification of skin cancer with deep neural networks,2017,Nature
+W2001619934,THE USE OF MULTIPLE MEASUREMENTS IN TAXONOMIC PROBLEMS,1936,Annals of Eugenics
+W2498119267,Applied Logistic Regression,2013,Wiley series in probability and statistics
+W1565746575,Statistical Comparisons of Classifiers over Multiple Data Sets,2006,Journal of Machine Learning Research
+W2998216295,An introduction to variable and feature selection,2003,Journal of Machine Learning Research
+W1680392829,A Study of Cross-Validation and Bootstrap for Accuracy Estimation and Model Selection,1995,Memoria digital de Canarias (Universidad de Las Palmas de Gran Canaria)
+W4297957988,Classification And Regression Trees,2017,Routledge eBooks
+W28412257,Stacked generalization,1992,Neural Networks
+W3135028703,"Machine Learning: Algorithms, Real-World Applications and Research Directions",2021,SN Computer Science
+W2088794999,"Gradient boosting machines, a tutorial",2013,Frontiers in Neurorobotics
+W2967663220,Hyperparameter Optimization for Machine Learning Models Based on Bayesian Optimization,2019,Journal of Electronic Science and Technology
+W2401598834,Childhood stunting: a global perspective,2016,Maternal and Child Nutrition
+W2918408501,The impact of class imbalance in classification performance metrics based on the binary confusion matrix,2019,Pattern Recognition
+W4225597912,On evaluation metrics for medical applications of artificial intelligence,2022,Scientific Reports
+W4281630308,"Significance of machine learning in healthcare: Features, pillars and applications",2022,International Journal of Intelligent Networks
+W4292121845,"Advances, challenges and opportunities in creating data for trustworthy AI",2022,Nature Machine Intelligence
+W4231022084,Reducing Child Undernutrition: Past Drivers and Priorities for the Post-MDG Era,2014,World Development
+W2496911238,Moving beyond regression techniques in cardiovascular risk prediction: applying machine learning to address analytic challenges,2016,European Heart Journal
+W2915590742,Perspective: What Does Stunting Really Mean? A Critical Review of the Evidence,2018,Advances in Nutrition
+W4200012721,Determinants of malnutrition among children: A systematic review,2021,Nutrition
+W4403290699,Greylag goose optimization and multilayer perceptron for enhancing lung cancer classification,2024,Scientific Reports
+W4403541657,EEG-based optimization of eye state classification using modified-BER metaheuristic algorithm,2024,Scientific Reports
+W2137724946,Changes in Child Survival Are Strongly Associated with Changes in Malnutrition in Developing Countries,2003,Journal of Nutrition
+W2604975863,Exploration of machine learning techniques in predicting multiple sclerosis disease course,2017,PLoS ONE
+W3162638591,Identification of malnutrition and prediction of BMI from facial images using real‐time image processing and machine learning,2021,IET Image Processing
+W3134994883,Machine Learning Algorithms To Predict The Childhood Anemia In Bangladesh,2021,Journal of Data Science
+W4400293420,Machine Learning Approach for Predicting the Impact of Food Insecurity on Nutrient Consumption and Malnutrition in Children Aged 6 Months to 5 Years,2024,Children
+W2947612395,Understanding correlates of child stunting in Ethiopia using generalized linear mixed models,2019,BMC Public Health
+W4200341783,"Risk factors associated with the coexistence of stunting, underweight, and wasting in children under 5 from 31 sub-Saharan African countries",2021,BMJ Open
+W4290466591,Burden of Childhood Malnutrition: A Roadmap of Global and European Policies Promoting Healthy Nutrition for Infants and Young Children,2022,Children
+W2517361848,Key determinants of malnutrition of children under five years of age in Rwanda: Simultaneous measurement of three anthropometric indices,2016,African Population Studies
+W4362506019,Development and validation of machine learning-based clinical decision support tool for identifying malnutrition in NICU patients,2023,Scientific Reports
+W4392710573,Malnutrition among under-five children in Nepal: A focus on socioeconomic status and maternal BMI,2024,Clinical Epidemiology and Global Health
+W4410052575,Enhancing nutritional status prediction through attention-based deep learning and explainable AI,2025,Intelligence-Based Medicine
+W3012506632,The recovery rate from severe acute malnutrition among under-five years of children remains low in sub-Saharan Africa. A systematic review and meta-analysis of observational studies,2020,PLoS ONE
+W4410541872,"Child Stunting Classification using the LightGBM Method: A Case Study in the Rowosari District of Kendal, Central Java",2025,Journal of Mathematics Computations and Statistics
+W1985150769,The Global Problems of Child Malnutrition and Mortality in Different World Regions,2003,Journal of Health & Social Policy
+W4394842480,Stunting Classification Analysis for Toddlers in Bojongsoang: A Data-Driven Approach,2024,International Conference on Software Engineering and Information Technology (ICoSEIT)
+W4402264283,Classifying Stunting Status in Toddlers Using K-Nearest Neighbor and Logistic Regression Analysis,2024,International Conference on Data Science and Its Applications (ICoDSA)
+W4404297341,Unlocking insights: Using machine learning to identify wasting and risk factors in Egyptian children under 5,2024,Nutrition
+W3174808618,A machine learning logistic classifier approach for identifying the determinants of Under-5 child morbidity in Bangladesh,2021,Clinical Epidemiology and Global Health
+W4200001099,Machine Learning Based Prediction of Edematous Malnutrition in Afghan Children,2021,Lecture notes in networks and systems
+W4404449711,An early prediction model for toddler nutrition based on machine learning from imbalanced data,2024,Procedia Computer Science
+W4384133705,A novel systematic pipeline for increased predictability and explainability of growth patterns in children using trajectory features,2023,International Journal of Medical Informatics
+W4282594656,Machine Learning based Factors affecting Malnutrition and Anemia among children in India,2022,International Conference on Intelligent Computing and Control Systems (ICICCS)
+W4391984837,A Machine Learning Approach for Predicting Stunting in Under Five Children: The Case of Pakistan Demographic and Health Survey,2024,Research Square
+W2282821441,"""Why Should I Trust You?"": Explaining the Predictions of Any Classifier",2016,ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+W2768348081,LightGBM: A Highly Efficient Gradient Boosting Decision Tree,2017,neural information processing systems
+W1534477342,Ensemble Methods in Machine Learning,2000,Lecture notes in computer science
+W2798476254,CatBoost: unbiased boosting with categorical features,2018,neural information processing systems
+W4394857110,TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods,2024,BMJ
+W2934399013,Machine Learning in Medicine,2019,New England Journal of Medicine
+W2071937436,Developmental potential in the first 5 years for children in developing countries,2007,The Lancet
+W4400762160,Random forests,2024,Physics Subject Headings (PhySH)
+W1996796871,Intelligible Models for HealthCare: Predicting Pneumonia Risk and Hospital 30-day Readmission,2015,ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+W54887220,On the Stratification of Multi-label Data,2011,Lecture notes in computer science
+W2739955018,"Stunting, Wasting and Underweight in Sub-Saharan Africa: A Systematic Review",2017,International Journal of Environmental Research and Public Health
+W4316672746,"Risk Factors for Stunting among Children under Five Years in the Province of East Nusa Tenggara (NTT), Indonesia",2023,International Journal of Environmental Research and Public Health
+W4323051174,Improvement Performance of the Random Forest Method on Unbalanced Diabetes Data Classification Using Smote-Tomek Link,2023,JOIV International Journal on Informatics Visualization
+W4408548920,Machine Learning in Predicting Child Malnutrition: A Meta-Analysis of Demographic and Health Surveys Data,2025,International Journal of Environmental Research and Public Health
+W4244630340,A Review on Imbalanced Data Handling Using Undersampling and Oversampling Technique,2017,International Journal of Recent Trends in Engineering and Research
+W4394728564,Application of machine learning methods for predicting childhood anaemia: Analysis of Ethiopian Demographic Health Survey of 2016,2024,PLoS ONE
+W4390062404,The application of machine learning approaches to determine the predictors of anemia among under five children in Ethiopia,2023,Scientific Reports
+W4391985733,Prediction Stunting Analysis Using Random Forest Algorithm and Random Search Optimization,2024,JOURNAL OF INFORMATICS AND TELECOMMUNICATION ENGINEERING
+W4412725251,Early Childhood Anemia in Ghana: Prevalence and Predictors Using Machine Learning Techniques,2025,Children
+W4387297380,Machine Learning Model For Stunting Prediction,2023,Jurnal Health Sains
+W4404372892,Comparison Of Machine Learning Algorithms On Stunting Detection For 'Centing' Mobile Application To Prevent Stunting,2024,SinkrOn
+W2908097847,Population Classification upon Dietary Data Using Machine Learning Techniques with IoT and Big Data,2018,SpringerBriefs in applied sciences and technology
+W4407934213,Enhancing Stunting Prediction for Indonesian Children Using Machine Learning with SMOTE Data Balancing,2024,Journal of Computing Science and Engineering

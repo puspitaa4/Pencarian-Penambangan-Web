@@ -1,0 +1,42 @@
+﻿kode_graf,ref_oa_id,jumlah_pengutip,tahun,judul,doi
+R01,W4286209056,12,2022.0,Performance of Machine Learning Classifiers in Classifying Stunting among Under-Five Children in Zambia,10.3390/children9071082
+R02,W3203458222,9,2021.0,Machine learning algorithms for predicting undernutrition among under-five children in Ethiopia,10.1017/s1368980021004262
+R03,W4391773868,9,2024.0,Predicting and identifying factors associated with undernutrition among children under five years in Ghana using machine learning algorithms,10.1371/journal.pone.0296625
+R04,W3172724059,9,2021.0,"Investigate the risk factors of stunting, wasting, and underweight among under-five Bangladeshi children and its prediction based on machine learning approach",10.1371/journal.pone.0253172
+R05,W4387234807,8,2023.0,Machine Learning Algorithms for Predicting Stunting among Under-Five Children in Papua New Guinea,10.3390/children10101638
+R06,W3208235678,7,2021.0,A machine learning classifier approach for identifying the determinants of under-five child undernutrition in Ethiopian administrative zones,10.1186/s12911-021-01652-1
+R07,W3025213933,6,2020.0,Machine learning algorithms for predicting malnutrition among under-five children in Bangladesh,10.1016/j.nut.2020.110861
+R08,W2148143831,6,2002.0,SMOTE: Synthetic Minority Over-sampling Technique,10.1613/jair.953
+R09,W4405127205,6,2024.0,Prediction of undernutrition and identification of its influencing predictors among under-five children in Bangladesh using explainable machine learning algorithms,10.1371/journal.pone.0315393
+R10,W2295598076,5,2016.0,XGBoost: A Scalable Tree Boosting System,10.1145/2939672.2939785
+R11,W4402266033,5,2024.0,Machine Learning Classification Analysis for Proactive Prevention of Child Stunting in Bojongsoang: A Comparative Study,10.1109/icodsa62899.2024.10651698
+R12,W4200102028,5,2021.0,Predicting undernutrition among elementary schoolchildren in the Philippines using machine learning algorithms,10.1016/j.nut.2021.111571
+R13,W2911964244,4,2001.0,Random Forests,10.1023/a:1010933404324
+R14,W2161643046,4,2013.0,Maternal and child undernutrition and overweight in low-income and middle-income countries,10.1016/s0140-6736(13)60937-x
+R15,W4410044721,4,2025.0,Benchmarking machine learning algorithm for stunting risk prediction in Indonesia,10.11591/eei.v14i3.8997
+R16,W4408548920,4,2025.0,Machine Learning in Predicting Child Malnutrition: A Meta-Analysis of Demographic and Health Surveys Data,10.3390/ijerph22030449
+R17,W7077048135,4,,,
+R18,W2966371572,4,2019.0,A Deep Learning Approach to Predict Malnutrition Status of 0-59 Month's Older Children in Bangladesh,10.1109/iciaict.2019.8784823
+R19,W4406057111,4,2024.0,"Optimizing Stunting Detection through SMOTE and Machine Learning: a Comparative Study of XGBoost, Random Forest, SVM, and k-NN",10.47738/jads.v6i1.494
+R20,W2766509441,4,2017.0,Investigation of Nutritional Status of Children based on Machine Learning Techniques using Indian Demographic and Health Survey Data,10.1016/j.procs.2017.09.087
+R21,W2768348081,3,2017.0,LightGBM: A Highly Efficient Gradient Boosting Decision Tree,
+R22,W4400293420,3,2024.0,Machine Learning Approach for Predicting the Impact of Food Insecurity on Nutrient Consumption and Malnutrition in Children Aged 6 Months to 5 Years,10.3390/children11070810
+R23,W4401224694,3,2024.0,IMPROVING STUNTING CLASSIFICATION PERFORMANCE USING COMBINATION SMOTE TECHNIQUE AND ARTIFICIAL NEURAL NETWORK ALGORITHM,10.33480/jitk.v10i1.4998
+R24,W4402264283,3,2024.0,Classifying Stunting Status in Toddlers Using K-Nearest Neighbor and Logistic Regression Analysis,10.1109/icodsa62899.2024.10652063
+R25,W2987201163,3,2020.0,A comparative analysis of gradient boosting algorithms,10.1007/s10462-020-09896-5
+R26,W2618851150,3,2017.0,A Unified Approach to Interpreting Model Predictions,10.48550/arxiv.1705.07874
+R27,W4402264282,3,2024.0,Early Detection of Stunting in Indonesian Toddlers: A Machine Learning Approach,10.1109/icodsa62899.2024.10651637
+R28,W4403412871,3,2024.0,COMPARISON OF NAÏVE BAYES AND K-NEAREST NEIGHBOR MODELS FOR IDENTIFYING THE HIGHEST PREVALENCE OF STUNTING CASES IN EAST JAVA,10.30598/barekengvol18iss4pp2153-2164
+R29,W4406965187,3,2025.0,A deep learning approach for classifying and predicting children's nutritional status in Ethiopia using LSTM-FC neural networks,10.1186/s13040-025-00425-0
+R30,W4404297341,3,2024.0,Unlocking insights: Using machine learning to identify wasting and risk factors in Egyptian children under 5,10.1016/j.nut.2024.112631
+R31,W4224215879,3,2022.0,Efficient Machine Learning for Malnutrition Prediction among under-five children in India,10.1109/delcon54057.2022.9753080
+R32,W4414315640,3,2025.0,Supervised machine learning for classification and prediction of stunting among under-five Egyptian children,10.1186/s12887-025-06138-x
+R33,W1988790447,3,1997.0,A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting,10.1006/jcss.1997.1504
+R34,W1543918438,3,2007.0,Classification of Facial Expressions Using K-Nearest Neighbor Classifier,10.1007/978-3-540-71457-6_51
+R35,W4394842480,3,2024.0,Stunting Classification Analysis for Toddlers in Bojongsoang: A Data-Driven Approach,10.1109/icoseit60086.2024.10497515
+R36,W4224214214,3,2022.0,Optimized implementation of an improved KNN classification algorithm using Intel FPGA platform: Covid-19 case study,10.1016/j.jksuci.2022.04.006
+R37,W4394749261,3,2024.0,A Deep Learning Approach for Malnutrition Detection,10.3991/ijoe.v20i06.46919
+R38,W4403658285,3,2024.0,"Comparative Analysis of Cross-Validation Techniques: LOOCV, K-folds Cross-Validation, and Repeated K-folds Cross-Validation in Machine Learning Models",10.11648/j.ajtas.20241305.13
+R39,W4313566465,3,2023.0,Prediction of Stunting Among Under-5 Children in Rwanda Using Machine Learning Techniques,10.3961/jpmph.22.388
+R40,W4402288830,3,2024.0,Predicting Stunting in Toddlers Using KNN and Naïve Bayes Methods,10.1109/icodsa62899.2024.10651676
+R41,W2544836728,3,2013.0,Imbalanced Datasets: From Sampling to Classifiers,10.1002/9781118646106.ch3

@@ -1,0 +1,50 @@
+﻿source_code,source_title,source_year,source_doi,jumlah_referensi_terekstrak
+ART01,"Predicting nutritional status for women of childbearing age from their economic, health, and demographic features: A supervised machine learning approach",2023,10.1371/journal.pone.0277738,117
+ART02,"Spatial Machine Learning for Exploring the Variability in Low Height-For-Age From Socioeconomic, Agroecological, and Climate Features in the Northern Province of Rwanda",2024,10.1029/2024gh001027,100
+ART03,"Applying XGBoost, neural networks, and oversampling in the undernutrition classification of school-aged children in the Philippines",2024,10.1063/5.0213404,29
+ART04,Innovative Diagnostic Tool: Convolutional Neural Network for Early Fat Malabsorption Detection in Pediatric Patients with Chronic Diarrhea,2024,10.5812/ijp-142789,15
+ART05,Robust Machine Learning Methods for Prediction of Childhood Anemia - A Case of the Empowered Action Group States of India,2024,10.1109/icrais62903.2024.10811745,23
+ART06,Enhancing Multiclass Classification of Child Nutritional Status Using KNN and Random Forest with SMOTE,2024,10.1109/icicyta64807.2024.10912991,11
+ART08,Early Detection of Stunting in Indonesian Toddlers: A Machine Learning Approach,2024,10.1109/icodsa62899.2024.10651637,15
+ART09,Performance Prediction Using Cross Validation (GridSearchCV) for Stunting Prevalence,2024,10.1109/aims61812.2024.10512657,18
+ART10,Predicting Toddler Stunting at Bandarharjo Health Center: Applications of K-Nearest Neighbors and Naïve Bayes Algorithms,2024,10.1109/elticom64085.2024.10864390,16
+ART11,Machine Learning Classification Analysis for Proactive Prevention of Child Stunting in Bojongsoang: A Comparative Study,2024,10.1109/icodsa62899.2024.10651698,14
+ART12,Improving Stunting Detection in Toddlers with Boosted KNN and Boosted Naïve Bayes Techniques,2024,10.1109/icicyta64807.2024.10913261,15
+ART13,Stunting Classification Analysis for Toddlers in Bojongsoang: A Data-Driven Approach,2024,10.1109/icoseit60086.2024.10497515,15
+ART14,Predicting Stunting Prevalence in Indonesia Using XGBoost and Artificial Neural Networks,2024,10.1109/icicyta64807.2024.10913343,18
+ART15,Predicting Stunting in Toddlers Using KNN and Naïve Bayes Methods,2024,10.1109/icodsa62899.2024.10651676,17
+ART17,Supervised machine learning for classification and prediction of stunting among under-five Egyptian children,2025,10.1186/s12887-025-06138-x,31
+ART18,Prediction of child nutritional status using deep neural networks: A cross-sectional study of Egypt DHS data (2005–2014),2025,10.1097/md.0000000000046089,34
+ART19,Predicting Postoperative Prognosis in Pediatric Malignant Tumor With MRI Radiomics and Deep Learning Models: A Retrospective Study,2025,10.1097/scs.0000000000011466,32
+ART20,A Case Study on Stunting Classification in Toddlers from Karyajaya South Sumatra Using Extreme Gradient Boosting and K-Nearest Neighbors,2025,10.1109/icadeis65852.2025.10933224,14
+ART21,The Impact of Handling Class Imbalance on Nutritional Status Prediction Model Performance,2025,10.1109/icic68054.2025.11309617,29
+ART24,"Optimizing Stunting Detection through SMOTE and Machine Learning: a Comparative Study of XGBoost, Random Forest, SVM, and k-NN",2025,10.47738/jads.v6i1.494,27
+ART25,Stunting Status Prediction Analysis with Ensemble Learning Method Based on Anthropometric Factors at Kalijambe Health Center,2025,10.1109/icimcis68501.2025.11327028,12
+ART26,Classification of Stunting in Children in Pemalang Regency Using Random Forest and K-Nearest Neighbors,2025,10.1109/comnetsat68601.2025.11324483,18
+ART27,Smart Primary Healthcare : Machine Learning-Driven Maternal and Child Nutrition Assessment,2025,10.1109/bts-i2c67944.2025.11399320,7
+ART28,"Stunting Analysis of Toddlers in Kota Baru, West Bekasi Using K-Nearest Neighbor and Naive Bayes",2025,10.1109/icodsa67155.2025.11157237,19
+ART29,Comparison of Naive Bayes and Support Vector Machine Performance in Classification of Child Stunting Status in Pemalang Regency,2025,10.1109/comnetsat68601.2025.11324904,18
+ART30,Multiclass Sentiment Analysis of the Free Nutritious Meal Program on Twitter Using Ensemble Learning,2025,10.1109/icaisd68166.2025.11385537,24
+ART31,Classification Analysis of Stunting Data on Toddlers in Bekasi City Using Logistic Regression and Random Forest,2025,10.1109/icodsa67155.2025.11157382,21
+ART32,Development of Effective Malnutrition Level Detection Models,2025,10.1109/bmeicon66226.2025.11113717,13
+ART33,Random Forest-Based Risk Classification of Anemia in Pregnant Women: A Case Study in Banjarbaru City,2025,10.1109/icsintesa68165.2025.11413692,19
+ART34,Optimization of the Support Vector Machine Method with Forward Selection for Stunting Disease Detection,2025,10.1109/icic68054.2025.11309518,24
+ART35,Imbalance-aware explainable machine learning for concurrent child undernutrition modeling,2026,10.1038/s41598-026-64018-5,57
+ART36,Application of machine learning algorithm for predicting acute malnutrition among under 5 children in east Africa using recent DHS,2026,10.1038/s41598-026-46944-6,63
+ART37,A Robust Ensemble Machine Learning Framework with Automated Hyperparameter Optimization for Childhood Stunting Prediction,2026,10.37965/jait.2026.1017,17
+ART38,A scalable Earth observation-based machine learning framework for high-resolution mapping and uncertainty assessment of climate-sensitive child health vulnerability in Bangladesh,2026,10.1016/j.scitotenv.2026.181919,28
+ART39,Explainable machine learning for multiclass prediction of childhood stunting in Ethiopia: evidence from EDHS 2011 and 2016,2026,10.1007/s11042-026-21839-w,19
+ART40,Communication and Health in Chronic Childhood Undernutrition: Explainable Ensemble Learning to Identify Dietary Predictors of Infant Feeding Practices and Maternal Supplementation in Ecuador,2026,10.3390/nu18142232,37
+ART41,"Using Explainable Machine Learning to Identify Determinants of Spinal Deformities in Children: It’s Not Only About What, but Also About How",2026,10.3390/healthcare14121601,35
+ART42,Performance Evaluation of Support Vector Machine (SVM) and XGBoost for Predicting Toddlers’ Stunting Status Based on Anthropometric Data,2026,10.47738/jads.v7i2.1260,26
+ART43,Robust Rare Event Detection with TAMS–DCSL in Noisy Imbalanced Tabular Data: Composite Severe Anthropometric Failure,2026,10.22266/ijies2026.0430.17,20
+ART44,Experimental Evaluation to Detect Child Malnutrition based on Pediatric Visual Data Assessment Using Deep Learning Procedure,2026,10.1109/iceconf65644.2025.11379467,15
+ART45,A Maturation-Aware Machine Learning Framework for Screening the Nutritional Status of Adolescents,2026,10.3390/nu18040660,86
+ART46,Malnutrition Classification in 3T Areas Utilizing SMOTE and Extreme Gradient Boosting Algorithm,2026,10.1109/iccit70127.2026.11749229,28
+ART47,"Machine Learning-Based Pediatric Nutritional Intervention Recommendation using Multimodal Anthropometric, Sanitation, and Social Vulnerability Data",2026,10.1109/icadeis71120.2026.11644575,19
+ART48,Machine Learning-Based Classification of Toddler Nutritional Status: Analysis of Feature Importance and Approaches to Data Imbalance,2026,10.1109/icadeis71120.2026.11644500,19
+ART49,Deep learning approaches show promise for predicting childhood malnutrition: A comparative study with traditional machine learning methods using survey data,2026,10.1371/journal.pone.0353969,35
+ART50,Performance Comparison of Machine Learning Algorithms for Stunting Detection with Recursive Feature Elimination and SMOTE,2026,10.1109/aaiml67890.2026.11498166,25
+ART51,Early Detection of Childhood Malnutrition Status in Indonesia: An Imbalance-Handling and Explainable AI Approach,2026,10.1109/iciss71466.2026.11715309,19
+ART52,Hyperparameter Optimization in Machine Learning Models for Automated Nutritional Status Assessment in Ecuadorian Children,2026,10.1109/colcom71387.2026.11703482,10
+ART53,Explainable machine learning for predicting childhood anemia in Sub-Saharan Africa using population-based DHS Data (2016–2024),2026,10.1371/journal.pgph.0006999,19

@@ -1,0 +1,128 @@
+﻿source,target,weight
+Sentinel-2,Deep Learning,8
+Sentinel-2,Multitemporal / Time Series,7
+Sentinel-2,Random Forest,6
+Deep Learning,LULC Classification,5
+Sentinel-2,CNN,5
+Sentinel-2,Cloud Masking,5
+Sentinel-2,Crop Type Mapping,5
+Sentinel-2,LULC Classification,5
+Sentinel-2,Multi-Sensor Fusion,5
+Deep Learning,Cloud Masking,4
+Deep Learning,Random Forest,4
+Multitemporal / Time Series,Crop Type Mapping,4
+Multitemporal / Time Series,Deep Learning,4
+Multitemporal / Time Series,Gap-Filling / Rekonstruksi,4
+Multitemporal / Time Series,Random Forest,4
+Sentinel-2,Gap-Filling / Rekonstruksi,4
+CNN,Deep Learning,3
+CNN,Random Forest,3
+Cloud Masking,Gap-Filling / Rekonstruksi,3
+Crop Type Mapping,Random Forest,3
+Deep Learning,Plantation Mapping,3
+Deep Learning,Sentinel-1 / SAR,3
+Gap-Filling / Rekonstruksi,Vegetation Indices (NDVI),3
+LULC Classification,Cloud Masking,3
+Multi-Sensor Fusion,Crop Type Mapping,3
+Multi-Sensor Fusion,Deep Learning,3
+Multitemporal / Time Series,CNN,3
+Multitemporal / Time Series,Cloud Masking,3
+Multitemporal / Time Series,Multi-Sensor Fusion,3
+Multitemporal / Time Series,Vegetation Indices (NDVI),3
+Random Forest,LSTM / RNN,3
+Random Forest,LULC Classification,3
+Sentinel-2,LSTM / RNN,3
+Sentinel-2,Landsat,3
+Sentinel-2,Plantation Mapping,3
+Sentinel-2,Sentinel-1 / SAR,3
+Sentinel-2,Vegetation Indices (NDVI),3
+CNN,Cloud Masking,2
+CNN,Crop Type Mapping,2
+CNN,LSTM / RNN,2
+CNN,LULC Classification,2
+CNN,Plantation Mapping,2
+Cloud Masking,Google Earth Engine,2
+Cloud Masking,Plantation Mapping,2
+Cloud Masking,Vegetation Indices (NDVI),2
+Crop Type Mapping,Deep Learning,2
+Crop Type Mapping,Gap-Filling / Rekonstruksi,2
+Deep Learning,Boosting (XGB/LightGBM),2
+Deep Learning,Gap-Filling / Rekonstruksi,2
+Deep Learning,LSTM / RNN,2
+Deep Learning,Vegetation Indices (NDVI),2
+LULC Classification,Boosting (XGB/LightGBM),2
+LULC Classification,Sentinel-1 / SAR,2
+Landsat,CNN,2
+Landsat,Cloud Masking,2
+Landsat,Crop Type Mapping,2
+Landsat,Google Earth Engine,2
+Landsat,Multitemporal / Time Series,2
+Landsat,Random Forest,2
+Multi-Sensor Fusion,CNN,2
+Multi-Sensor Fusion,Gap-Filling / Rekonstruksi,2
+Multi-Sensor Fusion,LSTM / RNN,2
+Multi-Sensor Fusion,Random Forest,2
+Multi-Sensor Fusion,Sentinel-1 / SAR,2
+Multi-Sensor Fusion,Vegetation Indices (NDVI),2
+Multitemporal / Time Series,LSTM / RNN,2
+Multitemporal / Time Series,LULC Classification,2
+Multitemporal / Time Series,Plantation Mapping,2
+Random Forest,Cloud Masking,2
+Random Forest,Gap-Filling / Rekonstruksi,2
+Random Forest,Google Earth Engine,2
+Random Forest,Plantation Mapping,2
+Random Forest,Sentinel-1 / SAR,2
+Sentinel-2,Boosting (XGB/LightGBM),2
+Sentinel-2,Google Earth Engine,2
+Boosting (XGB/LightGBM),Sentinel-1 / SAR,1
+Boosting (XGB/LightGBM),Vegetation Indices (NDVI),1
+CNN,Gap-Filling / Rekonstruksi,1
+CNN,Google Earth Engine,1
+CNN,Sentinel-1 / SAR,1
+CNN,Transformer,1
+CNN,Vegetation Indices (NDVI),1
+Cloud Masking,Boosting (XGB/LightGBM),1
+Cloud Masking,Sentinel-1 / SAR,1
+Crop Type Mapping,Cloud Masking,1
+Crop Type Mapping,Google Earth Engine,1
+Crop Type Mapping,LSTM / RNN,1
+Crop Type Mapping,LULC Classification,1
+Crop Type Mapping,Sentinel-1 / SAR,1
+Crop Type Mapping,Vegetation Indices (NDVI),1
+Deep Learning,Google Earth Engine,1
+Gap-Filling / Rekonstruksi,Boosting (XGB/LightGBM),1
+Gap-Filling / Rekonstruksi,Google Earth Engine,1
+Gap-Filling / Rekonstruksi,LSTM / RNN,1
+Gap-Filling / Rekonstruksi,Plantation Mapping,1
+Google Earth Engine,Plantation Mapping,1
+Google Earth Engine,Sentinel-1 / SAR,1
+LSTM / RNN,Boosting (XGB/LightGBM),1
+LSTM / RNN,Plantation Mapping,1
+LSTM / RNN,Sentinel-1 / SAR,1
+LSTM / RNN,Vegetation Indices (NDVI),1
+LULC Classification,Gap-Filling / Rekonstruksi,1
+LULC Classification,Google Earth Engine,1
+LULC Classification,LSTM / RNN,1
+LULC Classification,Plantation Mapping,1
+LULC Classification,Vegetation Indices (NDVI),1
+Landsat,Deep Learning,1
+Landsat,Gap-Filling / Rekonstruksi,1
+Landsat,LULC Classification,1
+Landsat,Multi-Sensor Fusion,1
+Landsat,Plantation Mapping,1
+Landsat,Sentinel-1 / SAR,1
+Landsat,Transformer,1
+Multi-Sensor Fusion,Boosting (XGB/LightGBM),1
+Multi-Sensor Fusion,Cloud Masking,1
+Multi-Sensor Fusion,LULC Classification,1
+Multi-Sensor Fusion,Plantation Mapping,1
+Multi-Sensor Fusion,Transformer,1
+Multitemporal / Time Series,Boosting (XGB/LightGBM),1
+Multitemporal / Time Series,Google Earth Engine,1
+Multitemporal / Time Series,Transformer,1
+Plantation Mapping,Sentinel-1 / SAR,1
+Plantation Mapping,Vegetation Indices (NDVI),1
+Random Forest,Boosting (XGB/LightGBM),1
+Random Forest,Vegetation Indices (NDVI),1
+Sentinel-2,Transformer,1
+Transformer,Crop Type Mapping,1

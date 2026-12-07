@@ -1,0 +1,3 @@
+﻿database,tanggal,kueri,tahun,jumlah_hasil,per_tahun,catatan
+Scopus,2026-12-07,"TITLE-ABS-KEY((""nutritional status"" OR ""stunting"" OR ""wasting"" OR ""underweight"" OR ""malnutrition"") AND (""toddler*"" OR ""under-five"" OR ""under five"" OR ""children"" OR ""child"" OR ""infant"") AND (""XGBoost"" OR ""extreme gradient boosting"" OR ""gradient boosting"") AND (""classification"" OR ""multiclass"" OR ""multi-class"" OR ""cost-sensitive"" OR ""imbalanced"" OR ""bayesian optimization"" OR ""hyperparameter"")) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",2019-2026,60,"{""2019"": 0, ""2020"": 0, ""2021"": 2, ""2022"": 1, ""2023"": 2, ""2024"": 3, ""2025"": 25, ""2026"": 27}",
+Gabungan,2026-12-07,,,60,,0 duplikat dihapus; 4 tanpa abstrak

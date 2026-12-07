@@ -1,0 +1,7 @@
+("nutritional status" OR "malnutrition" OR "stunting" OR "wasting" OR "underweight" OR "undernutrition")
+AND
+("toddler" OR "children" OR "child" OR "under-five" OR "under five" OR "preschool")
+AND
+("XGBoost" OR "extreme gradient boosting" OR "gradient boosting" OR "machine learning" OR "multiclass classification")
+AND
+("imbalanced data" OR "class imbalance" OR "cost-sensitive" OR "class weight" OR "bayesian optimization" OR "hyperparameter tuning")

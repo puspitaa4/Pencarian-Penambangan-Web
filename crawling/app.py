@@ -17,12 +17,6 @@ from bs4 import BeautifulSoup
 # 1. KONFIGURASI HALAMAN
 # =====================================================
 
-st.set_page_config(
-    page_title="Web Crawling & PageRank",
-    page_icon="🌐",
-    layout="wide",
-)
-
 USER_AGENT = (
     "Mozilla/5.0 (compatible; AcademicWebCrawler/1.0; "
     "+https://example.edu)"

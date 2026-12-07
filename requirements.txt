@@ -4,3 +4,4 @@ pandas
 networkx
 matplotlib
 pyvis
+beautifulsoup4

@@ -13,12 +13,6 @@ from streamlit.components.v1 import html
 # =====================================================
 # 1. KONFIGURASI HALAMAN & PATH DATA
 # =====================================================
-st.set_page_config(
-    page_title="Analisis Sitasi & Ko-Sitasi Jurnal",
-    page_icon="📚",
-    layout="wide",
-)
-
 DATA_DIR = Path(__file__).resolve().parent / "data"
 FILE_PAPERS = DATA_DIR / "hasil_gabungan.csv"
 FILE_REFS = DATA_DIR / "referensi_paper.csv"
